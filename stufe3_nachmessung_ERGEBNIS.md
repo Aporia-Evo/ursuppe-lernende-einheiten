@@ -1,5 +1,7 @@
 # stufe3_nachmessung_ERGEBNIS.md
 
+Korrekturhinweis: Fassung 2 auf Anregung eines externen Reviews. Zahlen und Vorhersagen sind unverändert. Ergänzt sind drei Dinge: die ausdrückliche Kennzeichnung als eingeschränktes Modell, ein Hinweis zur Auslese über die Dreierprüfung und das bisher fehlende Auswerteskript stufe3_nachmessung_auswertung.py. Das Skript gibt alle Zahlen dieses Berichts wieder, einschließlich 326 und 323. Fassung 1 bleibt als frühere Artefaktversion erhalten.
+
 Geschrieben 22.10.2026 16:14. Vorhersage: stufe3_nachmessung_VORHERSAGE.md. Gerechnet auf dem Hub in 3 Sekunden, die Auswertung lokal. Rohdaten in ursuppe_2b\stufe3_nachmessung_lauf\nachmessung_out\nachmessung.npz. Die Kopierfähigkeit stammt aus tritt.npz.
 
 ## Ergebnis in drei Sätzen
@@ -31,6 +33,14 @@ Der Einwand des Reviews trifft zu. Die Zwischenstufen haben meist andere Ausgabe
 2. Weg 2 ist damit nicht widerlegt. Teilleistungen gibt es, sichtbar in den Bitwerten, nicht in vollständig gelösten Aufgaben. Bei knapp zwei Dritteln der Erbgüter führt ein Weg nach der Regel des Lerners zum verträglichen 2x.
 3. Das Gefälle ist aber flach, meist 1 Bit. Und jeder Schritt verlangt einen bestimmten von 16384 Vorschlägen. Dass der geschützte Lerner in 4096 Versuchen nie ankam (stufe3_vertraeglich), passt dazu. Ein Teil der Erklärung könnte auch die neutrale Drift sein, die schon in stufe3_ursache2 den direkten Weg zu 3x verdarb. Beides ist hier nicht getrennt gemessen.
 4. In der Suppe selbst zählt bisher nur das Bestehen von drei Eingaben, die Bitwerte gehen nicht in die Auslese ein. Teilleistungen werden dort also nur innerhalb eines Lebens belohnt und gehen mit der Arbeitskopie verloren.
+
+## Modellgrenze
+
+Erreichbarkeit und Gefälle sind in einem eingeschränkten Modell berechnet. Es zählen nur Änderungen innerhalb des Weges vom Erbgut zum jeweils nächsten verträglichen Ziel. Der echte Lerner schlägt Änderungen an allen 64 Stellen vor und kann diese Wege verlassen, durch neutrale oder bessere Änderungen anderswo. Die Zahlen sagen deshalb nichts darüber, wie oft der echte Lerner ankommt.
+
+## Bitwerte und Auslese
+
+Bitwerte wirken in der Suppe nicht direkt auf die Auslese, denn sie hängt nur am Bestehen der Dreierprüfung. Teilweise richtige Programme können diese Wahrscheinlichkeit aber schon erhöhen. Ist ein Programm auf k der 16 Eingaben vollständig richtig, besteht es die Prüfung mit drei verschiedenen zufälligen Eingaben mit der Wahrscheinlichkeit C(k,3)/C(16,3) = k(k−1)(k−2)/3360. Bei k = 13 sind das etwa 0,51, bei k = 8 etwa 0,10. Wie viele Eingaben die Zwischenstufen vollständig richtig haben, ist hier nicht ausgewertet. Das folgt im Suchtest.
 
 ## Grenzen
 

@@ -1,0 +1,62 @@
+{
+ "teil1": {
+  "A": {
+   "n": 2016,
+   "erfolge": {
+    "256": 0,
+    "1024": 0,
+    "4096": 0,
+    "16384": 0
+   },
+   "jeffreys_16384_oben": 0.001245073250223413,
+   "startbits_median": 96.0,
+   "endbits_median": 96.0,
+   "anteil_endbits_hoeher": 0.625,
+   "anteil_gleich": 0.375,
+   "gewinn_median": 3.0,
+   "gewinn_max": 56,
+   "annahmen_median": 13089.0,
+   "veto_median": 2571.0
+  },
+  "B": {
+   "n": 2016,
+   "erfolge": {
+    "256": 0,
+    "1024": 0,
+    "4096": 0,
+    "16384": 0
+   },
+   "jeffreys_16384_oben": 0.001245073250223413,
+   "startbits_median": 96.0,
+   "endbits_median": 96.0,
+   "anteil_endbits_hoeher": 0.4409722222222222,
+   "anteil_gleich": 0.5590277777777778,
+   "gewinn_median": 0.0,
+   "gewinn_max": 56,
+   "annahmen_median": 0.0,
+   "veto_median": 0.0
+  }
+ },
+ "teil2": {
+  "A": {
+   "erreichbar": 326,
+   "hoeher_n": 23954,
+   "hoeher_hilfreich": 0.900183685397011,
+   "median_je_erbgut": 0.9130434782608695
+  },
+  "B": {
+   "erreichbar": 0,
+   "hoeher_n": 1434,
+   "hoeher_hilfreich": 0.0,
+   "median_je_erbgut": 0.0
+  },
+  "start_p_median": 0.0,
+  "start_k": {
+   "1": 321,
+   "2": 183
+  },
+  "beste_zwischen_p_median": 0.0,
+  "anteil_zwischen_p_ge_01": 0.0,
+  "max_k_zwischen": 3
+ }
+}
