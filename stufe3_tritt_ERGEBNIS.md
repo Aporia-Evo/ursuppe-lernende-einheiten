@@ -1,10 +1,12 @@
 # stufe3_tritt_ERGEBNIS.md
 
+Korrekturhinweis: Fassung 2 nach einem externen Review. Fassung 1 behauptete, die Zwischenstufen rechneten dasselbe wie der Start, die Bitzahl bleibe gleich und Weg 2 sei in dieser Aufgabenfamilie nicht umsetzbar. Gemessen war aber nur, ob eine Zwischenstufe eine der sechs Aufgaben vollständig löst. Ausgaben und Bitwerte der Zwischenstufen wurden nicht erfasst. Die Kurzfassung und die Deutung sind entsprechend eingeschränkt, Zahlen und Vorhersagen bleiben unverändert. Eine Nachmessung folgt in stufe3_nachmessung. Fassung 1 bleibt als frühere Artefaktversion erhalten.
+
 Geschrieben 22.10.2026 14:22. Vorhersage: stufe3_tritt_VORHERSAGE.md. Gerechnet auf dem Hub, 16 Threads, 109 Sekunden. Rohdaten in ursuppe_2b\stufe3_tritt_lauf\tritt_out\tritt.npz.
 
-## Ergebnis in drei Sätzen
+## Ergebnis (Fassung 2)
 
-Auf dem Weg zum verträglichen 2x-Programm gibt es keinen Trittstein in der Mitte. x taucht erst eine Änderung vor dem Ziel auf, alle Stufen davor lösen keine der geprüften Aufgaben. Die x-Löser der x-Nische liegen nicht näher am verträglichen 2x, sondern weiter weg, weil sie x über den Kopierapparat lösen und nicht über eine Zählschleife.
+Unter den sechs geprüften Aufgaben gab es auf den untersuchten Wegen keine frühe, verbreitete, vollständige Zwischenlösung. x taucht erst eine Änderung vor dem Ziel auf. Ob die früheren Zwischenstufen andere Ausgaben oder höhere Bitwerte haben, ist nicht gemessen. Die x-Löser der x-Nische liegen weiter vom verträglichen 2x entfernt als die Erbgüter der 2x-Nische.
 
 ## Teil A: Zwischenstufen der 504 Wege
 
@@ -31,12 +33,11 @@ Auf dem Weg zum verträglichen 2x-Programm gibt es keinen Trittstein in der Mitt
 | B1 | Median d_sub der x-Löser kleiner als 7 | 0,45 | verfehlt, 8 |
 | B2 | mindestens 5 Prozent der x-Löser mit d_sub ≤ 2 | 0,30 | verfehlt, 0 |
 
-## Deutung, vorläufig
+## Deutung, vorläufig (Fassung 2)
 
-1. Mit Aufgaben, die nur Eingabe und Ausgabe prüfen, lassen sich die ersten 5 bis 6 Schritte dieses Weges nicht belohnen. Die Zwischenstufen rechnen dasselbe wie der Start. Das passt dazu, dass die Bitzahl im Distanztest nie sank: Sie bleibt einfach gleich.
-2. Die vorhandene x-Nische hilft nicht als Trittstein. Ihre Lösungen nutzen einen anderen Mechanismus, und der liegt weiter vom verträglichen 2x entfernt als das Erbgut der 2x-Nische.
-3. Für Weg 2 heißt das: Innerhalb dieser Aufgabenfamilie gibt es keine geeigneten Zwischenaufgaben. Es bräuchte Aufgaben, deren Lösung schon einen Teil der Zählschleife verlangt. Die gibt es hier nicht, weil eine Schleife erst als Ganzes etwas Neues ausgibt.
-4. Damit spricht einiges für Weg 1: den Aufbau so ändern, dass die Zählschleife kürzer wird oder Teile von ihr schon eine sichtbare Wirkung haben.
+1. Belegt ist nur: Keine frühe Zwischenstufe löst eine der sechs Aufgaben vollständig. Daraus folgt nicht, dass ihre Ausgaben gleich bleiben oder dass sich ihre Bitwerte nicht ändern. Teilweise richtige Ausgaben und steigende Bitwerte sind möglich und nicht geprüft.
+2. Die vorhandene x-Nische hilft vermutlich nicht als Trittstein. Ihre Lösungen nutzen einen anderen Mechanismus und liegen weiter vom verträglichen 2x entfernt als das Erbgut der 2x-Nische.
+3. Ob Weg 2 möglich ist, bleibt offen. Weg 1 ist eine mögliche Hypothese, aber durch diese Messung noch nicht begründet. Zuerst kommt eine Nachmessung der Ausgaben, der Bitwerte und der tatsächlich erreichbaren Zustände.
 
 ## Grenzen
 
