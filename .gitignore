@@ -1,0 +1,7 @@
+nbcache*/
+nbc/
+__pycache__/
+*.nbi
+*.nbc
+*.tmp.npy
+*.pyc

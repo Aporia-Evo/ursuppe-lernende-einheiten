@@ -1,0 +1,70 @@
+{
+ "V1": {
+  "0": {
+   "prog": "><[->+<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 198
+  },
+  "1": {
+   "prog": ">+<[->+<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 198
+  },
+  "2": {
+   "prog": "><[->++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 212
+  },
+  "3": {
+   "prog": ">+<[->+++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 226
+  },
+  "4": {
+   "prog": ">+++<[->+++++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 254
+  },
+  "8": {
+   "prog": "><[->+++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 226
+  },
+  "9": {
+   "prog": ">+<[->++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 212
+  },
+  "10": {
+   "prog": ">+<[->++++<]",
+   "richtig": 16,
+   "bits": 128,
+   "max_schritte": 240
+  }
+ },
+ "V1_bestanden": true,
+ "V4": {
+  "ep0_pscore": 128,
+  "ep0_births": 1,
+  "unabh_bits_3x": 84,
+  "neu_bewertet_bits": 84,
+  "neu_bewertet_maske_gleich": true,
+  "mit_L256_pscore": 100,
+  "mit_L256_annahmen": 222,
+  "erbgut_gleich": true,
+  "prev_gleich": true,
+  "births_gleich": true,
+  "andere_nische_unberuehrt_pscore": true,
+  "gelernt_3x_beobachtung": false,
+  "gegenprobe_pscore": 128,
+  "gegenprobe_annahmen": 0
+ },
+ "V4_bestanden": true
+}

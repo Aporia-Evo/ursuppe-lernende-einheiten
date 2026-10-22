@@ -1,0 +1,48 @@
+{
+ "U0_hand": [
+  [
+   0,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "U0": true,
+ "gelernt_2x_baender": 14,
+ "verschieden": 14,
+ "geprueft": 14,
+ "U1": false,
+ "3x_ersetzen_anteil": 1.0,
+ "3x_ersetzen_mittel": 34.142857142857146,
+ "3x_einfuegen_anteil": 0.9285714285714286,
+ "3x_einfuegen_mittel": 35.0,
+ "3x_loeschen_anteil": 0.0,
+ "3x_loeschen_mittel": 0.0,
+ "2x+1_ersetzen_anteil": 0.0,
+ "2x+1_ersetzen_mittel": 0.0,
+ "2x+1_einfuegen_anteil": 0.0,
+ "2x+1_einfuegen_mittel": 0.0,
+ "2x+1_loeschen_anteil": 0.0,
+ "2x+1_loeschen_mittel": 0.0,
+ "U2_ratio_3x": 0.9285714285714286,
+ "U3_ratio_2x1": null,
+ "U2": false,
+ "U3": false,
+ "U4": false,
+ "beispiele_gerueste": [
+  "[->++{{<]-",
+  "[.>++<-]",
+  "[>{++<-]",
+  "[->++<]",
+  "[>}}++.}<-]",
+  "{[>++{<-]]",
+  "{[>{++<-].",
+  "{[>++<-.]"
+ ]
+}

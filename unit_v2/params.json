@@ -1,0 +1,19 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\unit_v2",
+ "seed": 1,
+ "epochs": 0,
+ "threads": 2,
+ "niches": 8,
+ "side": 2,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "select": "exact",
+ "log_every": 1,
+ "ck_every": 4096,
+ "selfrep_every": 100,
+ "selfrep_sample": 256,
+ "resume": true,
+ "ladder": "v2"
+}

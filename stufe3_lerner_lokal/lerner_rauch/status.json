@@ -1,0 +1,42 @@
+{
+ "U1_A": {
+  "erfolge_1024": 0,
+  "erfolge_256": 0,
+  "sek": 11.1
+ },
+ "U1_B": {
+  "erfolge_1024": 0,
+  "erfolge_256": 0,
+  "sek": 0.2
+ },
+ "U1_C": {
+  "erfolge_1024": 0,
+  "erfolge_256": 0,
+  "sek": 0.2
+ },
+ "U1_D": {
+  "erfolge_1024": 0,
+  "erfolge_256": 0,
+  "sek": 0.0
+ },
+ "U2_A": {
+  "erfolge_1024": 1,
+  "erfolge_256": 1,
+  "sek": 4.5
+ },
+ "U2_B": {
+  "erfolge_1024": 6,
+  "erfolge_256": 5,
+  "sek": 0.8
+ },
+ "U2_C": {
+  "erfolge_1024": 1,
+  "erfolge_256": 1,
+  "sek": 0.3
+ },
+ "U2_D": {
+  "erfolge_1024": 101,
+  "erfolge_256": 54,
+  "sek": 0.0
+ }
+}

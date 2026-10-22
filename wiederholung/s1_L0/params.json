@@ -1,0 +1,20 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\wiederholung\\s1_L0",
+ "seed": 1,
+ "epochs": 4096,
+ "threads": 7,
+ "niches": 2,
+ "side": 128,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "select": "exact",
+ "log_every": 64,
+ "ck_every": 4096,
+ "selfrep_every": 4096,
+ "selfrep_sample": 256,
+ "resume": false,
+ "learn": 0,
+ "noskip": false
+}

@@ -1,0 +1,36 @@
+{
+ "n_ersetz": [
+  18,
+  46,
+  27,
+  37,
+  44,
+  43,
+  23,
+  21,
+  42,
+  42,
+  51,
+  18,
+  31,
+  35
+ ],
+ "analytisch": 0.4054062139526569,
+ "echt": {
+  "erfolge": 15,
+  "anteil": 0.016741071428571428,
+  "erfolglos_bits_gestiegen": 1.0,
+  "start_bits_mittel": 84.0,
+  "end_bits_erfolglos_mittel": 93.41770715096482
+ },
+ "ohne_drift": {
+  "erfolge": 350,
+  "anteil": 0.390625,
+  "erfolglos_bits_gestiegen": 0.0,
+  "start_bits_mittel": 84.0,
+  "end_bits_erfolglos_mittel": 84.0
+ },
+ "D1": true,
+ "D2": true,
+ "echt_gleich_L": 15
+}

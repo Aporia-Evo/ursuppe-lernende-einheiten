@@ -1,0 +1,279 @@
+"""Stufe 2b als numba-Nachbau von cubff (bff_noheads) mit Nischen, Aufgabenleiter und Initiator-Wahrscheinlichkeit.
+Semantik wie stufe2b_cubff.patch, Zufallszahlen anders als cubff (Ergebnisse statistisch, nicht bitgleich vergleichbar).
+Aufruf: python soup2b.py --out DIR --seed S --epochs E [--threads T] [--select exact|bits] [--resume]
+"""
+import argparse, json, os, time
+import numpy as np, numba as nb
+from numba import njit, prange
+
+T = 64; N2 = 128
+KIND = np.full(256, 11, np.int8)
+for ch, k in zip("[]+-.,<>{}", range(10)): KIND[ord(ch)] = k
+KIND[0] = 10
+M64 = np.uint64(0xFFFFFFFFFFFFFFFF)
+
+@njit(cache=True, inline='always')
+def smix(z):
+    z = z + np.uint64(0x9E3779B97F4A7C15)
+    z = (z ^ (z >> np.uint64(30))) * np.uint64(0xBF58476D1CE4E5B9)
+    z = (z ^ (z >> np.uint64(27))) * np.uint64(0x94D049BB133111EB)
+    return z ^ (z >> np.uint64(31))
+
+@njit(cache=True, inline='always')
+def h3(a, b, c):
+    return smix(smix(smix(np.uint64(a)) ^ np.uint64(b)) ^ np.uint64(c))
+
+@njit(cache=True)
+def evaluate(tape, steps, kind):
+    pc = 0; h0 = 0; h1 = 0
+    for i in range(steps):
+        h0 &= N2 - 1; h1 &= N2 - 1
+        k = kind[tape[pc]]
+        if k == 6: h0 -= 1
+        elif k == 7: h0 += 1
+        elif k == 8: h1 -= 1
+        elif k == 9: h1 += 1
+        elif k == 2: tape[h0] = (tape[h0] + 1) & 255
+        elif k == 3: tape[h0] = (tape[h0] - 1) & 255
+        elif k == 4: tape[h1] = tape[h0]
+        elif k == 5: tape[h0] = tape[h1]
+        elif k == 0:
+            if kind[tape[h0]] == 10:
+                sc = 1; pc += 1
+                while pc < N2 and sc > 0:
+                    kk = kind[tape[pc]]
+                    if kk == 1: sc -= 1
+                    if kk == 0: sc += 1
+                    pc += 1
+                pc -= 1
+                if sc != 0: pc = N2
+        elif k == 1:
+            if kind[tape[h0]] != 10:
+                so = 1; pc -= 1
+                while pc >= 0 and so > 0:
+                    kk = kind[tape[pc]]
+                    if kk == 1: so += 1
+                    if kk == 0: so -= 1
+                    pc -= 1
+                pc += 1
+                if so != 0: pc = -1
+        if pc < 0: break
+        pc += 1
+        if pc >= N2: break
+
+@njit(cache=True, inline='always')
+def target(level, x):
+    if level == 0: return x
+    if level == 1: return x + 1
+    if level == 2: return 2 * x
+    if level == 3: return 3 * x + 1
+    if level == 4: return 5 * x + 3
+    if level == 5: return x * x
+    if level == 6: return x * x + x
+    return 2 * x * x + 1
+
+@njit(cache=True)
+def run_io(soup, idx, x, steps, kind, buf):
+    for i in range(T): buf[i] = 0
+    buf[0] = x
+    for i in range(T): buf[T + i] = soup[idx, i]
+    evaluate(buf, steps, kind)
+    return buf[1]
+
+@njit(cache=True)
+def popc8(v):
+    c = 0
+    while v:
+        c += v & 1; v >>= 1
+    return c
+
+@njit(parallel=True, cache=True)
+def task_step(soup, prev, passed, score_bits, niche_size, seed, epoch, steps, kind, select_bits, births):
+    n = soup.shape[0]
+    for i in prange(n):
+        buf = np.zeros(N2, np.uint8)
+        born = False
+        for j in range(T):
+            if soup[i, j] != prev[i, j]:
+                born = True; break
+        if born:
+            births[i] += 1
+            for j in range(T): prev[i, j] = soup[i, j]
+        level = i // niche_size
+        r = h3(seed, epoch * 7 + 1, i)
+        xs = np.arange(16)
+        for k in range(3):
+            r = smix(r)
+            jj = k + np.int64(r % np.uint64(16 - k))
+            t = xs[k]; xs[k] = xs[jj]; xs[jj] = t
+        ok = True; bits = 0
+        for k in range(3):
+            o = run_io(soup, i, xs[k], steps, kind, buf)
+            tg = target(level, xs[k]) & 255
+            if o != tg:
+                ok = False
+                if not select_bits: break
+            bits += 8 - popc8(o ^ tg)
+        passed[i] = ok
+        score_bits[i] = bits
+
+@njit(cache=True)
+def make_pairs(n, niche_size, side, cnp_thr, seed, epoch, order, used, pairs):
+    for i in range(n):
+        order[i] = i; used[i] = False
+    for i in range(n - 1, 0, -1):
+        j = np.int64(h3(seed, epoch * 7 + 2, i) % np.uint64(i + 1))
+        t = order[i]; order[i] = order[j]; order[j] = t
+    m = 0; cross = 0
+    for q in range(n):
+        i = order[q]
+        if used[i]: continue
+        r = h3(seed, epoch * 7 + 3, i)
+        if (r & np.uint64(0xFFFFFF)) < np.uint64(cnp_thr):
+            nb_ = np.int64(smix(r) % np.uint64(n))
+            if nb_ == i: continue
+        else:
+            nn = i // niche_size; k = i % niche_size; row = k // side; col = k % side
+            d = np.int64((r >> np.uint64(24)) & np.uint64(3))
+            if d == 0: row = (row + side - 1) % side
+            elif d == 1: row = (row + 1) % side
+            elif d == 2: col = (col + side - 1) % side
+            else: col = (col + 1) % side
+            nb_ = np.int64(nn * niche_size + row * side + col)
+        if used[nb_]: continue
+        used[i] = True; used[nb_] = True
+        pairs[m, 0] = i; pairs[m, 1] = nb_; m += 1
+        if nb_ // niche_size != i // niche_size: cross += 1
+    return m, cross
+
+@njit(parallel=True, cache=True)
+def mutate(soup, seed, epoch, thr):
+    n = soup.shape[0]
+    for i in prange(n):
+        for j in range(T):
+            r = h3(seed, epoch * 7 + 4, i * T + j)
+            if (r >> np.uint64(34)) < np.uint64(thr):
+                soup[i, j] = np.uint8(r & np.uint64(255))
+
+@njit(parallel=True, cache=True)
+def interact(soup, pairs, m, passed, score_bits, seed, epoch, kind, p_succ, p_base, select_bits):
+    for q in prange(m):
+        a = pairs[q, 0]; b = pairs[q, 1]
+        r = h3(seed, epoch * 7 + 5, a)
+        u = (r >> np.uint64(11)) * (1.0 / 9007199254740992.0)
+        if select_bits:
+            p = p_base + (p_succ - p_base) * (score_bits[a] / 24.0)
+        else:
+            p = p_succ if passed[a] else p_base
+        if u >= p: continue
+        tape = np.empty(N2, np.uint8)
+        for j in range(T):
+            tape[j] = soup[a, j]; tape[T + j] = soup[b, j]
+        evaluate(tape, 8192, kind)
+        for j in range(T):
+            soup[a, j] = tape[j]; soup[b, j] = tape[T + j]
+
+@njit(parallel=True, cache=True)
+def full_correct(soup, niche_size, steps, kind, out):
+    n = soup.shape[0]
+    for i in prange(n):
+        buf = np.zeros(N2, np.uint8); level = i // niche_size; ok = 1
+        for x in range(16):
+            if run_io(soup, i, x, steps, kind, buf) != (target(level, x) & 255):
+                ok = 0; break
+        out[i] = ok
+
+@njit(parallel=True, cache=True)
+def selfrep(soup, idxs, seed, kind, out):
+    # Nachbau von cubff CheckSelfRep: 13 Durchgänge mit Rauschpartner, je 4 weitere Generationen
+    for q in prange(idxs.shape[0]):
+        i = idxs[q]
+        tapes = np.zeros((13, N2), np.uint8)
+        ls = smix(np.uint64(seed) * np.uint64(1000003) + np.uint64(i))
+        for it in range(13):
+            noise = np.empty(T, np.uint8)
+            for j in range(T): noise[j] = np.uint8(smix(ls ^ smix(np.uint64((it + 1) * T + j))) & np.uint64(255))
+            for j in range(T):
+                tapes[it, j] = soup[i, j]; tapes[it, T + j] = noise[j]
+            evaluate(tapes[it], 8192, kind)
+            for g in range(4):
+                for j in range(T):
+                    tapes[it, j] = tapes[it, T + j]; tapes[it, T + j] = noise[j]
+                evaluate(tapes[it], 8192, kind)
+        res0 = 0; res1 = 0
+        for j in range(N2):
+            for a in range(13):
+                if j < T and tapes[a, j] != soup[i, j]: continue
+                c = 1
+                for b in range(a + 1, 13):
+                    if tapes[a, j] == tapes[b, j]: c += 1
+                if c > 3:
+                    if j < T: res0 += 1
+                    else: res1 += 1
+                    break
+        out[q] = min(res0, res1)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--out', required=True); ap.add_argument('--seed', type=int, default=1)
+    ap.add_argument('--epochs', type=int, default=4096); ap.add_argument('--threads', type=int, default=12)
+    ap.add_argument('--niches', type=int, default=8); ap.add_argument('--side', type=int, default=128)
+    ap.add_argument('--cnp', type=float, default=0.05); ap.add_argument('--steps', type=int, default=4096)
+    ap.add_argument('--p_succ', type=float, default=1.0); ap.add_argument('--p_base', type=float, default=0.3)
+    ap.add_argument('--select', default='exact', choices=['exact', 'bits'])
+    ap.add_argument('--log_every', type=int, default=256); ap.add_argument('--ck_every', type=int, default=4096)
+    ap.add_argument('--selfrep_every', type=int, default=4096); ap.add_argument('--selfrep_sample', type=int, default=256)
+    ap.add_argument('--resume', action='store_true')
+    a = ap.parse_args()
+    nb.set_num_threads(a.threads)
+    os.makedirs(a.out, exist_ok=True)
+    ns = a.side * a.side; n = a.niches * ns
+    json.dump(vars(a), open(os.path.join(a.out, 'params.json'), 'w'), indent=1)
+    start = 0
+    cks = sorted(f for f in os.listdir(a.out) if f.startswith('ck_') and f.endswith('.npy'))
+    if a.resume and cks:
+        soup = np.load(os.path.join(a.out, cks[-1])); start = int(cks[-1][3:-4])
+    else:
+        rng = np.random.default_rng(a.seed)
+        soup = rng.integers(0, 256, (n, T), dtype=np.uint8)
+        cop = np.full(T, ord('a'), np.uint8); cop[:6] = np.frombuffer(b'{[.>{]', np.uint8); cop[-6:] = np.frombuffer(b']{>.[{', np.uint8)
+        soup[0::2] = cop
+    prev = soup.copy(); prev[:, 0] ^= 1  # alle gelten beim Start als geboren
+    passed = np.zeros(n, np.bool_); sbits = np.zeros(n, np.int32); births = np.zeros(n, np.int64)
+    order = np.zeros(n, np.int64); used = np.zeros(n, np.bool_); pairs = np.zeros((n // 2, 2), np.int64)
+    fullc = np.zeros(n, np.uint8)
+    thr = int(round((1 / 4096) * 2 ** 30)); cnp_thr = int(round(a.cnp * 2 ** 24))
+    sel_bits = a.select == 'bits'
+    logp = os.path.join(a.out, 'task_log.csv')
+    if not (a.resume and os.path.exists(logp)):
+        open(logp, 'w').write('epoch,niche,level,pass_frac,full_frac,births_per_tape,selfrep_frac,cross_frac,pair_frac,sec_per_epoch\n')
+    t0 = time.time(); last = start
+    for ep in range(start, a.epochs + 1):
+        task_step(soup, prev, passed, sbits, ns, a.seed, ep, a.steps, KIND, sel_bits, births)
+        if ep % a.log_every == 0:
+            full_correct(soup, ns, a.steps, KIND, fullc)
+            sr = np.full(a.niches, -1.0)
+            if ep % a.selfrep_every == 0:
+                idxs = np.array([nn * ns + (j * 40503) % ns for nn in range(a.niches) for j in range(a.selfrep_sample)], np.int64)
+                out = np.zeros(idxs.shape[0], np.int64)
+                selfrep(soup, idxs, a.seed * 7919 + ep, KIND, out)
+                sr = (out.reshape(a.niches, a.selfrep_sample) >= 5).mean(1)
+        m, cross = make_pairs(n, ns, a.side, cnp_thr, a.seed, ep, order, used, pairs)
+        mutate(soup, a.seed, ep, thr)
+        interact(soup, pairs, m, passed, sbits, a.seed, ep, KIND, a.p_succ, a.p_base, sel_bits)
+        if ep % a.log_every == 0:
+            dt = (time.time() - t0) / max(ep - last, 1); t0 = time.time(); last = ep
+            pf = passed.reshape(a.niches, ns).mean(1); ff = fullc.reshape(a.niches, ns).mean(1)
+            bt = births.reshape(a.niches, ns).sum(1) / (ns * a.log_every); births[:] = 0
+            with open(logp, 'a') as f:
+                for nn in range(a.niches):
+                    f.write(f'{ep},{nn},{nn % 8},{pf[nn]:.5f},{ff[nn]:.5f},{bt[nn]:.4f},{sr[nn]:.4f},{cross / max(m, 1):.4f},{2 * m / n:.4f},{dt:.4f}\n')
+        if ep > 0 and ep % a.ck_every == 0:
+            np.save(os.path.join(a.out, f'ck_{ep:09d}.npy.tmp.npy'), soup)
+            os.replace(os.path.join(a.out, f'ck_{ep:09d}.npy.tmp.npy'), os.path.join(a.out, f'ck_{ep:09d}.npy'))
+            for old in sorted(f for f in os.listdir(a.out) if f.startswith('ck_') and f.endswith('.npy'))[:-3]:
+                pass  # alte Checkpoints bleiben erhalten (Originalstände), Platz: 8 MB je Stück
+    open(os.path.join(a.out, 'DONE'), 'w').write(str(a.epochs))
+
+if __name__ == '__main__':
+    main()

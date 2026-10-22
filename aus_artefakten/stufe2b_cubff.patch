@@ -1,0 +1,606 @@
+diff --git a/bff.inc.h b/bff.inc.h
+index 152cd1d..e7a4542 100644
+--- a/bff.inc.h
++++ b/bff.inc.h
+@@ -387,6 +387,40 @@ struct Bff {
+ 
+     return i - nskip;
+   }
++
++#ifndef BFF_CUSTOM_LOGIC
++  // Stufe 2b: wie Evaluate, merkt aber, welche Stellen der zweiten Hälfte
++  // (des Programms im Aufgabentest) ein Kopf liest oder schreibt.
++  static constexpr bool kHasMaskedEvaluate = true;
++  static __device__ __host__ bool IsInert(uint8_t c) {
++    BffOp k = GetOpKind(c);
++    return k == BffOp::kNull || k == BffOp::kNoop;
++  }
++  static __device__ void EvaluateMasked(uint8_t *tape, size_t stepcount,
++                                        uint64_t &mask) {
++    int pos = 0;
++    int head0_pos = 0;
++    int head1_pos = 0;
++    InitialState(tape, head0_pos, head1_pos, pos);
++    for (size_t i = 0; i < stepcount; i++) {
++      head0_pos = head0_pos & (2 * kSingleTapeSize - 1);
++      head1_pos = head1_pos & (2 * kSingleTapeSize - 1);
++      BffOp op = GetOpKind(tape[pos]);
++      bool t0 = op == BffOp::kPlus || op == BffOp::kMinus ||
++                op == BffOp::kCopy01 || op == BffOp::kCopy10 ||
++                op == BffOp::kLoopStart || op == BffOp::kLoopEnd;
++      bool t1 = op == BffOp::kCopy01 || op == BffOp::kCopy10;
++      if (t0 && head0_pos >= kSingleTapeSize)
++        mask |= 1ULL << (head0_pos - kSingleTapeSize);
++      if (t1 && head1_pos >= kSingleTapeSize)
++        mask |= 1ULL << (head1_pos - kSingleTapeSize);
++      EvaluateOne(tape, head0_pos, head1_pos, pos);
++      if (pos < 0) break;
++      pos++;
++      if (pos >= 2 * kSingleTapeSize) break;
++    }
++  }
++#endif
+ };
+ 
+ REGISTER(Bff);
+diff --git a/common.h b/common.h
+index c6e4965..2c703d8 100644
+--- a/common.h
++++ b/common.h
+@@ -69,6 +69,20 @@ struct SimulationParams {
+   bool zero_init = false;
+   bool eval_selfrep = false;
+   std::vector<std::vector<uint32_t>> allowed_interactions;
++  // Stufe 2b. Alles aus, solange niches == 0 und task == false.
++  size_t niches = 0;               // Zahl der Nischen; num_programs = niches * niche_side^2
++  size_t niche_side = 128;         // Kantenlänge einer Nische (Torus)
++  uint32_t cnp = 0;                // Anteil Partner aus der ganzen Suppe, Nenner 1<<24
++  bool task = false;               // Test mit Aufgabenleiter, Stufe = Nischenindex
++  size_t learn_trials = 0;         // Lernversuche pro Epoche an der Arbeitskopie
++  size_t io_test_steps = 4096;     // Schrittgrenze im Test
++  uint32_t p_succ = 1u << 30;      // Initiator-Wahrscheinlichkeit bei bestanden, Nenner 1<<30
++  uint32_t p_base = 1u << 30;      // sonst
++  bool start_copier = false;       // jedes zweite Band startet als 2a-Kopierer
++  size_t selfrep_interval = 0;     // Detektor pro Nische alle n Epochen (0 = nie)
++  size_t selfrep_sample = 0;       // Detektor nur auf so vielen Bändern je Nische (0 = alle)
++  bool learn_skip = true;          // neutrale Lernversuche ohne Auswertung annehmen (exakt)
++  std::optional<std::string> task_log = std::nullopt;
+ };
+ 
+ struct SimulationState {
+diff --git a/common_language.h b/common_language.h
+index 04946a6..69da49f 100644
+--- a/common_language.h
++++ b/common_language.h
+@@ -24,6 +24,7 @@
+ #include <functional>
+ #include <random>
+ #include <string>
++#include <type_traits>
+ #include <vector>
+ 
+ #include "common.h"
+@@ -159,7 +160,9 @@ __global__ void MutateAndRunPrograms(uint8_t *programs,
+                                      const uint32_t *shuf_idx, size_t seed,
+                                      uint32_t mutation_prob,
+                                      unsigned long long *insn_count,
+-                                     size_t num_programs, size_t num_indices) {
++                                     size_t num_programs, size_t num_indices,
++                                     const uint8_t *pass = nullptr,
++                                     uint32_t p_succ = 0, uint32_t p_base = 0) {
+   size_t index = GetIndex();
+   uint8_t tape[2 * kSingleTapeSize] = {};
+   if (2 * index >= num_programs) return;
+@@ -180,7 +183,13 @@ __global__ void MutateAndRunPrograms(uint8_t *programs,
+   }
+   bool debug = false;
+   size_t ops;
+-  if (index < num_indices) {
++  bool run = index < num_indices;
++  if (run && pass != nullptr) {  // Stufe 2b: Initiator läuft nur mit Wahrscheinlichkeit p
++    uint64_t r = SplitMix64(seed ^ 0xC0FFEE1234567ULL ^ SplitMix64(index));
++    uint32_t pr = r & ((1ULL << 30) - 1);
++    run = pr < (pass[p1] ? p_succ : p_base);
++  }
++  if (run) {
+     ops = Language::Evaluate(tape, 8 * 1024, debug);
+   } else {
+     ops = 0;
+@@ -192,6 +201,191 @@ __global__ void MutateAndRunPrograms(uint8_t *programs,
+   IncreaseInsnCount(ops, insn_count);
+ }
+ 
++// ---------------- Stufe 2b: Aufgabe, Test und Lerner ----------------
++inline __device__ __host__ int TaskTarget(size_t level, int x) {
++  switch (level % 8) {
++    case 0: return x;
++    case 1: return x + 1;
++    case 2: return 2 * x;
++    case 3: return 3 * x + 1;
++    case 4: return 5 * x + 3;
++    case 5: return x * x;
++    case 6: return x * x + x;
++    default: return 2 * x * x + 1;
++  }
++}
++
++inline __device__ void AtomicAddU64(unsigned long long *p, unsigned long long v) {
++#ifdef __CUDACC__
++  atomicAdd(p, v);
++#else
++  __atomic_add_fetch(p, v, __ATOMIC_RELAXED);
++#endif
++}
++
++// Speicher = Ein/Ausgabe-Band (Byte 0 = x, sonst 0) gefolgt vom Programm.
++// Köpfe und Programmzähler starten bei 0. Ausgabe = Byte 1. Nichts wird zurückgeschrieben.
++template <typename Language>
++__device__ uint8_t RunIOOut(const uint8_t *prog, int x, size_t steps) {
++  uint8_t tape[2 * kSingleTapeSize] = {};
++  tape[0] = (uint8_t)x;
++  for (size_t i = 0; i < kSingleTapeSize; i++) tape[kSingleTapeSize + i] = prog[i];
++  Language::Evaluate(tape, steps, false);
++  return tape[1];
++}
++
++template <typename Language>
++__device__ bool RunIO(const uint8_t *prog, int x, size_t level, size_t steps) {
++  return RunIOOut<Language>(prog, x, steps) == (uint8_t)(TaskTarget(level, x) & 255);
++}
++
++// Hat die Sprache eine Auswertung, die berührte Programmstellen mitschreibt?
++template <typename L, typename = void>
++struct HasMaskedEvaluate : std::false_type {};
++template <typename L>
++struct HasMaskedEvaluate<L, std::void_t<decltype(L::kHasMaskedEvaluate)>>
++    : std::true_type {};
++
++template <typename Language>
++__device__ uint8_t RunIOOutM(const uint8_t *prog, int x, size_t steps,
++                             uint64_t &mask, bool masked) {
++  uint8_t tape[2 * kSingleTapeSize] = {};
++  tape[0] = (uint8_t)x;
++  for (size_t i = 0; i < kSingleTapeSize; i++) tape[kSingleTapeSize + i] = prog[i];
++  if constexpr (HasMaskedEvaluate<Language>::value) {
++    if (masked) {
++      Language::EvaluateMasked(tape, steps, mask);
++      return tape[1];
++    }
++  }
++  Language::Evaluate(tape, steps, false);
++  return tape[1];
++}
++
++template <typename Language>
++__device__ bool IsInertByte(uint8_t c) {
++  if constexpr (HasMaskedEvaluate<Language>::value) {
++    return Language::IsInert(c);
++  } else {
++    return false;
++  }
++}
++
++inline __device__ int CountBits8(uint8_t v) {
++  int c = 0;
++  for (; v; v >>= 1) c += v & 1;
++  return c;
++}
++
++// Punktzahl des Lerners: richtige Bits der Ausgabe über x = 0..15 (0 bis 128).
++// 128 heißt alle 16 Eingaben exakt richtig. Bricht ab, sobald `need` nicht mehr erreichbar ist.
++template <typename Language>
++__device__ int ScoreBits(const uint8_t *prog, size_t level, size_t steps, int need) {
++  int bits = 0;
++  for (int x = 0; x < 16; x++) {
++    uint8_t out = RunIOOut<Language>(prog, x, steps);
++    bits += 8 - CountBits8(out ^ (uint8_t)(TaskTarget(level, x) & 255));
++    if (bits + 8 * (15 - x) < need) return bits;
++  }
++  return bits;
++}
++
++// Wie ScoreBits, sammelt bei masked == true die berührten Programmstellen.
++template <typename Language>
++__device__ int ScoreBitsM(const uint8_t *prog, size_t level, size_t steps,
++                          int need, uint64_t &mask, bool masked) {
++  int bits = 0;
++  for (int x = 0; x < 16; x++) {
++    uint8_t out = RunIOOutM<Language>(prog, x, steps, mask, masked);
++    bits += 8 - CountBits8(out ^ (uint8_t)(TaskTarget(level, x) & 255));
++    if (bits + 8 * (15 - x) < need) return bits;
++  }
++  return bits;
++}
++
++constexpr size_t kTaskStats = 6;  // bestanden, voll Kopie, voll Band, Geburten, angenommen, davon ohne Auswertung
++
++template <typename Language>
++__global__ void TaskStep(const uint8_t *programs, uint8_t *pheno, uint8_t *prev,
++                         uint8_t *score, uint8_t *pass, uint64_t *tmask,
++                         bool learn_skip, size_t num_programs,
++                         size_t niche_size, uint64_t epoch_seed,
++                         size_t learn_trials, size_t steps, bool force_birth,
++                         bool measure, unsigned long long *stats) {
++  size_t index = GetIndex();
++  if (index >= num_programs) return;
++  const uint8_t *g = programs + index * kSingleTapeSize;
++  uint8_t *ph = pheno + index * kSingleTapeSize;
++  uint8_t *pv = prev + index * kSingleTapeSize;
++  size_t niche = index / niche_size;
++  size_t level = niche;
++  bool use_skip = learn_skip && HasMaskedEvaluate<Language>::value;
++  bool born = force_birth;
++  for (size_t i = 0; i < kSingleTapeSize && !born; i++) born = g[i] != pv[i];
++  if (born) {
++    for (size_t i = 0; i < kSingleTapeSize; i++) pv[i] = ph[i] = g[i];
++    if (learn_trials > 0) {
++      uint64_t m = 0;
++      score[index] = ScoreBitsM<Language>(ph, level, steps, 0, m, use_skip);
++      tmask[index] = m;
++    } else {
++      score[index] = 0;
++    }
++  }
++  uint64_t rs = SplitMix64(epoch_seed ^ SplitMix64(index + 0x9E3779B9ULL));
++  unsigned long long accepted = 0, skipped = 0;
++  if (learn_trials > 0) {
++    uint8_t cand[kSingleTapeSize];
++    for (size_t t = 0; t < learn_trials && score[index] < 128; t++) {
++      rs = SplitMix64(rs);
++      size_t p = rs % kSingleTapeSize;
++      uint8_t v = (rs >> 8) & 255;
++      // Exakte Abkürzung: Kein Kopf berührt Stelle p, und altes wie neues Byte
++      // sind keine Befehle. Dann ist die Ausgabe für alle 16 Eingaben gleich.
++      if (use_skip && !((tmask[index] >> p) & 1) && IsInertByte<Language>(ph[p]) &&
++          IsInertByte<Language>(v)) {
++        ph[p] = v;
++        accepted++;
++        skipped++;
++        continue;
++      }
++      for (size_t i = 0; i < kSingleTapeSize; i++) cand[i] = ph[i];
++      cand[p] = v;
++      uint64_t m = 0;
++      int s = ScoreBitsM<Language>(cand, level, steps, score[index], m, use_skip);
++      if (s >= score[index]) {
++        for (size_t i = 0; i < kSingleTapeSize; i++) ph[i] = cand[i];
++        score[index] = s;
++        tmask[index] = m;
++        accepted++;
++      }
++    }
++  }
++  int xs[16];
++  for (int i = 0; i < 16; i++) xs[i] = i;
++  for (int k = 0; k < 3; k++) {
++    rs = SplitMix64(rs);
++    int j = k + (int)(rs % (16 - k));
++    int tmp = xs[k]; xs[k] = xs[j]; xs[j] = tmp;
++  }
++  bool ok = RunIO<Language>(ph, xs[0], level, steps) &&
++            RunIO<Language>(ph, xs[1], level, steps) &&
++            RunIO<Language>(ph, xs[2], level, steps);
++  pass[index] = ok;
++  unsigned long long *st = stats + niche * kTaskStats;
++  if (born) AtomicAddU64(st + 3, 1);
++  if (accepted) AtomicAddU64(st + 4, accepted);
++  if (skipped) AtomicAddU64(st + 5, skipped);
++  if (measure) {
++    if (ok) AtomicAddU64(st + 0, 1);
++    bool full_g = ScoreBits<Language>(g, level, steps, 128) == 128;
++    bool full_p = learn_trials > 0 ? score[index] == 128 : full_g;
++    if (full_p) AtomicAddU64(st + 1, 1);
++    if (full_g) AtomicAddU64(st + 2, 1);
++  }
++}
++// ---------------- Ende Stufe 2b ----------------
++
+ template <typename Language>
+ __global__ void RunOneProgram(uint8_t *program, size_t stepcount, bool debug) {
+   size_t ops = Language::Evaluate(program, stepcount, debug);
+@@ -377,6 +571,22 @@ void Simulation<Language>::RunSimulation(
+     programs.Write((const unsigned char *)parsed.data(), parsed.size());
+   }
+ 
++  if (params.start_copier && !params.load_from.has_value()) {
++    // Stufe 2b: jedes zweite Band ist der 2a-Kopierer mit neutralen Füllbytes.
++    std::vector<uint8_t> init(num_programs * kSingleTapeSize);
++    Synchronize();
++    programs.Read(init.data(), init.size());
++    const char head[6] = {'{', '[', '.', '>', '{', ']'};
++    const char tail[6] = {']', '{', '>', '.', '[', '{'};
++    for (size_t n = 0; n < num_programs; n += 2) {
++      uint8_t *p = init.data() + n * kSingleTapeSize;
++      for (size_t i = 0; i < kSingleTapeSize; i++) p[i] = 'a';
++      memcpy(p, head, 6);
++      memcpy(p + kSingleTapeSize - 6, tail, 6);
++    }
++    programs.Write(init.data(), init.size());
++  }
++
+   unsigned long long zero = 0;
+   insn_count.Write(&zero, 1);
+ 
+@@ -404,6 +614,36 @@ void Simulation<Language>::RunSimulation(
+ 
+   DeviceMemory<uint32_t> shuf_idx(num_programs);
+ 
++  // Stufe 2b: Puffer für Arbeitskopie, Geburtserkennung, Punktzahl, Testergebnis.
++  bool task_on = params.task;
++  size_t niche_size =
++      params.niches ? params.niche_side * params.niche_side : num_programs;
++  size_t num_niches = params.niches ? params.niches : 1;
++  DeviceMemory<uint8_t> pheno(task_on ? num_programs * kSingleTapeSize : 1);
++  DeviceMemory<uint8_t> prev(task_on ? num_programs * kSingleTapeSize : 1);
++  DeviceMemory<uint8_t> tscore(task_on ? num_programs : 1);
++  DeviceMemory<uint8_t> tpass(task_on ? num_programs : 1);
++  DeviceMemory<uint64_t> tmask(task_on ? num_programs : 1);
++  // Zeitmessung pro Abschnitt (Sekunden seit der letzten Logzeile)
++  double t_pair = 0, t_task = 0, t_run = 0, t_cb = 0;
++  auto tnow = [] { return std::chrono::high_resolution_clock::now(); };
++  auto tsec = [](auto a, auto b) {
++    return std::chrono::duration_cast<std::chrono::microseconds>(b - a).count() * 1e-6;
++  };
++  DeviceMemory<unsigned long long> tstats(num_niches * kTaskStats);
++  std::vector<unsigned long long> tstats_host(num_niches * kTaskStats, 0);
++  tstats.Write(tstats_host.data(), tstats_host.size());
++  size_t last_cross_pairs = 0, last_pairs = 0;  // Paare über Nischengrenzen (letzte Epoche)
++  bool first_task_epoch = true;  // Arbeitskopien werden nicht gespeichert: nach --load neu geboren
++  FILE *task_log = nullptr;
++  if (task_on && params.task_log.has_value()) {
++    task_log = CheckFopen(params.task_log->c_str(), "w");
++    fprintf(task_log,
++            "epoch,niche,level,pass_frac,full_pheno_frac,full_geno_frac,"
++            "births,accepted,skipped,selfrep_frac,cross_frac,pair_frac,"
++            "t_pair,t_task,t_run,t_cb\n");
++  }
++
+   std::vector<uint32_t> &s = state.shuffle_idx;
+ 
+   for (size_t i = 0; i < num_programs; i++) {
+@@ -431,8 +671,53 @@ void Simulation<Language>::RunSimulation(
+   auto simulation_start = std::chrono::high_resolution_clock::now();
+   for (;; epoch++) {
+     size_t num_indices = num_programs / 2;
++    auto tp0 = tnow();
+     // Shuffle indices.
+-    if (!params.allowed_interactions.empty()) {
++    if (params.niches > 0) {
++      // Stufe 2b: Partner zu (1 - cnp) ein von-Neumann-Nachbar in der eigenen
++      // Nische (Torus), zu cnp ein beliebiges Band. Jedes Band höchstens einmal.
++      size_t side = params.niche_side;
++      for (size_t i = 0; i < num_programs; i++) {
++        shuffle_tmp_buf[i] = i;
++        used_program[i] = false;
++      }
++      do_shuffle(shuffle_tmp_buf.data(),
++                 shuffle_tmp_buf.data() + shuffle_tmp_buf.size(), epoch);
++      num_indices = 0;
++      last_cross_pairs = 0;
++      for (size_t i : shuffle_tmp_buf) {
++        if (used_program[i]) continue;
++        uint64_t r = seed(seed(epoch) ^ seed(i) ^ 0x5EED2B);
++        size_t neigh;
++        if ((r & 0xFFFFFF) < params.cnp) {
++          neigh = SplitMix64(r) % num_programs;
++          if (neigh == i) continue;
++        } else {
++          size_t n = i / niche_size, k = i % niche_size;
++          size_t row = k / side, col = k % side;
++          switch ((r >> 24) & 3) {
++            case 0: row = (row + side - 1) % side; break;
++            case 1: row = (row + 1) % side; break;
++            case 2: col = (col + side - 1) % side; break;
++            default: col = (col + 1) % side; break;
++          }
++          neigh = n * niche_size + row * side + col;
++        }
++        if (used_program[neigh]) continue;
++        used_program[i] = used_program[neigh] = true;
++        s[num_indices * 2] = i;
++        s[num_indices * 2 + 1] = neigh;
++        num_indices++;
++        if (neigh / niche_size != i / niche_size) last_cross_pairs++;
++      }
++      last_pairs = num_indices;
++      size_t idx = num_indices * 2;
++      for (size_t i = 0; i < num_programs; i++) {
++        if (!used_program[i]) {
++          s[idx++] = i;
++        }
++      }
++    } else if (!params.allowed_interactions.empty()) {
+       for (size_t i = 0; i < num_programs; i++) {
+         shuffle_tmp_buf[i] = i;
+         used_program[i] = false;
+@@ -486,14 +771,37 @@ void Simulation<Language>::RunSimulation(
+     }
+ 
+     shuf_idx.Write(s.data(), num_programs);
++    auto tp1 = tnow();
++
++    if (task_on) {
++      bool measure_epoch = epoch % params.callback_interval == 0;
++      RUN((num_programs + kNumThreads - 1) / kNumThreads, kNumThreads,
++          TaskStep<Language>, programs.Get(), pheno.Get(), prev.Get(),
++          tscore.Get(), tpass.Get(), tmask.Get(), params.learn_skip,
++          num_programs, niche_size, seed(epoch) ^ 0x7A5C0DEULL,
++          params.learn_trials, params.io_test_steps, first_task_epoch,
++          measure_epoch, tstats.Get());
++      first_task_epoch = false;
++      Synchronize();
++    }
++    auto tp2 = tnow();
+ 
+     RUN((num_programs + 2 * kNumThreads - 1) / (2 * kNumThreads), kNumThreads,
+         MutateAndRunPrograms<Language>, programs.Get(), shuf_idx.Get(),
+         seed(epoch), params.mutation_prob, insn_count.Get(), num_programs,
+-        num_indices);
++        num_indices, task_on ? tpass.Get() : nullptr, params.p_succ,
++        params.p_base);
++    if (task_on) {
++      Synchronize();
++      auto tp3 = tnow();
++      t_pair += tsec(tp0, tp1);
++      t_task += tsec(tp1, tp2);
++      t_run += tsec(tp2, tp3);
++    }
+     num_runs += num_indices;
+ 
+     if (epoch % params.callback_interval == 0) {
++      auto tcb0 = tnow();
+       auto stop = std::chrono::high_resolution_clock::now();
+       Synchronize();
+       unsigned long long insn;
+@@ -567,6 +875,55 @@ void Simulation<Language>::RunSimulation(
+         Synchronize();
+         result.Read(state.replication_per_prog.data(), num_programs);
+       }
++      if (task_on && task_log) {
++        std::vector<double> selfrep_frac(num_niches, -1.0);
++        if (params.selfrep_interval && epoch % params.selfrep_interval == 0) {
++          // Stichprobe: k Bänder je Nische (k = alle, wenn 0). Platz j * 40503 mod
++          // Nischengröße: verschiedene Plätze für j < k, gerade und ungerade gemischt,
++          // über das ganze Gitter gestreut (Nischengröße ist eine Zweierpotenz).
++          size_t k = (params.selfrep_sample && params.selfrep_sample < niche_size)
++                         ? params.selfrep_sample : niche_size;
++          size_t ns = num_niches * k;
++          std::vector<uint8_t> samp(ns * kSingleTapeSize);
++          for (size_t n = 0; n < num_niches; n++)
++            for (size_t j = 0; j < k; j++) {
++              size_t pos = k == niche_size ? j : (j * 40503ULL) % niche_size;
++              memcpy(samp.data() + (n * k + j) * kSingleTapeSize,
++                     state.soup.data() + (n * niche_size + pos) * kSingleTapeSize,
++                     kSingleTapeSize);
++            }
++          DeviceMemory<uint8_t> sdev(ns * kSingleTapeSize);
++          sdev.Write(samp.data(), samp.size());
++          DeviceMemory<size_t> result(ns);
++          RUN(ns / kNumThreads, kNumThreads, CheckSelfRep<Language>, sdev.Get(),
++              seed(epoch), ns, result.Get(), false);
++          Synchronize();
++          std::vector<size_t> rep(ns);
++          result.Read(rep.data(), ns);
++          for (size_t n = 0; n < num_niches; n++) {
++            size_t c = 0;
++            for (size_t j = 0; j < k; j++) c += rep[n * k + j] >= kSelfrepThreshold;
++            selfrep_frac[n] = c * 1.0 / k;
++          }
++        }
++        Synchronize();
++        tstats.Read(tstats_host.data(), tstats_host.size());
++        for (size_t n = 0; n < num_niches; n++) {
++          const unsigned long long *st = tstats_host.data() + n * kTaskStats;
++          fprintf(task_log,
++                  "%zu,%zu,%zu,%.5f,%.5f,%.5f,%llu,%llu,%llu,%.5f,%.5f,%.5f,"
++                  "%.4f,%.4f,%.4f,%.4f\n",
++                  epoch + 1, n, n % 8, st[0] * 1.0 / niche_size,
++                  st[1] * 1.0 / niche_size, st[2] * 1.0 / niche_size, st[3],
++                  st[4], st[5], selfrep_frac[n],
++                  last_pairs ? last_cross_pairs * 1.0 / last_pairs : -1.0,
++                  last_pairs * 2.0 / num_programs, t_pair, t_task, t_run, t_cb);
++        }
++        fflush(task_log);
++        t_pair = t_task = t_run = t_cb = 0;
++        std::fill(tstats_host.begin(), tstats_host.end(), 0ULL);
++        tstats.Write(tstats_host.data(), tstats_host.size());
++      }
+       if (params.save_to.has_value() && (epoch % params.save_interval == 0)) {
+         std::vector<char> save_path(params.save_to->size() + 20);
+         snprintf(save_path.data(), save_path.size(), "%s/%010zu.dat",
+@@ -585,6 +942,7 @@ void Simulation<Language>::RunSimulation(
+       num_runs = 0;
+       start = std::chrono::high_resolution_clock::now();
+       insn_count.Write(&zero, 1);
++      if (task_on) t_cb += tsec(tcb0, tnow());
+     }
+ 
+     if (params.reset_interval.has_value() &&
+@@ -594,4 +952,5 @@ void Simulation<Language>::RunSimulation(
+       reset_index++;
+     }
+   }
++  if (task_log) fclose(task_log);
+ }
+diff --git a/main.cc b/main.cc
+index 2bbd34f..f523a01 100644
+--- a/main.cc
++++ b/main.cc
+@@ -210,6 +210,20 @@ FLAG(std::string, draw_to_2d, "",
+      "be a square number)");
+ FLAG(size_t, grid_width_2d, 0, "width of the 2d grid");
+ FLAG(bool, disable_output, false, "disable printing to stdout");
++// Stufe 2b
++FLAG(size_t, niches, 0, "number of niches (0 = off); num must be niches*niche_side^2");
++FLAG(size_t, niche_side, 128, "side length of a niche grid (torus)");
++FLAG(double, cnp, 0.05, "probability that a partner is drawn from the whole soup");
++FLAG(bool, task, false, "enable the task ladder test (level = niche index)");
++FLAG(size_t, learn_trials, 0, "lifetime learning trials per epoch on the working copy");
++FLAG(size_t, io_test_steps, 4096, "step limit for the task test");
++FLAG(double, p_succ, 1.0, "initiator probability after passing the test");
++FLAG(double, p_base, 0.3, "initiator probability otherwise");
++FLAG(bool, start_copier, false, "every second tape starts as the stage 2a copier");
++FLAG(size_t, selfrep_interval, 0, "per-niche self-replicator detector interval (0 = never)");
++FLAG(std::optional<std::string>, task_log, std::nullopt, "per-niche task log file");
++FLAG(size_t, selfrep_sample, 0, "detector sample per niche (0 = all tapes)");
++FLAG(bool, learn_skip, true, "accept provably neutral learning trials without evaluation (--nolearn_skip disables)");
+ FLAG(std::optional<size_t>, stopping_selfrep_count, std::nullopt,
+      "stop when that many programs appear to be self-replicators");
+ 
+@@ -230,6 +244,45 @@ int main(int argc, char **argv) {
+   params.eval_selfrep = GetFlag(FLAGS_eval_selfrep);
+   params.save_to = GetFlag(FLAGS_checkpoint_dir);
+   params.save_interval = GetFlag(FLAGS_save_interval);
++  params.niches = GetFlag(FLAGS_niches);
++  params.niche_side = GetFlag(FLAGS_niche_side);
++  params.cnp = std::round(GetFlag(FLAGS_cnp) * (1 << 24));
++  params.task = GetFlag(FLAGS_task);
++  params.learn_trials = GetFlag(FLAGS_learn_trials);
++  params.io_test_steps = GetFlag(FLAGS_io_test_steps);
++  params.p_succ = std::round(GetFlag(FLAGS_p_succ) * (1 << 30));
++  params.p_base = std::round(GetFlag(FLAGS_p_base) * (1 << 30));
++  params.start_copier = GetFlag(FLAGS_start_copier);
++  params.selfrep_interval = GetFlag(FLAGS_selfrep_interval);
++  params.task_log = GetFlag(FLAGS_task_log);
++  params.selfrep_sample = GetFlag(FLAGS_selfrep_sample);
++  params.learn_skip = GetFlag(FLAGS_learn_skip);
++  if (params.selfrep_sample % 32 != 0) {
++    fprintf(stderr, "selfrep_sample must be a multiple of 32\n");
++    return 1;
++  }
++  if (params.selfrep_sample && params.niches &&
++      (params.niche_side * params.niche_side) & (params.niche_side * params.niche_side - 1)) {
++    fprintf(stderr, "selfrep_sample requires a power-of-two niche size\n");
++    return 1;
++  }
++  if (params.niches > 0 &&
++      params.num_programs != params.niches * params.niche_side * params.niche_side) {
++    fprintf(stderr, "num must equal niches * niche_side^2\n");
++    return 1;
++  }
++  if (params.task && params.niches == 0) {
++    fprintf(stderr, "task requires niches > 0\n");
++    return 1;
++  }
++  if (params.learn_trials > 0 && !params.task) {
++    fprintf(stderr, "learn_trials requires task\n");
++    return 1;
++  }
++  if (params.niches > 0 && !GetFlag(FLAGS_interaction_pattern).empty()) {
++    fprintf(stderr, "niches and interaction pattern are incompatible\n");
++    return 1;
++  }
+   if (params.fixed_shuffle &&
+       (params.num_programs & (params.num_programs - 1)) != 0) {
+     fprintf(stderr, "#programs must be a power of two for fixed shuffle\n");
+@@ -322,6 +375,10 @@ int main(int argc, char **argv) {
+   }
+ 
+   params.callback_interval = print_interval;
++  if (params.selfrep_interval % print_interval != 0) {
++    fprintf(stderr, "selfrep interval must be divisible by print interval\n");
++    return 1;
++  }
+ 
+   auto run_flag = GetFlag(FLAGS_run);
+   auto lang = GetFlag(FLAGS_lang);

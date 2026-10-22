@@ -1,0 +1,20 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\lern256_A_L256",
+ "seed": 1,
+ "epochs": 8192,
+ "threads": 12,
+ "niches": 3,
+ "side": 128,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "select": "exact",
+ "log_every": 128,
+ "ck_every": 1024,
+ "selfrep_every": 4096,
+ "selfrep_sample": 256,
+ "resume": false,
+ "learn": 256,
+ "noskip": false
+}

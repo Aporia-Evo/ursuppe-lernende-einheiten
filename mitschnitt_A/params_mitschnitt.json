@@ -1,0 +1,19 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\mitschnitt_A",
+ "seed": 1,
+ "epochs": 9216,
+ "threads": 12,
+ "niches": 3,
+ "side": 128,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "log_every": 128,
+ "ck_every": 1024,
+ "learn": 256,
+ "log_niche": 2,
+ "parent_thr": 56,
+ "flush_every": 64,
+ "nolog": false
+}

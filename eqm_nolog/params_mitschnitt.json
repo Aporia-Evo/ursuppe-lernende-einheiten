@@ -1,0 +1,19 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\eqm_nolog",
+ "seed": 1,
+ "epochs": 8256,
+ "threads": 12,
+ "niches": 3,
+ "side": 128,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "log_every": 16,
+ "ck_every": 64,
+ "learn": 256,
+ "log_niche": 2,
+ "parent_thr": 56,
+ "flush_every": 64,
+ "nolog": true
+}

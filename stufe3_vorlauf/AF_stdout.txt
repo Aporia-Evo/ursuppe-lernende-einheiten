@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\joach\Documents\ursuppe_2b\soup3.py", line 433, in <module>
+    main()
+  File "C:\Users\joach\Documents\ursuppe_2b\soup3.py", line 426, in main
+    np.save(os.path.join(a.out, f'ck_{ep:09d}.npy.tmp.npy'), soup)
+  File "C:\Users\joach\.claude-science\conda\envs\python\Lib\site-packages\numpy\lib\_npyio_impl.py", line 572, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle)
+  File "C:\Users\joach\.claude-science\conda\envs\python\Lib\site-packages\numpy\lib\_format_impl.py", line 772, in write_array
+    array.tofile(fp)
+OSError: 5242880 requested and 0 written

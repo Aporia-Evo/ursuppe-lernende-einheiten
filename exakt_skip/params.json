@@ -1,0 +1,20 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\exakt_skip",
+ "seed": 1,
+ "epochs": 256,
+ "threads": 3,
+ "niches": 2,
+ "side": 32,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "select": "exact",
+ "log_every": 64,
+ "ck_every": 256,
+ "selfrep_every": 256,
+ "selfrep_sample": 64,
+ "resume": false,
+ "learn": 4,
+ "noskip": false
+}

@@ -1,0 +1,20 @@
+{
+ "out": "C:\\Users\\joach\\Documents\\ursuppe_2b\\seeds\\B_s3",
+ "seed": 3,
+ "epochs": 4096,
+ "threads": 3,
+ "niches": 3,
+ "side": 128,
+ "cnp": 0.05,
+ "steps": 4096,
+ "p_succ": 1.0,
+ "p_base": 0.3,
+ "select": "exact",
+ "log_every": 128,
+ "ck_every": 1024,
+ "selfrep_every": 4096,
+ "selfrep_sample": 256,
+ "resume": true,
+ "learn": 0,
+ "noskip": false
+}

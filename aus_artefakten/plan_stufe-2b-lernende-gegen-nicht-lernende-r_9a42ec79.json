@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "created_at": "2026-10-18T09:01:23.223Z",
+  "task_summary": "Stufe 2b: lernende gegen nicht lernende Replikatoren in Nischen (cubff, Colab)",
+  "agents": [],
+  "phases": [
+    {
+      "name": "Plan",
+      "delegations": [
+        {
+          "steps": [
+            {
+              "title": "Entwurf und Pilot-Vorhersage schreiben",
+              "description": "stufe2b_ENTWURF.md mit Frage, Aufbau und Parametern. Grundlage ist das Z80-Paper 2607.09211, angepasst an BFF: 8 Nischen zu je 128 x 128 (2^17 Bänder wie cubff), Paarung zu 95 % mit Nachbarn (von Neumann) und zu 5 % mit beliebigen Bändern aus allen Nischen. Test: Band P1 plus ein 64-Byte-Ein/Ausgabe-Band mit x an Byte 0, 512 Schritte, 3 Eingaben aus 0..15, Ausgabe aus Byte 1, f(x) mod 256. Bestanden ergibt Interaktionswahrscheinlichkeit 1,0, sonst 0,3. Jede Nische hat ein eigenes Polynom einer Leiter (vorläufig x, x+1, 2x, x+3, 3x+1, x^2, x^2+x, x^3). Gelöst heißt: mindestens 10 % der Nische sind auf allen 16 Eingaben richtig. Lerner: Arbeitskopie des Bandes, pro Epoche bis zu L zufällige Byteänderungen an der Kopie, behalten, wenn die Zahl richtiger Eingaben nicht sinkt; die Kopie wird bei Geburt verworfen und nie ins vererbte Band zurückgeschrieben. Ohne Lerner wird das Band selbst getestet. Start mit dem 2a-Kopierer wie in 2a entschieden. Abweichungen vom Z80-Paper werden aufgelistet. Dazu kommt pilot_VORHERSAGE.md mit Uhrzeit und Wahrscheinlichkeiten. Beide Dateien werden als Artefakte gespeichert."
+            },
+            {
+              "title": "cubff um Nischen, Aufgabe und Lerner erweitern",
+              "description": "Fork von cubff bei Commit f212e84 im Arbeitsordner. Neue Schalter, die standardmäßig aus sind, damit das Original unverändert bleibt: --niches, --cnp, --task_ladder, --learn_trials, --p_succ, --p_base, --io_test_steps. Der Code geht in die gemeinsame Sprachdatei, sodass CPU- und CUDA-Build denselben Code nutzen. Neues Log pro Nische und Logintervall: Anteil bestanden, Anteil voll richtig (16 von 16), Geburten, mittlere Lernversuche bis Erfolg; alle 1024 Epochen Kopierfähigkeit mit dem cubff-Detektor (offener Punkt 3 des Handovers). Ergebnis ist ein Patch stufe2b_cubff.patch, der als Artefakt gespeichert wird."
+            },
+            {
+              "title": "Tests in Colab: Regression und Einzeltests",
+              "description": "Notebook 02_stufe2b_tests.ipynb baut CPU- und CUDA-Version. 1) Regression: Mit allen Schaltern aus muss Seed 2 den Übergang bei Epoche 11585 zeigen wie der CPU-Nachbau, damit sind GPU und Patch zugleich geprüft. 2) Handgeschriebene BFF-Programme für f(x)=x und x+1 müssen den Test bestehen, ein falsches Programm nicht. 3) Lerner: ein Programm, das eine Byteänderung von der Lösung entfernt ist, wird gelernt, und das vererbte Band bleibt unverändert. 4) Paarung: Anteil der Paare über Nischengrenzen ist etwa 5 %. Läuft über den Colab-Connector, sonst führt der Nutzer das Notebook aus. Ausgaben werden als Artefakt gesichert."
+            },
+            {
+              "title": "Pilot: Laufzeit und Kalibrierung der Leiter",
+              "description": "Offengelegter Vorlauf, der nicht als Ergebnis zählt. Gemessen werden die Zeit pro Epoche auf der T4 mit L = 0 und mit zwei Werten von L (z. B. 8 und 32) sowie die Polynomstufen, die in einigen tausend Epochen überhaupt gelöst werden. Daraus folgen Epochenzahl, Seedzahl und L für die Hauptläufe innerhalb eines realistischen Colab-Budgets, und die Leiter wird angepasst, falls alle Stufen ungelöst bleiben oder alle sofort gelöst sind. Ergebnis ist pilot_ERGEBNIS.md mit einer Abbildung (gelöste Stufe über Epochen), gespeichert als Artefakt."
+            },
+            {
+              "title": "Hauptvorhersage festlegen und Hauptläufe starten",
+              "description": "stufe2b_VORHERSAGE.md mit Uhrzeit, endgültigen Parametern aus dem Pilot und Vorhersagen mit Wahrscheinlichkeiten. Kernvergleich: lernend gegen nicht lernend bei gleicher Nischenstruktur, gleiche Seeds. Gemessen werden die schwerste gelöste Stufe und die Epoche, in der sie gelöst wurde. Notebook 03_stufe2b_haupt.ipynb mit der Checkpoint- und Fortsetzungslogik aus Fassung 2 des GPU-Notebooks (lokale Checkpoints, Drive nur alle 4096 Epochen, keine Wertung nach Absturz). Fehlgeschlagene Läufe werden behalten und als Nachtrag dokumentiert."
+            },
+            {
+              "title": "Auswertung und Ergebnisbericht",
+              "description": "analyze_2b.py liest die Logs von Drive. Abbildungen: schwerste gelöste Stufe über Epochen je Bedingung (Median und einzelne Seeds), Verteilung der schwersten Stufe je Bedingung, Kopierfähigkeit über die Zeit. Vergleich mit einem Permutationstest über Seeds. stufe2b_ERGEBNIS.md mit Abgleich jeder Vorhersage und einem getrennten Post-hoc-Teil, im schlichten Stil ohne Gedankenstriche. Alle Abbildungen und der Bericht werden als Artefakte gespeichert."
+            }
+          ]
+        }
+      ],
+      "id": "phase-0"
+    }
+  ],
+  "desired_outputs": [
+    "stufe2b_ENTWURF.md und Pilot-Vorhersage",
+    "cubff-Patch mit Nischen, Aufgabe und Lerner (Schalter, Standard aus)",
+    "Colab-Notebook für Tests, Pilot und Hauptläufe",
+    "stufe2b_VORHERSAGE.md vor den Hauptläufen",
+    "stufe2b_ERGEBNIS.md mit Abbildungen und Post-hoc-Teil"
+  ],
+  "feasibility": {
+    "confidence": "medium",
+    "rationale": "Machbar ist der Umbau von cubff und ein kleiner Versuch in Colab. Unsicher ist, ob BFF mit seinen +/- Befehlen in erreichbarer Zeit über die leichtesten Polynomstufen hinauskommt, denn das Z80-Paper brauchte 1 Million Epochen und hat Rechenbefehle. Der Pilot klärt das, bevor die Hauptläufe festgelegt werden. Ohne funktionierenden Colab-Connector läuft jeder Testdurchgang über den Nutzer."
+  }
+}
