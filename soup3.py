@@ -4,7 +4,7 @@ Ursprünglicher Text: Stufe 2b mit Lerner (Bit-Regel, nicht schlechter, exakte A
 Semantik wie stufe2b_cubff.patch, Zufallszahlen anders als cubff (Ergebnisse statistisch, nicht bitgleich vergleichbar).
 Aufruf: python soup2b_lern.py --out DIR --seed S --epochs E [--threads T] [--select exact|bits] [--resume]
 """
-import argparse, json, os, time
+import argparse, json, os, re, time
 import numpy as np, numba as nb
 from numba import njit, prange
 
@@ -358,6 +358,9 @@ def main():
     ap.add_argument('--levels', default=''); ap.add_argument('--rotate', default=''); ap.add_argument('--rot_tasks', default='')
     ap.add_argument('--period', type=int, default=0)
     a = ap.parse_args()
+    # Korrektur 22.10.2026 nach externer Pruefung: sbits wird im Lernpfad nicht berechnet, daher Kombination ablehnen; side 1 erzeugt Selbstpaare
+    if a.learn > 0 and a.select == 'bits': raise SystemExit('--learn > 0 mit --select bits wird nicht unterstuetzt (sbits bliebe null)')
+    if a.side < 2: raise SystemExit('--side muss mindestens 2 sein')
     nb.set_num_threads(a.threads)
     os.makedirs(a.out, exist_ok=True)
     ns = a.side * a.side; n = a.niches * ns
@@ -373,7 +376,7 @@ def main():
         return lv
     json.dump(vars(a), open(os.path.join(a.out, 'params.json'), 'w'), indent=1)
     start = 0
-    cks = sorted(f for f in os.listdir(a.out) if f.startswith('ck_') and f.endswith('.npy'))
+    cks = sorted(f for f in os.listdir(a.out) if re.fullmatch(r'ck_\d{9}\.npy', f))  # Korrektur 22.10.2026: Teildateien ck_*.npy.tmp.npy ausschliessen
     if a.resume and cks:
         soup = np.load(os.path.join(a.out, cks[-1])); start = int(cks[-1][3:-4])
     else:

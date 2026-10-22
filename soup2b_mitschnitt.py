@@ -2,7 +2,7 @@
 # Nutzt die unveraenderten Funktionen aus soup2b_lern.py. Die Hauptschleife ist dieselbe,
 # es kommen nur Kopien des Suppenzustands und Protokollschritte hinzu.
 # Aufruf: python soup2b_mitschnitt.py --out DIR --epochs E --learn L [--log_niche 2] [--nolog]
-import os, sys, json, time, argparse
+import os, re, sys, json, time, argparse
 import numpy as np
 import numba as nb
 from numba import njit
@@ -37,10 +37,11 @@ def main():
     ap.add_argument('--log_niche', type=int, default=2); ap.add_argument('--parent_thr', type=int, default=56)
     ap.add_argument('--flush_every', type=int, default=64); ap.add_argument('--nolog', action='store_true')
     a = ap.parse_args()
+    if a.side < 2: raise SystemExit('--side muss mindestens 2 sein')  # Korrektur 22.10.2026
     nb.set_num_threads(a.threads)
     ns = a.side * a.side; n = a.niches * ns; T = S.T; KIND = S.KIND
     json.dump(vars(a), open(os.path.join(a.out, 'params_mitschnitt.json'), 'w'), indent=1)
-    cks = sorted(f for f in os.listdir(a.out) if f.startswith('ck_') and f.endswith('.npy'))
+    cks = sorted(f for f in os.listdir(a.out) if re.fullmatch(r'ck_\d{9}\.npy', f))  # Korrektur 22.10.2026: Teildateien ausschliessen
     soup = np.load(os.path.join(a.out, cks[-1])); start = int(cks[-1][3:-4])
     prev = soup.copy(); prev[:, 0] ^= 1
     passed = np.zeros(n, np.bool_); births = np.zeros(n, np.int64)
@@ -153,8 +154,12 @@ def main():
     if not a.nolog:
         flush(a.epochs)
         alive = np.arange(lo, hi)
+        # Korrektur 22.10.2026 nach externer Pruefung: Baender, die nach dem letzten Pruefschritt geboren wurden, tragen sonst cap und pheno des Vorgaengers
+        akt = ~(soup[alive] != prev[alive]).any(1)
+        capv = np.where(akt, (pscore[alive] >= 128).astype(np.uint8), np.uint8(255))
+        phv = np.where(akt[:, None], pheno[alive], soup[alive])
         np.savez_compressed(os.path.join(ld, 'lebend_am_ende.npz'), id=ids[alive], slot=alive, birth_ep=birth_ep[alive],
-                            cap=(pscore[alive] >= 128).astype(np.uint8), geno=soup[alive], pheno=pheno[alive])
+                            cap=capv, geno=soup[alive], pheno=phv, zustand_aktuell=akt)
     np.save(os.path.join(a.out, 'pheno_ende.npy'), pheno)
     open(os.path.join(a.out, 'DONE'), 'w').write(str(a.epochs))
 

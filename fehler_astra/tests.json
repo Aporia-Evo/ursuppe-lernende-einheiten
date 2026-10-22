@@ -1,0 +1,23 @@
+{
+ "F1": {
+  "rc": 0,
+  "gleich": true
+ },
+ "F2": {
+  "rc": 0,
+  "gleich": true
+ },
+ "F3": {
+  "rc": 1,
+  "meldung": "--learn > 0 mit --select bits wird nicht unterstuetzt (sbits bliebe null)"
+ },
+ "F4": {
+  "rc": 0,
+  "erste_epoche": "64",
+  "fehler": ""
+ },
+ "F5": {
+  "rc": 1,
+  "meldung": "--side muss mindestens 2 sein"
+ }
+}
