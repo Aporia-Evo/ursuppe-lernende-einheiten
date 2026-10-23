@@ -1,5 +1,7 @@
 # stufe3_zweig_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 23.10.2026 13:14: Nach dem Review vom 23.10. sind zwei Formulierungen enger gefasst, die Regelzeile und der Schluss der Nachauswertung. Im Chat hatte ich außerdem geschrieben, Bitgewinne beschleunigten den Verlust. Das ist nur eine Vermutung. Fassung 1 bleibt als frühere Version erhalten, die Zahlen sind unverändert.
+
 Geschrieben 23.10.2026 12:23. Vorhersage: stufe3_zweig_VORHERSAGE.md (23.10.2026 10:39). Gerechnet auf dem Hub mit 16 Threads in 92 Minuten: Zweige 59 Minuten, Zielsuche an 19656 Zuständen 33 Minuten. Rohdaten in ursuppe_2b\stufe3_zweig_lauf\zweig_out\zweig.npz, Auswertung mit stufe3_zweig_auswertung.py nach stufe3_zweig_auswertung.json.
 
 ## Kurzfassung
@@ -35,7 +37,7 @@ Kontrolle N1, erste neutrale Befehlsklassenänderung: Zeitpunkt im Median nach 1
 | Z7 | Median r 4096 / vor bei E1 höchstens 0,5 | 0,55 | erfüllt, 0,25 |
 | Z8 | Median Bitgewinn E1 mindestens 2 | 0,50 | erfüllt, 15 |
 
-Regeln: Sofortwirkung nein, Folgewirkung nein, Prozess statt Einzelmutation ja.
+Regeln: Sofortwirkung nein. Regel 2 nicht erfüllt, es gibt also keinen gerichteten Unterschied der Zielanzahl nach 4096 Versuchen. Unterschiede zwischen einzelnen Paaren oder im zeitlichen Verlauf schließt das nicht aus. Prozess statt Einzelmutation ja.
 
 ## Nachauswertung, post hoc
 
@@ -44,7 +46,7 @@ Der Zweig r gewinnt nach dem Verwerfen meist selbst bald Bits. Bei E1 liegen die
 - E1, Zweig a ohne weiteren Bitgewinn nach der ersten Verbesserung: 0,38 nach 1024 und 0,21 nach 4096.
 - N1, beide Zweige ohne Bitgewinn: 0,53 bis 0,61 nach 1024 und 0,21 bis 0,26 nach 4096. Mit Bitgewinn: 0,21 bis 0,24.
 
-Das Bild ist gemischt. Ohne jeden Bitgewinn gehen Ziele auch verloren, bei N1 nach 4096 Versuchen fast genauso stark wie mit Bitgewinn, nur langsamer. Die 233 E1-Leben, deren r-Zweig gar nichts gewinnt und alle Ziele behält, sind eine Auswahl. Vermutlich wird dort überhaupt wenig angenommen, aber das ist nicht geprüft.
+Das Bild ist gemischt. Ohne jeden Bitgewinn gehen Ziele auch verloren, bei N1 nach 4096 Versuchen fast genauso stark wie mit Bitgewinn. Nach 1024 Versuchen ist der Verlust in der Gruppe mit Bitgewinn größer. Dass Bitgewinne den Verlust beschleunigen, ist damit nur eine Vermutung, denn die Gruppen sind nach dem späteren Verlauf gebildet und belegen keinen kausalen Effekt. Die 233 E1-Leben, deren r-Zweig gar nichts gewinnt und alle Ziele behält, sind eine Auswahl. Vermutlich wird dort überhaupt wenig angenommen, aber das ist nicht geprüft.
 
 ## Deutung, vorläufig
 

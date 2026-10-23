@@ -1,0 +1,231 @@
+{
+ "B0_gleich": {
+  "endb": true,
+  "maxf": true,
+  "snapf": true,
+  "tsucc": true,
+  "ninc": true,
+  "endo": true
+ },
+ "pruefung_z0_gleich_PD": 2016,
+ "p100": {
+  "erfolge": 0,
+  "annaeherung_anteil": 0.01488095238095238,
+  "annaeherung_leben": 30,
+  "median_minD_minus_D0": 0.0,
+  "minD_minus_D0_verteilung": {
+   "-2": 30,
+   "-1": 193,
+   "0": 1087,
+   "1": 672,
+   "2": 23,
+   "10": 11
+  },
+  "median_ndist_ende_durch_start": 0.16074929971988797,
+  "ndist_median_ueber_zeit": [
+   738.0,
+   102.0,
+   80.0,
+   92.0,
+   82.0
+  ],
+  "ohne_ziel_ende_anteil": 0.16815476190476192,
+  "maxf_median": 0.0,
+  "maxf_verteilung": {
+   "0": 1294,
+   "1": 704,
+   "2": 18
+  },
+  "bits_mittel_ende": 97.02827380952381,
+  "bits_mittel_start": 89.22222222222223,
+  "bits_mittel_ueber_zeit": [
+   89.222,
+   96.462,
+   96.547,
+   96.61,
+   96.667,
+   96.722,
+   96.768,
+   96.812,
+   96.839,
+   96.86,
+   96.888,
+   96.912,
+   96.942,
+   96.965,
+   96.984,
+   97.002,
+   97.028
+  ],
+  "median_angenommen": 13089.0,
+  "median_verbesserungen": 1.0,
+  "median_neutral_angenommen": 13087.5,
+  "median_muenze_abgelehnt": 0.0,
+  "wegvorschlaege": 14928,
+  "weg_abgelehnt_bits": 8643,
+  "weg_abgelehnt_kopie": 5066,
+  "weg_abgelehnt_muenze": 0,
+  "byte_drift_median_ende": 49.0
+ },
+ "p025": {
+  "erfolge": 0,
+  "annaeherung_anteil": 0.017361111111111112,
+  "annaeherung_leben": 35,
+  "median_minD_minus_D0": 0.0,
+  "minD_minus_D0_verteilung": {
+   "-4": 1,
+   "-3": 1,
+   "-2": 33,
+   "-1": 208,
+   "0": 1228,
+   "1": 500,
+   "2": 8,
+   "10": 37
+  },
+  "median_ndist_ende_durch_start": 0.19786676333621483,
+  "ndist_median_ueber_zeit": [
+   738.0,
+   241.0,
+   132.0,
+   102.0,
+   103.0
+  ],
+  "ohne_ziel_ende_anteil": 0.14682539682539683,
+  "maxf_median": 0.0,
+  "maxf_verteilung": {
+   "0": 1674,
+   "1": 336,
+   "2": 6
+  },
+  "bits_mittel_ende": 97.1889880952381,
+  "bits_mittel_start": 89.22222222222223,
+  "bits_mittel_ueber_zeit": [
+   89.222,
+   96.441,
+   96.552,
+   96.613,
+   96.667,
+   96.742,
+   96.786,
+   96.841,
+   96.891,
+   96.93,
+   96.978,
+   97.019,
+   97.057,
+   97.095,
+   97.124,
+   97.152,
+   97.189
+  ],
+  "median_angenommen": 3268.0,
+  "median_verbesserungen": 1.0,
+  "median_neutral_angenommen": 3266.5,
+  "median_muenze_abgelehnt": 11777.5,
+  "wegvorschlaege": 14935,
+  "weg_abgelehnt_bits": 8775,
+  "weg_abgelehnt_kopie": 1104,
+  "weg_abgelehnt_muenze": 4641,
+  "byte_drift_median_ende": 47.0
+ },
+ "p000": {
+  "erfolge": 0,
+  "annaeherung_anteil": 0.002976190476190476,
+  "annaeherung_leben": 6,
+  "median_minD_minus_D0": 0.0,
+  "minD_minus_D0_verteilung": {
+   "-2": 6,
+   "-1": 198,
+   "0": 1761,
+   "1": 44,
+   "2": 6,
+   "10": 1
+  },
+  "median_ndist_ende_durch_start": 1.0,
+  "ndist_median_ueber_zeit": [
+   738.0,
+   948.0,
+   948.0,
+   948.0,
+   920.0
+  ],
+  "ohne_ziel_ende_anteil": 0.000496031746031746,
+  "maxf_median": 0.0,
+  "maxf_verteilung": {
+   "0": 1995,
+   "1": 21
+  },
+  "bits_mittel_ende": 96.48214285714286,
+  "bits_mittel_start": 89.22222222222223,
+  "bits_mittel_ueber_zeit": [
+   89.222,
+   96.381,
+   96.415,
+   96.427,
+   96.439,
+   96.446,
+   96.448,
+   96.452,
+   96.456,
+   96.46,
+   96.462,
+   96.469,
+   96.47,
+   96.473,
+   96.477,
+   96.48,
+   96.482
+  ],
+  "median_angenommen": 0.0,
+  "median_verbesserungen": 0.0,
+  "median_neutral_angenommen": 0.0,
+  "median_muenze_abgelehnt": 15882.0,
+  "wegvorschlaege": 14943,
+  "weg_abgelehnt_bits": 9454,
+  "weg_abgelehnt_kopie": 0,
+  "weg_abgelehnt_muenze": 5468,
+  "byte_drift_median_ende": 0.0
+ },
+ "vergleich_erfolge": {
+  "nur_025": 0,
+  "nur_100": 0,
+  "p": 1.0
+ },
+ "vergleich_annaeherung": {
+  "nur_025": 30,
+  "nur_100": 25,
+  "p": 0.5900533317766354
+ },
+ "vergleich_minD": {
+  "besser_025": 466,
+  "schlechter_025": 296,
+  "gleich": 1254,
+  "p": 7.891514671347302e-10
+ },
+ "vergleich_bits_ende": {
+  "besser_025": 439,
+  "schlechter_025": 332,
+  "gleich": 1245,
+  "p": 0.0001317651713299873
+ },
+ "vergleich_zielerhalt": {
+  "besser_025": 1009,
+  "schlechter_025": 800,
+  "gleich": 207,
+  "p": 9.801440240604068e-07,
+  "n": 2016
+ },
+ "Lesart": {
+  "L1_bremse_hilft": false,
+  "L2_bremse_blockiert": false,
+  "L3_begrenzt": true,
+  "alle_arme_null_erfolge": true,
+  "teilbedingungen": {
+   "mehr_zielerhalt": true,
+   "mehr_erfolg_sig": false,
+   "mehr_annaeherung_sig": false,
+   "weniger_annaeherung_sig": false,
+   "weniger_bits_sig": false
+  }
+ }
+}
