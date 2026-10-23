@@ -1,12 +1,14 @@
 # stufe3_spur2_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 23.10.2026 10:38: Nach dem Review vom 23.10. ist die Deutung enger gefasst. Geändert sind Kurzfassung Punkt 3, Deutung Punkt 2 und 3 und ein Satz in den Grenzen. Fassung 1 bleibt als frühere Version des Artefakts erhalten. Zahlen und Vorhersagetabelle sind unverändert.
+
 Geschrieben 23.10.2026 09:37. Vorhersage: stufe3_spur2_VORHERSAGE.md (23.10.2026 08:03). Gerechnet auf dem Hub mit 16 Threads: Teil A 45 Minuten, insgesamt 85 Minuten. Rohdaten in ursuppe_2b\stufe3_spur2_lauf\spur2_out\spur2.npz, Auswertung mit stufe3_spur2_auswertung.py nach stufe3_spur2_auswertung.json.
 
 ## Kurzfassung
 
 1. Die nötigen Wegschritte werden vorgeschlagen, im Median 7 je Leben, aber zu 92 Prozent abgelehnt. Häufiger, weil die Bits sinken (8643), als wegen des Kopierschutzes (5066).
 2. Anderen Zielen der Bauformenfamilie nähert sich der Lerner selten. Nur 85 von 2016 Leben (4,2 Prozent) kommen irgendeinem Ziel um mindestens 2 Stellen näher als am Start. Die Annäherung hält meist nur einen Schnappschuss.
-3. Unerwartet war: Schon nach 1024 Versuchen fällt die Zahl gültiger Konstruktionen im Median von 738 auf 112. Etwa 17 Prozent der Zustände haben gar kein gültiges Ziel in der Familie mehr.
+3. Unerwartet war: Schon nach 1024 Versuchen fällt die Zahl gültiger Konstruktionen im Median von 738 auf 112. Etwa 17 Prozent der Zustände haben unter den 50 Bauformen gar keine gültige Konstruktion mehr.
 
 ## Prüfungen
 
@@ -59,12 +61,14 @@ Nach Ansicht der Zahlen gerechnet, nicht vorab festgelegt:
 
 ## Deutung, vorläufig
 
-1. Der Lerner kommt nicht an den Wegschritten vorbei, weil er sie ablehnt. Selten vorgeschlagen werden sie nicht. Das korrigiert die Ursache, die ich in stufe3_spur nahegelegt hatte.
-2. Die Bitgewinne, die der Lerner findet, gehen überwiegend mit Änderungen einher, die das Programm für die Bauformenfamilie unbrauchbar machen. Nach 1024 Versuchen bleibt im Median ein Siebtel der gültigen Konstruktionen übrig. Das ist eine Korrelation in einem Seed, keine nachgewiesene Ursache.
-3. Zusammen spricht das für Teilerfolge in eine Sackgasse: Wer Bits gewinnt, entfernt sich oft von der Familie verträglicher Lösungen. Das passt zu den 90 Prozent aus dem eingeschränkten Modell in stufe3_suche nur bedingt, denn jenes Modell betrachtet Zwischenstufen auf dem Weg, nicht die Bitgewinne außerhalb des Weges.
+1. Für die erfassten Wegvorschläge ist die Ablehnung der Engpass, nicht die Seltenheit der Vorschläge. Von 14928 Wegvorschlägen wurden 1219 angenommen, im Mittel 0,60 je Leben. Das korrigiert die Ursache, die ich in stufe3_spur nahegelegt hatte. Ein ursprüngliches Zielbyte ist im veränderten Programm aber nicht automatisch ein hilfreicher Schritt. Seine Ablehnung kann unter der aktuellen Bewertung richtig sein. Gemessen ist zunächst nur die Unverträglichkeit mit dem früheren Weg.
+2. Höhere Bitwerte gehen in diesen Läufen häufig mit weniger verträglichen Konstruktionen aus der untersuchten Bauformenfamilie einher. Das ist eine Korrelation in einem Seed. Ob einzelne Verbesserungen die Ziele zerstören, ist nicht gezeigt.
+3. Von einer Sackgasse im allgemeinen Sinn kann ich nicht sprechen. Keine gültige Konstruktion unter 50 Bauformen schließt andere Lösungen oder mehrstufige Umbauten nicht aus. Die Zahl gültiger Konstruktionen ist auch keine Erreichbarkeitswahrscheinlichkeit. Die Zahl verschiedener Zielprogramme verläuft fast gleich (Median 738, 102, 90, 80 …), doppelte Konstruktionen erklären den Rückgang also nicht.
+4. Zum Befund aus stufe3_suche, dass 90 Prozent der höher bewerteten Zustände auf einem Lösungsweg bleiben, besteht kein Widerspruch. Dort ging es um den eingeschränkten Raum zwischen Start und gewähltem Ziel. Der echte Lerner verändert zusätzlich viele andere Stellen.
+5. Prüfbare Hypothese für den nächsten Schritt: Die Bitbewertung bevorzugt Zwischenleistungen, die mit den verträglichen Bausteinen nicht zusammenpassen. Weg 2 bleibt damit offen.
 
 ## Grenzen
 
 - Ein Seed, ein Checkpoint, nur die 50 Bauformen. „Kein Ziel“ heißt nur, dass keine dieser 50 Bauformen ein Ziel liefert. D(t) ist eine obere Schranke.
 - 17 Zeitpunkte je Leben, kurze Annäherungen dazwischen sind unsichtbar.
-- Der Zusammenhang zwischen Bitgewinn und Zielverlust ist post hoc und korrelativ.
+- Der Zusammenhang zwischen Bitgewinn und Zielverlust ist post hoc und korrelativ. Ein Vergleich nur mit neutralen Änderungen könnte den Erhalt der Ziele prüfen, aber keine Lösungserfolge vergleichen, denn ohne Bitgewinn erreicht ein Start unter 128 Bits nie eine Lösung.
