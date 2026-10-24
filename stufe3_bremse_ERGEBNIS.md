@@ -1,5 +1,7 @@
 # stufe3_bremse_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 24.10.2026 07:57: Die Annäherungszahlen sind jetzt mit Zeitpunkten und Bedingung ausgewiesen, siehe stufe3_abgleich.json. Die Deutung zur Bremsstärke ist als post hoc gekennzeichnet. Zahlen unverändert, Fassung 1 bleibt erhalten.
+
 Geschrieben 23.10.2026 16:37. Vorhersage: stufe3_bremse_VORHERSAGE.md (23.10.2026 13:15). Gerechnet auf dem Hub mit 16 Threads in 104 Minuten. Die Arme brauchten 44, 12 und 0,3 Minuten, die Zielsuche an 26208 Zuständen 48 Minuten. Rohdaten in ursuppe_2b\stufe3_bremse_lauf\bremse_out\bremse.npz, Auswertung mit stufe3_bremse_auswertung.py nach stufe3_bremse_auswertung.json.
 
 ## Kurzfassung
@@ -30,7 +32,7 @@ Kein Arm findet eine Lösung, nach der Regel gilt deshalb Lesart 3: nur eine beg
 | Wegvorschläge abgelehnt: Bits, Kopie, Münze | 8643, 5066, 0 | 8775, 1104, 4641 | 9454, 0, 5468 |
 | Byte-Drift am Ende, Median | 49 | 47 | 0 |
 
-Die Annäherung ist hier nur an 4 Schnappschüssen gemessen. In spur2 waren es 16, daher dort 4,2 statt hier 1,5 Prozent für denselben Arm.
+Annäherung heißt hier: irgendwann an einem der 4 Schnappschüsse nach 1024, 4096, 8192 und 16384 Versuchen gilt D ≤ D(0) − 2. In spur2 zählte irgendwann an einem der 16 Schnappschüsse im Abstand von 1024 Versuchen, zusätzlich mit D < h_orig. Der Abgleich (stufe3_abgleich.json) zeigt: Programme und D des 100-%-Arms stimmen an den 4 Zeitpunkten in allen 2016 Leben mit spur2 überein. Aus spur2 ergeben sich bei 16 Zeitpunkten 85 Leben, mit und ohne h_orig-Bedingung, bei 4 Zeitpunkten 30 Leben. Der Unterschied zwischen 85 und 30 kommt also allein von den Zeitpunkten. Viele Annäherungen dauern nur einen Schnappschuss.
 
 ## Gepaarte Vergleiche 25 % gegen 100 %
 
@@ -61,7 +63,7 @@ Teilbedingungen der Lesarten: Mehr Zielerhalt ja. Signifikant mehr Erfolge nein,
 1. Unter diesem Budget hilft die Bremse nicht dabei, Lösungen zu finden. Ob sie bei längerer Suche hilft, ist offen.
 2. Der kleinere Abstand bei 25 Prozent (Vorzeichentest) kommt vor allem daher, dass sich die Leben seltener um eine Stelle vom Ziel entfernen (+1: 500 gegen 672 Leben). Echte Annäherung um zwei oder mehr Stellen nimmt nicht signifikant zu. Er spiegelt also eher den Zielerhalt als einen Fortschritt.
 3. Die Bremse blockiert neutrale Wegschritte, genau wie das Review gewarnt hatte. 4641 Wegvorschläge scheitern an der Münze, und der Fortschritt f = 1 sinkt von 704 auf 336 Leben. Die Bits leiden darunter nicht, sie liegen sogar etwas höher.
-4. Eine Bremse auf 25 Prozent ist zu schwach, um die Drift in 16384 Versuchen aufzuhalten. Sie verlangsamt sie nur. Nach 1024 Versuchen sind bei 25 Prozent noch 241 statt 102 Zielprogramme übrig, am Ende 103 gegen 82. Post hoc: Ein wirksamer Test der Drift-Hypothese bräuchte vermutlich eine viel stärkere Bremse oder eine Laufzeit, die zur gebremsten Geschwindigkeit passt.
+4. Die Bremse auf 25 Prozent verlangsamt die Drift nur, sie hält sie in 16384 Versuchen nicht auf. Nach 1024 Versuchen sind bei 25 Prozent noch 241 statt 102 Zielprogramme übrig, am Ende 103 gegen 82. Post hoc könnte man vermuten, eine stärkere Bremse würde mehr zeigen. Das ist eine nachträgliche Erklärung und kein Grund, die vereinbarte Abbruchgrenze zu verschieben. Die Reihe ist abgeschlossen, siehe stufe3_engpass_ABSCHLUSS.md.
 5. Die Entscheidung zwischen Weg 1 und Weg 2 bleibt offen.
 
 ## Grenzen
