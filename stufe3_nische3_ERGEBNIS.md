@@ -1,10 +1,12 @@
 # stufe3_nische3_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 25.10.2026 20:59: Nach dem Review vom 25.10. abends sind Kurzfassung und Deutung enger gefasst. Dazu kommt die Nachauswertung 2 zur Kopierfähigkeit der genetischen 2x+1-Löser (Nachtrag 2 in stufe3_nische3_NACHTRAG.md). Fassung 1 bleibt erhalten, die Zahlen der Fassung 1 sind unverändert.
+
 Geschrieben 25.10.2026 16:31. Vorhersage: stufe3_nische3_VORHERSAGE.md (25.10.2026 09:25). Nachtrag vor der Nachauswertung: stufe3_nische3_NACHTRAG.md (25.10.2026, etwa 14:05). Gerechnet auf dem Hub von etwa 09:30 bis 16:28 Uhr Ortszeit, 12 Arme. Die Hub-Uhr läuft auf UTC und zeigt eine Stunde weniger. Rohdaten in ursuppe_2b\stufe3_nische3_lauf. Auswertung mit stufe3_nische3_auswertung.py, Nachauswertung mit stufe3_nische3_nach.py.
 
 ## Kurzfassung
 
-Nach der wörtlich angewandten Regel lautet die Lesart „Entstehen“. In allen 4 Kandidatenarmen mit Lernen gab es zeitweise genetische 3x-Löser. Die Regel trifft aber nicht, was gemeint war: Es waren nie mehr als 3 gleichzeitig, sie kopieren nicht, und sie entstehen genauso ohne Lernen. Ein verträglicher 3x-Löser ist nicht entstanden.
+Nach der wörtlich angewandten Regel lautet die Lesart „Entstehen“. In allen 4 Kandidatenarmen mit Lernen gab es zeitweise genetische 3x-Löser. Die Regel trifft aber nicht, was gemeint war: Es waren nie mehr als 3 gleichzeitig, und sie entstehen genauso ohne Lernen. Unter den geprüften genetischen 3x-Lösern war kein kopierfähiger. Die 96 Tests sind wegen der Wiederholungen keine 96 unabhängigen Varianten, und kurzlebige Löser zwischen den Messpunkten können unbemerkt geblieben sein. (Fassung 2)
 
 Die Zuwanderung von 2x-Kopierern in die 3x-Nische ist dagegen stark, mit 4000 bis 6400 Plätzen. In der 2x+1-Nische bestehen mit Lernen am Ende 81 bis 93 Prozent die Prüfung. Das liegt weit über dem, was die Genome allein erklären. Außerdem verliert die 2x-Nische mit Lernen genetisches 2x, während die Phänotypen 2x weiter lösen.
 
@@ -77,11 +79,30 @@ Frage 3, Nische 2, K256-Arme:
 
 Die genetischen 2x-Löser nehmen ab Epoche 640 bis 768 ab. Die phänotypischen Volllöser bleiben bei etwa 15500 und die Bestehensquote bei 0,94 bis 0,95. In den K0-Armen bleibt G2x über 15000. Die Nachfahren verlieren also genetisches 2x und lösen 2x weiter durch Lernen. Vorhersage des Nachtrags (P 0,65) erfüllt.
 
+## Nachauswertung 2 (post hoc, Nachtrag 2 vor der Rechnung)
+
+Genetische 2x+1-Löser in Nische 4 nach 1024 Epochen. Dazu G(2x+1) als Mittel der Messpunkte in Epoche 512 bis 639 und 768 bis 1024. Der häufigste Anfang steht für die Stellen 0 bis 20.
+
+| Arm | Löser | davon kopierend | verschieden | G(2x+1) Mittel 512 bis 639 | 768 bis 1024 | häufigster Anfang |
+|---|---|---|---|---|---|---|
+| K0_s11 | 87 | 0 | 77 | 13.3 | 106.4 | `.>{]<[->++<]aaaa{aaa` |
+| K0_s12 | 89 | 0 | 74 | 5.4 | 76.0 | `{{.>{]<[->++<]aaa{aa` |
+| K0_s13 | 3 | 0 | 3 | 0.0 | 1.1 | `{{.>{]<[->++<]aaaa>¿a` |
+| K0_s14 | 56 | 2 | 46 | 0.1 | 25.3 | `.>{]<[->++<]aaaa{aaa>` |
+| K256_s11 | 129 | 11 | 75 | 1.9 | 59.0 | `{{.>{]<[->++<]a+5{` |
+| K256_s12 | 92 | 36 | 67 | 26.1 | 75.6 | `{[.>{]<[->++<]aa>aa` |
+| K256_s13 | 97 | 4 | 72 | 6.7 | 69.2 | `{{.>{]<[->++<]aaa+{aa` |
+| K256_s14 | 83 | 52 | 23 | 1.3 | 49.7 | `{[.>{]<[->++<]aaaa8a+` |
+
+- V1 (mindestens die Hälfte kopiert, P 0,50): verfehlt. Insgesamt kopieren 105 von 636, das sind 16,5 Prozent. In allen vier Schnappschüssen vor 1024 Epochen kopierte keiner.
+- V2 (Anstieg in der zweiten Hälfte bei K0 in mindestens 2 von 4, bei K256 in höchstens 1 von 4, P 0,40): verfehlt. G(2x+1) steigt in der zweiten Hälfte in allen 4 K256-Armen und in 3 von 4 K0-Armen.
+- Beschreibend, nach Ansicht der Zahlen: Viele nicht kopierende Löser haben einen veränderten Kopiervorspann (`{{.>{]…` oder verschoben `.>{]…`). Die kopierenden in K256_s14 haben den unveränderten Vorspann `{[.>{]` und ein `+` im Füllbereich hinter der Schleife. Kopierende genetische 2x+1-Löser entstehen hier also fast nur mit Lernen, 103 gegen 2. Sie tauchen erst zwischen Epoche 768 und 1024 auf. Ob sie sich weiter ausbreiten, ist offen. Eine mögliche Erklärung, die ich nicht geprüft habe: Mit Lernen vermehren sich die zugewanderten 2x-Kopierer in Nische 4 stärker, weil ihre Arbeitskopien bestehen. Das vergrößert das Angebot an Mutationen.
+
 ## Deutung, vorläufig
 
 1. Ein verträgliches genetisches 3x ist in 1024 Epochen nicht entstanden, obwohl zugewanderte 2x-Kopierer die 3x-Nische zu einem Viertel bis einem Drittel füllen und ein kopiererhaltender Weg mit drei Ersetzungen existiert (stufe3_umbau). Die einzigen 3x-Genome sind Kopiervorspann-Varianten, die nicht kopieren.
-2. Lernen nutzt die zugewanderte 2x-Struktur für eine verwandte Aufgabe, 2x+1, ohne dass sie erblich wird. Mit Lernen liegt die Bestehensquote dort weit über dem genetischen Anteil. Die genetischen Volllöser bleiben bei etwa 100. Das ist die Möglichkeit, die das Review genannt hatte: Die 2x-Struktur erleichtert das Lernen weiterer Aufgaben. Gezeigt ist es für die Population, nicht für einzelne Einheiten.
-3. In der 2x-Nische wirkt Lernen umgekehrt: Wo die Aufgabe durch Lernen gelöst wird, geht die genetische Lösung teilweise verloren. Das passt zum Verdeckungseffekt (hiding effect) in der Literatur zu Plastizität, zum Beispiel Paenke et al. 2007. Die genaue Aussage dort habe ich noch nicht nachgelesen.
+2. (Fassung 2) In den untersuchten Populationen ermöglicht Lernen eine hohe Leistung bei 2x+1, ohne dass vollständige genetische Lösungen die Nische übernehmen. Genetische 2x+1-Löser gibt es aber: am Ende etwa 100 je Arm, davon kopieren mit Lernen 103 von 401, ohne Lernen 2 von 235 (Nachauswertung 2). Auf Populationsebene stützen die Ergebnisse einen Nutzen der Einpflanzung zusammen mit Lernen. Ob einzelne Arbeitskopien den zugewanderten 2x-Baustein tatsächlich weiterverwenden, ist offen. Mit Lernen liegt die Bestehensquote dort weit über dem genetischen Anteil. Die genetischen Volllöser bleiben bei etwa 100. Das ist die Möglichkeit, die das Review genannt hatte: Die 2x-Struktur erleichtert das Lernen weiterer Aufgaben. Gezeigt ist es für die Population, nicht für einzelne Einheiten.
+3. (Fassung 2) Bei der zuvor etablierten 2x-Aufgabe bleiben mit Lernen deutlich weniger genetische Löser erhalten als ohne Lernen, während die Leistung der Phänotypen hoch bleibt. Eine mögliche Erklärung ist ein Verdeckungseffekt: Ein genetischer Löser und ein genetisch schlechterer Typ, dessen Arbeitskopie durch Lernen 2x löst, bestehen beide die Prüfung. Dann hat der genetische Löser in diesem Teil der Selektion keinen Vorteil mehr. Der Vergleich mit L = 0 stützt einen Effekt des Lernens. Wie viel davon auf verdeckte genetische Defizite, veränderte Konkurrenz oder Zuwanderung zurückgeht, trennt er nicht. Als theoretischer Rahmen passt Paenke, Sendhoff und Kawecki (2007, American Naturalist): Plastizität kann genetische Anpassung je nach ihrer Wirkung auf die Beziehung zwischen Genotyp und Fitness beschleunigen oder verlangsamen. Ein Nachweis des Mechanismus hier ist das nicht.
 4. Die vorab festgelegte Regel war zu schwach formuliert. Künftige Erfolgsregeln für genetische Löser müssen Kopierfähigkeit verlangen.
 
 ## Grenzen

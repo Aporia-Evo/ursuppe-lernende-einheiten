@@ -17,3 +17,14 @@ Die Lesart „Entstehen“ verlangt nur G3x > 0. Sie verlangt weder Kopierfähig
    - Genom und Arbeitskopie derselben Einheit lassen sich aus diesem Lauf nicht vergleichen, Arbeitskopien wurden nicht gespeichert. Dafür wäre eine deterministische Wiederholung eines Arms mit Mitschnitt der Arbeitskopien nötig. Die Entscheidung darüber trifft der Nutzer.
 3. Verlust genetischen 2x in Nische 2: aus den Messreihen alle 8 Epochen, genetische Volllöser (g2x[2]) gegen phänotypische Volllöser (pheno_eigen[2]) und die Bestehensquote.
    - Vorhersage: Wo g2x[2] sinkt, bleiben pheno_eigen[2] und die Bestehensquote über 0,9 (P 0,65).
+
+
+## Nachtrag 2, 25.10.2026 20:58, vor der Rechnung
+
+Anlass: Review vom 25.10. abends. Frage: Kopieren die etwa 100 genetischen 2x+1-Löser in Nische 4?
+
+Methode: Für jedes Genom in den Schnappschüssen von Nische 4 (256, 512, 768, 1024), das 2x+1 auf allen 16 Eingaben löst, werden selfrep1 (SK 4242, Schwelle 5), die Stellen 0 bis 24 als Text und die Zahl verschiedener solcher Genome bestimmt. Dazu kommt der Verlauf von G(2x+1) alle 8 Epochen aus den Messreihen. Ausgewertet wird getrennt für K256 und K0.
+
+Vorhersagen:
+- V1: In den Schnappschüssen nach 1024 Epochen kopieren mindestens die Hälfte der genetischen 2x+1-Löser, über alle K-Arme zusammen (P 0,50).
+- V2: Falls sie kopieren, steigt G(2x+1) in den K0-Armen in der zweiten Hälfte (Epoche 512 bis 1024) in mindestens 2 von 4 Armen, in den K256-Armen in höchstens 1 von 4 (P 0,40). Die Begründung ist der vermutete Verdeckungseffekt: Mit Lernen besteht ohnehin die Mehrheit.

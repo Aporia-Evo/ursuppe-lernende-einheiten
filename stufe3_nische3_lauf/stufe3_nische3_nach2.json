@@ -1,0 +1,491 @@
+{
+ "K0_s11": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 1,
+    "kopiert": 0,
+    "verschieden": 1,
+    "haeufigste_anfaenge": [
+     [
+      "{Õ.>{]<[->++<]aaaa{aaa>a",
+      1
+     ]
+    ]
+   },
+   "768": {
+    "n": 87,
+    "kopiert": 0,
+    "verschieden": 71,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]aaaa{aaa>a",
+      8
+     ],
+     [
+      "{{.>{]<[->++<]aMaa{aaa>a",
+      6
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{êaa>a",
+      6
+     ]
+    ]
+   },
+   "1024": {
+    "n": 87,
+    "kopiert": 0,
+    "verschieden": 77,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaaa{aaa>aaa",
+      6
+     ],
+     [
+      "{{.>{]<[->++<]aDa>{aaaÛßa",
+      3
+     ],
+     [
+      "{{.>{]<[->++<]aaa{aaa>a",
+      3
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 1,
+  "g2x1_1024": 87,
+  "g2x1_mittel_768_1024": 106.4,
+  "g2x1_mittel_512_640": 13.3
+ },
+ "K0_s12": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "768": {
+    "n": 15,
+    "kopiert": 0,
+    "verschieden": 14,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaa\u000b{aaabaaaa",
+      2
+     ],
+     [
+      ".>{]<[->++<]aaa\u000b{aaaaaaaa",
+      2
+     ],
+     [
+      "\u0000Z.>{^<[->++<]aaa\u000b6aaaaaa",
+      1
+     ]
+    ]
+   },
+   "1024": {
+    "n": 89,
+    "kopiert": 0,
+    "verschieden": 74,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]aaa\u000b{aaaaaa",
+      10
+     ],
+     [
+      ".>{]<[->++<]aaa\u000b{ap!aaaaa",
+      5
+     ],
+     [
+      "{{.>{]<[->++<]aaa§{aaaaaa",
+      4
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 0,
+  "g2x1_1024": 89,
+  "g2x1_mittel_768_1024": 76.0,
+  "g2x1_mittel_512_640": 5.4
+ },
+ "K0_s13": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "768": {
+    "n": 1,
+    "kopiert": 0,
+    "verschieden": 1,
+    "haeufigste_anfaenge": [
+     [
+      "ÿM.>{+<[->++<]aa]<++>-[<+",
+      1
+     ]
+    ]
+   },
+   "1024": {
+    "n": 3,
+    "kopiert": 0,
+    "verschieden": 3,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]aaaa>¿aaaaa",
+      2
+     ],
+     [
+      "\u0000V.>{¿<[->++<]aaaa>¿aaaaa",
+      1
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 0,
+  "g2x1_1024": 3,
+  "g2x1_mittel_768_1024": 1.1,
+  "g2x1_mittel_512_640": 0.0
+ },
+ "K0_s14": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "768": {
+    "n": 3,
+    "kopiert": 0,
+    "verschieden": 3,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaaa\u000eaaa>aîaa",
+      1
+     ],
+     [
+      ".>{]<[->++<]aaaa{aaa>îaa",
+      1
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{aaa>aî",
+      1
+     ]
+    ]
+   },
+   "1024": {
+    "n": 56,
+    "kopiert": 2,
+    "verschieden": 46,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaaa{aaa>aîaa",
+      13
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{aaa>aî",
+      8
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{aaa>î",
+      4
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 0,
+  "g2x1_1024": 56,
+  "g2x1_mittel_768_1024": 25.3,
+  "g2x1_mittel_512_640": 0.1
+ },
+ "K256_s11": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 1,
+    "kopiert": 0,
+    "verschieden": 1,
+    "haeufigste_anfaenge": [
+     [
+      "\u0000\u0014.>{r<[->++<]2>a{Gaaaa/",
+      1
+     ]
+    ]
+   },
+   "768": {
+    "n": 18,
+    "kopiert": 0,
+    "verschieden": 10,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]aaa>{\u001baaa¹a",
+      4
+     ],
+     [
+      "{{.>{]<[->++<]aaa>\u001baaa¹a",
+      3
+     ],
+     [
+      ".>{]<[->++<]aaa{\u001b\u0007>Faaar",
+      2
+     ]
+    ]
+   },
+   "1024": {
+    "n": 129,
+    "kopiert": 11,
+    "verschieden": 75,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]a+5{\u001b\u0007>Faa",
+      18
+     ],
+     [
+      "{[.>{]<[->++<]\u0010aaa{\u001b3+aa>",
+      10
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{\u001baaía",
+      9
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 1,
+  "g2x1_1024": 129,
+  "g2x1_mittel_768_1024": 59.0,
+  "g2x1_mittel_512_640": 1.9
+ },
+ "K256_s12": {
+  "schnapp": {
+   "256": {
+    "n": 1,
+    "kopiert": 0,
+    "verschieden": 1,
+    "haeufigste_anfaenge": [
+     [
+      "{\u0002.>{]<[->++<]aaaa{aaaaaa",
+      1
+     ]
+    ]
+   },
+   "512": {
+    "n": 9,
+    "kopiert": 0,
+    "verschieden": 7,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]a>aa{Oaaaaaaa",
+      2
+     ],
+     [
+      "{{.>{]<[->++<]a>aa{aaaaaa",
+      2
+     ],
+     [
+      "{{.>{]<[->++<]a>aa{gaaaaa",
+      2
+     ]
+    ]
+   },
+   "768": {
+    "n": 65,
+    "kopiert": 0,
+    "verschieden": 50,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]a>aa{aaaaaa",
+      16
+     ],
+     [
+      ".>{]<[->++<]a>aa{aaaaaaaa",
+      8
+     ],
+     [
+      "{{.>{]<[->++<]a>aa{Oaaaaa",
+      3
+     ]
+    ]
+   },
+   "1024": {
+    "n": 92,
+    "kopiert": 36,
+    "verschieden": 67,
+    "haeufigste_anfaenge": [
+     [
+      "{[.>{]<[->++<]a\u0002a>aaaaaa",
+      22
+     ],
+     [
+      "{{.>{]<[->++<]a\u0002a>aaaaaa",
+      15
+     ],
+     [
+      ".>{]<[->++<]a\u0002a>aaaaaaa+",
+      5
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 9,
+  "g2x1_1024": 92,
+  "g2x1_mittel_768_1024": 75.6,
+  "g2x1_mittel_512_640": 26.1
+ },
+ "K256_s13": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 2,
+    "kopiert": 0,
+    "verschieden": 2,
+    "haeufigste_anfaenge": [
+     [
+      "{\u0010.>{]<[->++<]aaaa>aaaaaa",
+      1
+     ],
+     [
+      "{{.>{]<[->++<]aaaa>aaaaaa",
+      1
+     ]
+    ]
+   },
+   "768": {
+    "n": 33,
+    "kopiert": 0,
+    "verschieden": 26,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaaa>aaaaaaaa",
+      6
+     ],
+     [
+      ">{]<[->++<]aaaa>a·aaaaaaa",
+      4
+     ],
+     [
+      "{{.>{]<[->++<]aaaa>aaaaaa",
+      3
+     ]
+    ]
+   },
+   "1024": {
+    "n": 97,
+    "kopiert": 4,
+    "verschieden": 72,
+    "haeufigste_anfaenge": [
+     [
+      "{{.>{]<[->++<]aaa+{aaaß\u0001Â",
+      12
+     ],
+     [
+      "{{.>{]<[->++<]a+aa>aaaaaa",
+      7
+     ],
+     [
+      ".>{]<[->++<]a+aa>aaaaaaaa",
+      4
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 2,
+  "g2x1_1024": 97,
+  "g2x1_mittel_768_1024": 69.2,
+  "g2x1_mittel_512_640": 6.7
+ },
+ "K256_s14": {
+  "schnapp": {
+   "256": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "512": {
+    "n": 0,
+    "kopiert": 0,
+    "verschieden": 0,
+    "haeufigste_anfaenge": []
+   },
+   "768": {
+    "n": 28,
+    "kopiert": 0,
+    "verschieden": 20,
+    "haeufigste_anfaenge": [
+     [
+      ".>{]<[->++<]aaKa{aaaaaa\u001ca",
+      4
+     ],
+     [
+      "{{.>{]<[->++<]aaaa{aaaaaa",
+      4
+     ],
+     [
+      "{{.>{]<[->++<]aaKa{aaaaaa",
+      3
+     ]
+    ]
+   },
+   "1024": {
+    "n": 83,
+    "kopiert": 52,
+    "verschieden": 23,
+    "haeufigste_anfaenge": [
+     [
+      "{[.>{]<[->++<]aaaa8a+aaaa",
+      26
+     ],
+     [
+      "{[.>{]<[->++<]\u0006aaaÍa+aaaa",
+      25
+     ],
+     [
+      ".>{]<[->++<]aaaa{a+a\u000faa>",
+      7
+     ]
+    ]
+   }
+  },
+  "g2x1_512": 0,
+  "g2x1_1024": 83,
+  "g2x1_mittel_768_1024": 49.7,
+  "g2x1_mittel_512_640": 1.3
+ }
+}
