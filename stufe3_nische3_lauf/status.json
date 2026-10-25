@@ -1,0 +1,1 @@
+{"phase": "fertig", "zeit": "15:25:55", "tests": {"256": {"gleich": true, "abweichende_zeilen": 0}, "0": {"gleich": true, "abweichende_zeilen": 0}}, "sek16": 2.399481952190399, "hochrechnung_h": 8.32, "k0_seeds": [11, 12, 13, 14], "n_arme": 12}
