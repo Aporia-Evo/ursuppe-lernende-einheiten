@@ -1,6 +1,8 @@
 # stufe3_einpflanzen_ERGEBNIS.md
 
-Geschrieben 24.10.2026 18:22. Vorhersage: stufe3_einpflanzen_VORHERSAGE.md (24.10.2026 08:37). Gerechnet auf dem Hub, von 07:35 bis etwa 18:15 Uhr: 24 Arme, je 4 gleichzeitig mit 4 Threads, 75 bis 110 Minuten je Arm. Rohdaten in ursuppe_2b\stufe3_einpflanzen_lauf (Messreihen je Arm als JSON). Die Nischen-Schnappschüsse (arme/*.npz) liegen auf dem Hub. Auswertung mit stufe3_einpflanzen_auswertung.py nach stufe3_einpflanzen_auswertung.json.
+Korrekturhinweis, Fassung 2: Die Endzeit des Laufs war in Fassung 1 (Commit 8352e33) mit 18:15 Uhr falsch angegeben. Richtig ist etwa 16:20 Uhr Hub-Zeit. Sonst ist nichts geändert.
+
+Geschrieben 24.10.2026 18:22. Vorhersage: stufe3_einpflanzen_VORHERSAGE.md (24.10.2026 08:37). Gerechnet auf dem Hub, von 07:35 bis etwa 16:20 Uhr Hub-Zeit: 24 Arme, je 4 gleichzeitig mit 4 Threads, 75 bis 110 Minuten je Arm. Rohdaten in ursuppe_2b\stufe3_einpflanzen_lauf (Messreihen je Arm als JSON). Die Nischen-Schnappschüsse (arme/*.npz) liegen auf dem Hub. Auswertung mit stufe3_einpflanzen_auswertung.py nach stufe3_einpflanzen_auswertung.json.
 
 ## Kurzfassung
 
