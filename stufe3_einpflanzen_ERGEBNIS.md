@@ -1,6 +1,6 @@
 # stufe3_einpflanzen_ERGEBNIS.md
 
-Korrekturhinweis, Fassung 2: Die Endzeit des Laufs war in Fassung 1 (Commit 8352e33) mit 18:15 Uhr falsch angegeben. Richtig ist etwa 16:20 Uhr Hub-Zeit. Sonst ist nichts geändert.
+Korrekturhinweis, Fassung 3: Nachtrag zu den Seeds am Ende ergänzt. Fassung 2: Die Endzeit des Laufs war in Fassung 1 (Commit 8352e33) mit 18:15 Uhr falsch angegeben. Richtig ist etwa 16:20 Uhr Hub-Zeit. Sonst ist nichts geändert.
 
 Geschrieben 24.10.2026 18:22. Vorhersage: stufe3_einpflanzen_VORHERSAGE.md (24.10.2026 08:37). Gerechnet auf dem Hub, von 07:35 bis etwa 16:20 Uhr Hub-Zeit: 24 Arme, je 4 gleichzeitig mit 4 Threads, 75 bis 110 Minuten je Arm. Rohdaten in ursuppe_2b\stufe3_einpflanzen_lauf (Messreihen je Arm als JSON). Die Nischen-Schnappschüsse (arme/*.npz) liegen auf dem Hub. Auswertung mit stufe3_einpflanzen_auswertung.py nach stufe3_einpflanzen_auswertung.json.
 
@@ -74,3 +74,7 @@ Die 4 Kandidaten sind keine unabhängigen Wiederholungen. Alle bestehen aus dem 
 - Praktisch eine Programmform, 2 Seeds.
 - Nur die 2x-Nische gemessen. Ob sich die Löser über Wechselpaare (cnp 0,05) in andere Nischen ausbreiten, ist nicht erfasst.
 - Kopierfähigkeit nur an höchstens 256 Lösern je Messpunkt geprüft.
+
+## Nachtrag zu den Seeds, 25.10.2026
+
+Als Fortsetzungsseeds wurden 1 und 2 verwendet, obwohl die Seeds 1 bis 5 für die späteren Hauptläufe von Stufe 3 reserviert sind. Die Läufe starteten aus den Genomen von AF 768 (Seed 101) und geben deshalb keinen Zustand eines Hauptlaufs wieder. Gemessen wurde nur die 2x-Nische, keine zurückgehaltene Aufgabe. Ich halte das für unschädlich, künftige Fortsetzungen sollten aber Seeds außerhalb von 1 bis 5 verwenden.

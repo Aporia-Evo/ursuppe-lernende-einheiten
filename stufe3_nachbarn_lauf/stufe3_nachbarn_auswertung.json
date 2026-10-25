@@ -1,0 +1,71 @@
+{
+ "kandidaten": {
+  "n2": [
+   13705,
+   13705,
+   13705,
+   14197
+  ],
+  "n3": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "n3k": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "t64": {
+  "n": 512,
+  "anteil_mit_n3k": 0.0,
+  "anteil_mit_n3": 0.0,
+  "median_n2": 13705.0,
+  "n3k_summe": 0,
+  "n3_summe": 0,
+  "laeufe_mit_n3k": 0
+ },
+ "t128": {
+  "n": 512,
+  "anteil_mit_n3k": 0.0,
+  "anteil_mit_n3": 0.00390625,
+  "median_n2": 13705.0,
+  "n3k_summe": 0,
+  "n3_summe": 6,
+  "laeufe_mit_n3k": 0
+ },
+ "t256": {
+  "n": 512,
+  "anteil_mit_n3k": 0.0,
+  "anteil_mit_n3": 0.0,
+  "median_n2": 13952.0,
+  "n3k_summe": 0,
+  "n3_summe": 0,
+  "laeufe_mit_n3k": 0
+ },
+ "t512": {
+  "n": 512,
+  "anteil_mit_n3k": 0.0,
+  "anteil_mit_n3": 0.00390625,
+  "median_n2": 13952.0,
+  "n3k_summe": 0,
+  "n3_summe": 2,
+  "laeufe_mit_n3k": 0
+ },
+ "Lesart": "Nein",
+ "F0": true,
+ "F1": false,
+ "F2": true,
+ "F3": true,
+ "F3_werte": [
+  13952.0,
+  13705.0
+ ],
+ "F4": true,
+ "F4_median": 61.5,
+ "fund_positionen": {},
+ "F5": null
+}
