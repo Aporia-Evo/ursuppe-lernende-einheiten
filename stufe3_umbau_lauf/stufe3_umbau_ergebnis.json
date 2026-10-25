@@ -1,0 +1,660 @@
+{
+ "kandidaten": [
+  {
+   "zustaende": {
+    "0": {
+     "teil": [],
+     "kette": "<[->++<]a",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "1": {
+     "teil": [
+      12
+     ],
+     "kette": "<[->+++]a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "2": {
+     "teil": [
+      13
+     ],
+     "kette": "<[->++<<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "3": {
+     "teil": [
+      12,
+      13
+     ],
+     "kette": "<[->+++<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 38,
+     "bits3": 54,
+     "kopie": 64
+    },
+    "4": {
+     "teil": [
+      14
+     ],
+     "kette": "<[->++<]]",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "5": {
+     "teil": [
+      12,
+      14
+     ],
+     "kette": "<[->+++]]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "6": {
+     "teil": [
+      13,
+      14
+     ],
+     "kette": "<[->++<<]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "7": {
+     "teil": [
+      12,
+      13,
+      14
+     ],
+     "kette": "<[->+++<]",
+     "l2x": false,
+     "l3x": true,
+     "bits2": 84,
+     "bits3": 128,
+     "kopie": 64
+    }
+   },
+   "wege": [
+    {
+     "reihenfolge": [
+      12,
+      13,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      12,
+      14,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      12,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      14,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      12,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      13,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    }
+   ]
+  },
+  {
+   "zustaende": {
+    "0": {
+     "teil": [],
+     "kette": "<[->++<]a",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "1": {
+     "teil": [
+      12
+     ],
+     "kette": "<[->+++]a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "2": {
+     "teil": [
+      13
+     ],
+     "kette": "<[->++<<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "3": {
+     "teil": [
+      12,
+      13
+     ],
+     "kette": "<[->+++<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 38,
+     "bits3": 54,
+     "kopie": 64
+    },
+    "4": {
+     "teil": [
+      14
+     ],
+     "kette": "<[->++<]]",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "5": {
+     "teil": [
+      12,
+      14
+     ],
+     "kette": "<[->+++]]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "6": {
+     "teil": [
+      13,
+      14
+     ],
+     "kette": "<[->++<<]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "7": {
+     "teil": [
+      12,
+      13,
+      14
+     ],
+     "kette": "<[->+++<]",
+     "l2x": false,
+     "l3x": true,
+     "bits2": 84,
+     "bits3": 128,
+     "kopie": 64
+    }
+   },
+   "wege": [
+    {
+     "reihenfolge": [
+      12,
+      13,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      12,
+      14,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      12,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      14,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      12,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      13,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    }
+   ]
+  },
+  {
+   "zustaende": {
+    "0": {
+     "teil": [],
+     "kette": "<[->++<]a",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "1": {
+     "teil": [
+      12
+     ],
+     "kette": "<[->+++]a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "2": {
+     "teil": [
+      13
+     ],
+     "kette": "<[->++<<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "3": {
+     "teil": [
+      12,
+      13
+     ],
+     "kette": "<[->+++<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 38,
+     "bits3": 54,
+     "kopie": 64
+    },
+    "4": {
+     "teil": [
+      14
+     ],
+     "kette": "<[->++<]]",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "5": {
+     "teil": [
+      12,
+      14
+     ],
+     "kette": "<[->+++]]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "6": {
+     "teil": [
+      13,
+      14
+     ],
+     "kette": "<[->++<<]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "7": {
+     "teil": [
+      12,
+      13,
+      14
+     ],
+     "kette": "<[->+++<]",
+     "l2x": false,
+     "l3x": true,
+     "bits2": 84,
+     "bits3": 128,
+     "kopie": 64
+    }
+   },
+   "wege": [
+    {
+     "reihenfolge": [
+      12,
+      13,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      12,
+      14,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      12,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      14,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      12,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      13,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    }
+   ]
+  },
+  {
+   "zustaende": {
+    "0": {
+     "teil": [],
+     "kette": "<[->++<]a",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "1": {
+     "teil": [
+      12
+     ],
+     "kette": "<[->+++]a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "2": {
+     "teil": [
+      13
+     ],
+     "kette": "<[->++<<a",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "3": {
+     "teil": [
+      12,
+      13
+     ],
+     "kette": "<[->+++<a",
+     "l2x": false,
+     "l3x": true,
+     "bits2": 84,
+     "bits3": 128,
+     "kopie": 64
+    },
+    "4": {
+     "teil": [
+      14
+     ],
+     "kette": "<[->++<]]",
+     "l2x": true,
+     "l3x": false,
+     "bits2": 128,
+     "bits3": 84,
+     "kopie": 64
+    },
+    "5": {
+     "teil": [
+      12,
+      14
+     ],
+     "kette": "<[->+++]]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 96,
+     "bits3": 86,
+     "kopie": 64
+    },
+    "6": {
+     "teil": [
+      13,
+      14
+     ],
+     "kette": "<[->++<<]",
+     "l2x": false,
+     "l3x": false,
+     "bits2": 97,
+     "bits3": 87,
+     "kopie": 64
+    },
+    "7": {
+     "teil": [
+      12,
+      13,
+      14
+     ],
+     "kette": "<[->+++<]",
+     "l2x": false,
+     "l3x": true,
+     "bits2": 84,
+     "bits3": 128,
+     "kopie": 64
+    }
+   },
+   "wege": [
+    {
+     "reihenfolge": [
+      12,
+      13,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      12,
+      14,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      12,
+      14
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      13,
+      14,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      12,
+      13
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    },
+    {
+     "reihenfolge": [
+      14,
+      13,
+      12
+     ],
+     "alle_2x": false,
+     "alle_kopie": true,
+     "alle_beides": false
+    }
+   ]
+  }
+ ],
+ "logik": {
+  "n": 512,
+  "ketten_0_14": 58,
+  "skelette": 77,
+  "skelette_kandidaten": 4,
+  "haeufigste_ketten": [
+   [
+    "{[.>{]<[->++<]a",
+    429
+   ],
+   [
+    ".>{]<[->++<]aaa",
+    5
+   ],
+   [
+    "{[.>{]<[->++<]K",
+    5
+   ],
+   [
+    "{[.>{]<[->++<]1",
+    5
+   ],
+   [
+    "{{.>{]<[->++<]a",
+    4
+   ]
+  ]
+ }
+}

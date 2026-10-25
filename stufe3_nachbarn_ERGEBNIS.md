@@ -1,10 +1,12 @@
 # stufe3_nachbarn_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 25.10.2026 08:12: Vier Formulierungen sind nach dem Review vom 25.10. enger gefasst, siehe die markierten Stellen. Zahlen unverändert, Fassung 1 bleibt erhalten.
+
 Geschrieben 25.10.2026 08:00. Vorhersage: stufe3_nachbarn_VORHERSAGE.md (25.10.2026 07:54). Gerechnet auf dem Hub mit 16 Threads in 37 Sekunden. Geprüft wurden 2052 Programme mit je 16320 Einzelersetzungen. Rohdaten in ursuppe_2b\stufe3_nachbarn_lauf\nachbarn.npz, Skript stufe3_nachbarn.py.
 
 ## Kurzfassung
 
-Nach der festgelegten Lesart: Nein. Unter 2048 gezogenen genetischen 2x-Lösern aus 8 Ausbreitungsläufen und den 4 eingesetzten Kandidaten hat kein Programm einen Ersetzungsnachbarn, der 3x löst und kopiert. Nur 4 Programme haben überhaupt 3x-Nachbarn, zusammen 8. Alle entstehen durch eine Änderung im Kopiervorspann und kopieren nicht mehr. Die 2x-Löser sind sehr robust: Rund 84 Prozent ihrer Einzelersetzungen lassen 2x erhalten. Die Population ist mit der Zeit deutlich vielfältiger geworden, aber diese Wanderung hat in 512 Epochen keine Varianten nahe an 3x hervorgebracht.
+Nach der festgelegten Lesart: Nein. Unter 2048 gezogenen genetischen 2x-Lösern aus 8 Ausbreitungsläufen und den 4 eingesetzten Kandidaten hat kein Programm einen Ersetzungsnachbarn, der 3x löst und kopiert. Nur 4 Programme haben überhaupt 3x-Nachbarn, zusammen 8. Alle entstehen durch eine Änderung im Kopiervorspann und kopieren nicht mehr. Die 2x-Löser sind lokal sehr robust: Rund 84 Prozent ihrer Einzelersetzungen lassen 2x erhalten. Viele davon tauschen vermutlich nur ein wirkungsloses Füllbyte gegen ein anderes. Die Population ist genetisch vielfältiger geworden. Unter den gezogenen Programmen fand sich aber kein unmittelbarer Nachbar eines kopierfähigen 3x-Lösers. (Fassung 2)
 
 ## Zahlen
 
@@ -39,13 +41,13 @@ Das Programm rechnet dann offenbar die 2x des Bausteins plus einmal x über den 
 
 ## Deutung, vorläufig
 
-1. Die Idee neutraler Netze bestätigt sich hier nur zur Hälfte. Die Population wandert tatsächlich: Sie ist robust (84 Prozent neutrale Nachbarn), und ihre Vielfalt steigt von 18 auf 61,5 verschiedene Genome je Stichprobe. Die Wanderung findet aber fast nur im Füllbereich statt und bringt in 512 Epochen keinen Löser hervor, der einen Schritt von kopierfähigem 3x entfernt ist.
-2. Eine Variante wie `[->++a<]`, die einen Schritt von 3x entfernt wäre, braucht eine Einfügung. Die Mutation in soup3 ersetzt nur Bytes. Einfügungen könnten höchstens über verschobene Kopien bei Interaktionen entstehen, und das ist hier nicht beobachtet.
+1. Geprüft sind nur die unmittelbaren Nachbarn gezogener Programme, nicht das ganze Netz funktionierender 2x-Programme. Die 84 Prozent belegen lokale Robustheit. 61,5 verschiedene Genome je Stichprobe sind genetische Vielfalt, keine Vielfalt der Lösungswege. Die Logikvielfalt ist in stufe3_umbau gemessen: 58 verschiedene Anfangsketten an den Stellen 0 bis 14, 429 der 512 mit der ursprünglichen. (Fassung 2)
+2. Fassung 1 behauptete hier, eine 3x-Variante brauche eine Einfügung. Das war falsch. `<[->++<]a` und `<[->+++<]` unterscheiden sich bei gleicher Länge an drei Stellen, eine Folge von Ersetzungen genügt. Ob die Zwischenzustände funktionieren, prüft stufe3_umbau. Verschobene Kopien kommen außerdem vor (stufe3_umbau). (Fassung 2)
 3. Nach der Regel in der Vorhersagedatei ist Schritt 2, Einpflanzen mit Messung der 3x-Nische, damit nicht angezeigt.
 
 ## Grenzen
 
 - Praktisch eine Programmform aus einem Checkpoint, 2 Seeds, 512 Epochen.
 - Nur Einzelersetzungen, keine Doppelschritte, keine Einfügungen.
-- Gezogen wurden 64 Löser je Lauf und Zeitpunkt aus bis zu 15400. Seltene Varianten können fehlen. Bei 512 gezogenen Programmen je Zeitpunkt und 0 Funden liegt die obere 95-Prozent-Schranke für den Anteil solcher Löser bei etwa 0,6 Prozent.
+- Gezogen wurden 64 Löser je Lauf und Zeitpunkt aus bis zu 15400. Seltene Varianten können fehlen. Bei 512 gezogenen Programmen je Zeitpunkt und 0 Funden läge die obere 95-Prozent-Schranke bei etwa 0,6 Prozent, wenn die Programme unabhängig wären. Das sind sie nicht: Es gibt Mehrfachziehungen, verwandte Nachfahren und fast gleiche Läufe. Die Zahl beschreibt höchstens die beprobten Populationen und sagt nichts über mögliche evolutionäre Verläufe. (Fassung 2)
 - Robustheit ohne Kopierprüfung.
