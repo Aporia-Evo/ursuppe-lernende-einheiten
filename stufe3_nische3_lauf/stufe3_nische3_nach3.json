@@ -1,0 +1,394 @@
+{
+ "K0_s11": {
+  "kopierend": 0
+ },
+ "K0_s12": {
+  "kopierend": 0
+ },
+ "K0_s13": {
+  "kopierend": 0
+ },
+ "K0_s14": {
+  "kopierend": 2,
+  "verschiedene_genome": 1,
+  "verschiedene_skelette": 1,
+  "skelett_haeufigkeiten": [
+   2
+  ],
+  "haeufigstes": "{[.>{]<[->++<]aaaa{a+a>aîaaa\u001f>Eaëaùa¥·aaaaa{a+Ñ=R<++ä-[<]{>.[{",
+  "haeufigstes_anzahl": 2,
+  "abweichung_von_k0": [
+   [
+    20,
+    "a",
+    "+"
+   ],
+   [
+    22,
+    "a",
+    ">"
+   ],
+   [
+    29,
+    "a",
+    ">"
+   ],
+   [
+    47,
+    "a",
+    "+"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ]
+ },
+ "K256_s11": {
+  "kopierend": 11,
+  "verschiedene_genome": 3,
+  "verschiedene_skelette": 3,
+  "skelett_haeufigkeiten": [
+   5,
+   5,
+   1
+  ],
+  "haeufigstes": "{[.>{]<[->++<]\u0010aaa{\u001b3+aa>ar+ùaëaaëaùara>aa+3\u001b{aaa\u0010]<++>-[<]{>.[{",
+  "haeufigstes_anzahl": 5,
+  "abweichung_von_k0": [
+   [
+    21,
+    "a",
+    "+"
+   ],
+   [
+    24,
+    "a",
+    ">"
+   ],
+   [
+    27,
+    "a",
+    "+"
+   ],
+   [
+    39,
+    "a",
+    ">"
+   ],
+   [
+    42,
+    "a",
+    "+"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ]
+ },
+ "K256_s12": {
+  "kopierend": 36,
+  "verschiedene_genome": 27,
+  "verschiedene_skelette": 13,
+  "skelett_haeufigkeiten": [
+   9,
+   7,
+   4,
+   4,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "haeufigstes": "{[.>{]<[->++<]a\u0002a>aaaaaaá+aùaëaaëaùaa>aaxaaa{aa>a]<+!>-[<]{>.[{",
+  "haeufigstes_anzahl": 3,
+  "abweichung_von_k0": [
+   [
+    18,
+    "{",
+    ">"
+   ],
+   [
+    26,
+    "a",
+    "+"
+   ],
+   [
+    38,
+    "a",
+    ">"
+   ],
+   [
+    48,
+    "a",
+    ">"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ]
+ },
+ "K256_s13": {
+  "kopierend": 4,
+  "verschiedene_genome": 3,
+  "verschiedene_skelette": 3,
+  "skelett_haeufigkeiten": [
+   2,
+   1,
+   1
+  ],
+  "haeufigstes": "{[.>{]<[->++<]aaa+{aaaß\u0001ÂaaPù[ëaaëaùaaaa­aaaa>aa+a]<++>-[<]{>.[{",
+  "haeufigstes_anzahl": 2,
+  "abweichung_von_k0": [
+   [
+    17,
+    "a",
+    "+"
+   ],
+   [
+    29,
+    "a",
+    "["
+   ],
+   [
+    45,
+    "{",
+    ">"
+   ],
+   [
+    48,
+    "a",
+    "+"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ]
+ },
+ "K256_s14": {
+  "kopierend": 52,
+  "verschiedene_genome": 5,
+  "verschiedene_skelette": 3,
+  "skelett_haeufigkeiten": [
+   26,
+   25,
+   1
+  ],
+  "haeufigstes": "{[.>{]<[->++<]aaaa8a+aaaa>r+aëaaëaùa>aaaa+aÍaaa\u0006]<++>-[<]{>.[{",
+  "haeufigstes_anzahl": 15,
+  "abweichung_von_k0": [
+   [
+    18,
+    "{",
+    "8"
+   ],
+   [
+    20,
+    "a",
+    "+"
+   ],
+   [
+    25,
+    "a",
+    ">"
+   ],
+   [
+    28,
+    "ù",
+    "+"
+   ],
+   [
+    38,
+    "a",
+    ">"
+   ],
+   [
+    43,
+    "a",
+    "+"
+   ],
+   [
+    45,
+    "{",
+    "Í"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ]
+ }
+}

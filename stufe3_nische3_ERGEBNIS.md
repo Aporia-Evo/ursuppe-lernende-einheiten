@@ -1,6 +1,6 @@
 # stufe3_nische3_ERGEBNIS.md
 
-Korrekturhinweis, Fassung 2 vom 25.10.2026 20:59: Nach dem Review vom 25.10. abends sind Kurzfassung und Deutung enger gefasst. Dazu kommt die Nachauswertung 2 zur Kopierfähigkeit der genetischen 2x+1-Löser (Nachtrag 2 in stufe3_nische3_NACHTRAG.md). Fassung 1 bleibt erhalten, die Zahlen der Fassung 1 sind unverändert.
+Korrekturhinweis, Fassung 3 vom 25.10.2026 21:21: Zählfehler (drei statt vier Schnappschüsse) und die Erklärung zur Mutationsrate korrigiert, nach dem Review vom 25.10. abends. Fassung 2 vom 25.10.2026 20:59: Nach dem Review vom 25.10. abends sind Kurzfassung und Deutung enger gefasst. Dazu kommt die Nachauswertung 2 zur Kopierfähigkeit der genetischen 2x+1-Löser (Nachtrag 2 in stufe3_nische3_NACHTRAG.md). Fassung 1 bleibt erhalten, die Zahlen der Fassung 1 sind unverändert.
 
 Geschrieben 25.10.2026 16:31. Vorhersage: stufe3_nische3_VORHERSAGE.md (25.10.2026 09:25). Nachtrag vor der Nachauswertung: stufe3_nische3_NACHTRAG.md (25.10.2026, etwa 14:05). Gerechnet auf dem Hub von etwa 09:30 bis 16:28 Uhr Ortszeit, 12 Arme. Die Hub-Uhr läuft auf UTC und zeigt eine Stunde weniger. Rohdaten in ursuppe_2b\stufe3_nische3_lauf. Auswertung mit stufe3_nische3_auswertung.py, Nachauswertung mit stufe3_nische3_nach.py.
 
@@ -94,9 +94,27 @@ Genetische 2x+1-Löser in Nische 4 nach 1024 Epochen. Dazu G(2x+1) als Mittel de
 | K256_s13 | 97 | 4 | 72 | 6.7 | 69.2 | `{{.>{]<[->++<]aaa+{aa` |
 | K256_s14 | 83 | 52 | 23 | 1.3 | 49.7 | `{[.>{]<[->++<]aaaa8a+` |
 
-- V1 (mindestens die Hälfte kopiert, P 0,50): verfehlt. Insgesamt kopieren 105 von 636, das sind 16,5 Prozent. In allen vier Schnappschüssen vor 1024 Epochen kopierte keiner.
+- V1 (mindestens die Hälfte kopiert, P 0,50): verfehlt. Insgesamt kopieren 105 von 636, das sind 16,5 Prozent. In den gespeicherten Zuständen bis Epoche 768 (256, 512, 768) wurde kein kopierender gefunden, bei 1024 sind welche vorhanden. Kurzlebige frühere Vorkommen zwischen den Schnappschüssen sind damit nicht ausgeschlossen. (Fassung 3: In Fassung 2 stand hier fälschlich „vier Schnappschüsse“.)
 - V2 (Anstieg in der zweiten Hälfte bei K0 in mindestens 2 von 4, bei K256 in höchstens 1 von 4, P 0,40): verfehlt. G(2x+1) steigt in der zweiten Hälfte in allen 4 K256-Armen und in 3 von 4 K0-Armen.
-- Beschreibend, nach Ansicht der Zahlen: Viele nicht kopierende Löser haben einen veränderten Kopiervorspann (`{{.>{]…` oder verschoben `.>{]…`). Die kopierenden in K256_s14 haben den unveränderten Vorspann `{[.>{]` und ein `+` im Füllbereich hinter der Schleife. Kopierende genetische 2x+1-Löser entstehen hier also fast nur mit Lernen, 103 gegen 2. Sie tauchen erst zwischen Epoche 768 und 1024 auf. Ob sie sich weiter ausbreiten, ist offen. Eine mögliche Erklärung, die ich nicht geprüft habe: Mit Lernen vermehren sich die zugewanderten 2x-Kopierer in Nische 4 stärker, weil ihre Arbeitskopien bestehen. Das vergrößert das Angebot an Mutationen.
+- Beschreibend, nach Ansicht der Zahlen: Viele nicht kopierende Löser haben einen veränderten Kopiervorspann (`{{.>{]…` oder verschoben `.>{]…`). Die kopierenden in K256_s14 haben den unveränderten Vorspann `{[.>{]` und ein `+` im Füllbereich hinter der Schleife. Kopierende genetische 2x+1-Löser entstehen hier also fast nur mit Lernen, 103 gegen 2. Sie tauchen erst zwischen Epoche 768 und 1024 auf. Ob sie sich weiter ausbreiten, ist offen. Fassung 2 bot hier die Erklärung an, mehr Vermehrung erzeuge mehr Mutationen. Das passt nicht zum Code, denn in soup3.py werden Mutationen je Platz und Byte unabhängig vom Kopieren gezogen. Passend formuliert und ungeprüft: Wenn geeignete 2x-Kopierer mehr Plätze länger besetzen, treffen mehr Mutationsversuche auf diesen geeigneten Hintergrund. Außerdem könnten entstandene 2x+1-Löser mit Lernen länger überleben. Die Endzahlen trennen diese Möglichkeiten nicht. Entstehung und Verdeckung können auch gleichzeitig wirken. (Fassung 3)
+
+## Nachauswertung 3 (post hoc, Nachtrag 3 und 3b vor der Rechnung)
+
+Kopierfähige genetische 2x+1-Löser nach 1024 Epochen, aufgeschlüsselt nach Armen:
+
+| Arm | kopierfähig | verschiedene Genome | verschiedene Skelette |
+|---|---|---|---|
+| K0_s11 | 0 | - | - |
+| K0_s12 | 0 | - | - |
+| K0_s13 | 0 | - | - |
+| K0_s14 | 2 | 1 | 1 |
+| K256_s11 | 11 | 3 | 3 |
+| K256_s12 | 36 | 27 | 13 |
+| K256_s13 | 4 | 3 | 3 |
+| K256_s14 | 52 | 5 | 3 |
+
+- Kopierfähige Löser gibt es in allen 4 K256-Armen (11, 36, 4, 52) und in einem K0-Arm (2). Der Unterschied hängt also nicht an einem einzelnen Lauf. Die Individuen sind aber keine unabhängigen Entstehungsereignisse, und viele sind Kopien weniger Genome. Die Vorhersage „in mindestens 3 von 4 K256-Armen“ (P 0,7) ist erfüllt, die Zahlen waren beim Schreiben schon bekannt. Die Vorhersage zu den Skeletten (höchstens 3 je Arm, P 0,6) ist verfehlt, K256_s12 hat 13.
+- Alle kopierfähigen Löser tragen an den Stellen 50 bis 57 `]<++>-[<`, den 2x-Baustein rückwärts gelesen. Das Stück kommt in ck_AF_768 nicht vor (Nachtrag 3b, Vorhersage verfehlt). Laut stufe3_spiegel ist es aber keine Besonderheit der 2x+1-Löser. Es steckt in Tausenden Nachfahren des eingesetzten Kandidaten in den Nischen 3 und 4 und ist bei 3 von 5 untersuchten Lösern für 2x+1 nicht nötig. Die +1 kommt aus einzelnen `>` und `+` im Füllbereich. Meine Vermutung einer neuen Leistung durch umgedrehte Verdopplung trifft damit nicht zu.
 
 ## Deutung, vorläufig
 
@@ -107,4 +125,4 @@ Genetische 2x+1-Löser in Nische 4 nach 1024 Epochen. Dazu G(2x+1) als Mittel de
 
 ## Grenzen
 
-Eine Programmform, ein Checkpoint, 4 Seeds aus derselben Ausgangspopulation, 1024 Epochen. Keine Abstammungsverfolgung. Kein Vergleich von Genom und Arbeitskopie derselben Einheit. Die Kopierfähigkeit der etwa 100 genetischen 2x+1-Löser ist nicht geprüft.
+Eine Programmform, ein Checkpoint, 4 Seeds aus derselben Ausgangspopulation, 1024 Epochen. Keine Abstammungsverfolgung. Kein Vergleich von Genom und Arbeitskopie derselben Einheit. Die Kopierfähigkeit der genetischen 2x+1-Löser ist in Nachauswertung 2 und 3 geprüft, aber nur an den Schnappschüssen.

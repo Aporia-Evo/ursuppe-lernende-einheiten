@@ -28,3 +28,19 @@ Methode: Für jedes Genom in den Schnappschüssen von Nische 4 (256, 512, 768, 1
 Vorhersagen:
 - V1: In den Schnappschüssen nach 1024 Epochen kopieren mindestens die Hälfte der genetischen 2x+1-Löser, über alle K-Arme zusammen (P 0,50).
 - V2: Falls sie kopieren, steigt G(2x+1) in den K0-Armen in der zweiten Hälfte (Epoche 512 bis 1024) in mindestens 2 von 4 Armen, in den K256-Armen in höchstens 1 von 4 (P 0,40). Die Begründung ist der vermutete Verdeckungseffekt: Mit Lernen besteht ohnehin die Mehrheit.
+
+
+## Nachtrag 3, 25.10.2026 21:21, vor der Rechnung
+
+Anlass: Review vom 25.10., 20:20 Uhr. Je K-Arm werden die kopierfähigen genetischen 2x+1-Löser im Schnappschuss nach 1024 Epochen aufgeschlüsselt:
+- Zahl,
+- Zahl verschiedener Genome,
+- Zahl verschiedener Befehlsklassen-Skelette,
+- Stellen, an denen sich das häufigste kopierfähige Genom vom Kandidaten k0 unterscheidet.
+Verschiedene Genome belegen keine unabhängigen Entstehungsereignisse.
+
+Vorhersage: Kopierfähige Löser in mindestens 3 der 4 K256-Arme (P 0,7). Die Zahlen aus Nachauswertung 2 (11, 36, 4, 52) sind beim Schreiben schon bekannt, deshalb ist diese Vorhersage nur eine Formsache. Offen ist die Zahl verschiedener Skelette, erwartet sind höchstens 3 je Arm (P 0,6).
+
+## Nachtrag 3b, 25.10.2026 21:21, vor der Rechnung
+
+Nach Ansicht der Aufschlüsselung: Alle kopierfähigen 2x+1-Löser tragen an den Stellen 50 bis 57 dieselben Befehle (`]<++>-[<`). Geprüft wird, ob dieses Stück schon im Ausgangszustand ck_AF_768 vorkommt und in welcher Nische, als Hinweis auf eine gemeinsame Herkunft, etwa durch Rekombination zugewanderter 2x-Kopierer mit Bewohnern von Nische 4. Gezählt werden Genome, deren Befehlsklassen an 50 bis 57 mit dem Stück übereinstimmen, und Genome, die die Zeichenfolge `<++>-[<]` irgendwo enthalten. Vorhersage: vorhanden in Nische 4 von AF 768, in mindestens 1 Prozent der Genome (P 0,6).
