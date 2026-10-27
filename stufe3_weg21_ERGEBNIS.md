@@ -1,10 +1,12 @@
 # stufe3_weg21_ERGEBNIS.md
 
+Korrekturhinweis, Fassung 2 vom 27.10.2026 06:35: Nach dem Review vom 27.10. sind Kurzfassung und Deutung enger gefasst. Die Zahlen sind unverändert, Fassung 1 bleibt erhalten (Commit 321e863).
+
 Geschrieben 27.10.2026 05:40. Vorhersage: stufe3_weg21_VORHERSAGE.md (27.10.2026 05:37). Lokal gerechnet in 16 Sekunden mit stufe3_weg21.py. Ergebnis in stufe3_weg21_lauf\stufe3_weg21_ergebnis.json.
 
 ## Kurzfassung
 
-Vom eingesetzten Kandidaten k0 zu einem kopierfähigen genetischen 2x+1-Löser genügen 3 Befehlsänderungen, bei K0_s14 sind es 4. Für jedes Programm gibt es mehrere solche kleinsten Mengen. Sie bestehen fast immer aus einem `>`, einem `+` und einem weiteren `>` im Füll- oder hinteren Bereich. Für jede kleinste Menge gibt es eine Reihenfolge, bei der jeder Zwischenstand kopiert und die 2x+1-Bits nicht fallen. k0 selbst hat schon 112 von 128 Bits, weil 2x und 2x+1 sich nur im untersten Bit unterscheiden.
+Vom eingesetzten Kandidaten k0 aus wurden innerhalb der Änderungsmengen von vier der fünf untersuchten Endprogramme kopierfähige genetische 2x+1-Löser mit 3 Befehlsänderungen gefunden, innerhalb der fünften (K0_s14) erst mit 4. Gezeigt ist damit, dass 3 Änderungen genügen, nicht aber, dass mindestens 3 nötig sind. Andere Stellen und andere Befehle sind nicht geprüft. Die 4 bei K0_s14 beschreibt nur diese Auswahl von Änderungen und bedeutet nicht, dass von k0 aus 4 Schritte nötig wären. Innerhalb jeder Änderungsmenge gibt es mehrere solche kleinsten Teilmengen. (Fassung 2) Sie bestehen fast immer aus einem `>`, einem `+` und einem weiteren `>` im Füll- oder hinteren Bereich. Für jede kleinste Menge gibt es eine Reihenfolge, bei der jeder Zwischenstand kopiert und die 2x+1-Bits nicht fallen. k0 selbst hat schon 112 von 128 Bits, weil 2x und 2x+1 sich nur im untersten Bit unterscheiden.
 
 ## Zahlen
 
@@ -41,8 +43,8 @@ Kleinste Mengen (Stelle, neuer Befehl):
 ## Deutung, vorläufig
 
 1. 2x+1 liegt vom eingesetzten 2x-Kopierer genauso weit entfernt wie 3x (stufe3_umbau: 3 Ersetzungen, ebenfalls kopiererhaltend, Bits monoton auf 4 von 6 Reihenfolgen). Trotzdem sind in stufe3_nische3 kopierfähige genetische 2x+1-Löser entstanden, kopierfähige 3x-Löser aber nicht.
-2. Ein naheliegender Unterschied, nach Ansicht der Zahlen und nicht geprüft: Für 3x müssen drei bestimmte Stellen direkt am Baustein (12, 13, 14) bestimmte Werte bekommen. Für 2x+1 gibt es viele Möglichkeiten, die drei Befehle an verschiedenen Stellen im Füllbereich unterzubringen. Allein in diesen 5 Programmen finden sich 5 bis 8 kleinste Mengen je Programm. Das Ziel ist also für Mutationen viel größer. Prüfbar wäre das, indem man über alle 64 Stellen zählt, wie viele kleinste Mengen von k0 aus zu kopierfähigem 2x+1 und zu kopierfähigem 3x führen.
-3. Die Reihenfolgen mit nicht fallenden 2x+1-Bits erklären auch, warum der Lerner in Nische 4 aus zugewanderten 2x-Kopierern leicht 2x+1-Phänotypen macht: Der Weg ist für Regel A mit Kopierschutz gangbar.
+2. (Fassung 2) Eine mögliche Erklärung, die nur eine Hypothese ist und kein Vergleichsergebnis: Für 3x wurde nur der eine bekannte Umbau untersucht (stufe3_umbau). Daraus folgt nicht, dass 3x genau diese drei Stellen braucht. Mit dieser Einschränkung: Für 3x müssen drei bestimmte Stellen direkt am Baustein (12, 13, 14) bestimmte Werte bekommen. Für 2x+1 gibt es viele Möglichkeiten, die drei Befehle an verschiedenen Stellen im Füllbereich unterzubringen. Allein in diesen 5 Programmen finden sich 5 bis 8 kleinste Mengen je Programm. Das Ziel ist also für Mutationen viel größer. Eine vollständige Prüfung über alle Dreiergruppen von Stellen mit allen Bytewerten umfasst etwa C(64,3) · 255³ ≈ 6,9 · 10¹¹ Varianten und ist nicht in Minuten machbar. Fassung 1 hatte das unterschätzt. Möglich wäre nur eine ausdrücklich eingeschränkte Suche, etwa nur mit den 10 Befehlen.
+3. (Fassung 2) Die Reihenfolgen mit nicht fallenden 2x+1-Bits zeigen, dass der Weg für Regel A mit Kopierschutz grundsätzlich gangbar ist. Wie häufig der Lerner ihn findet, zeigen sie nicht. Genau diese Unterscheidung war in der Engpassreihe entscheidend.
 
 ## Grenzen
 
