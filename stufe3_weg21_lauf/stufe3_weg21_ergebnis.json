@@ -1,0 +1,1380 @@
+{
+ "K0_s14": {
+  "programm": "{[.>{]<[->++<]aaaa{a+a>aîaaa\u001f>Eaëaùa¥·aaaaa{a+Ñ=R<++ä-[<]{>.[{",
+  "d": 10,
+  "stellen": [
+   [
+    20,
+    "a",
+    "+"
+   ],
+   [
+    22,
+    "a",
+    ">"
+   ],
+   [
+    29,
+    "a",
+    ">"
+   ],
+   [
+    47,
+    "a",
+    "+"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ],
+  "voll_2x1": true,
+  "voll_kopie": 64,
+  "original_2x1": true,
+  "teilmengen_mit_2x1": 24,
+  "kleinste_zahl": 4,
+  "kleinste_mengen": [
+   [
+    [
+     22,
+     ">"
+    ],
+    [
+     29,
+     ">"
+    ],
+    [
+     47,
+     "+"
+    ],
+    [
+     51,
+     "<"
+    ]
+   ]
+  ],
+  "wege": [
+   {
+    "menge": [
+     22,
+     29,
+     47,
+     51
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     127,
+     112,
+     112,
+     113,
+     82,
+     82,
+     112,
+     112,
+     112,
+     111,
+     127,
+     127,
+     127,
+     128
+    ]
+   }
+  ],
+  "bits_k0": 112
+ },
+ "K256_s11": {
+  "programm": "{[.>{]<[->++<]\u0010aaa{\u001b3+aa>ar+ùaëaaëaùara>aa+3\u001b{aaa\u0010]<++>-[<]{>.[{",
+  "d": 13,
+  "stellen": [
+   [
+    21,
+    "a",
+    "+"
+   ],
+   [
+    24,
+    "a",
+    ">"
+   ],
+   [
+    27,
+    "a",
+    "+"
+   ],
+   [
+    39,
+    "a",
+    ">"
+   ],
+   [
+    42,
+    "a",
+    "+"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ],
+  "voll_2x1": true,
+  "voll_kopie": 64,
+  "original_2x1": true,
+  "teilmengen_mit_2x1": 528,
+  "kleinste_zahl": 3,
+  "kleinste_mengen": [
+   [
+    [
+     24,
+     ">"
+    ],
+    [
+     27,
+     "+"
+    ],
+    [
+     39,
+     ">"
+    ]
+   ],
+   [
+    [
+     24,
+     ">"
+    ],
+    [
+     27,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     24,
+     ">"
+    ],
+    [
+     42,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     39,
+     ">"
+    ],
+    [
+     42,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     24,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     39,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     24,
+     ">"
+    ],
+    [
+     53,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     39,
+     ">"
+    ],
+    [
+     53,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ]
+  ],
+  "wege": [
+   {
+    "menge": [
+     24,
+     27,
+     39
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     24,
+     27,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     24,
+     42,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     39,
+     42,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     24,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     39,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     24,
+     53,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     39,
+     53,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   }
+  ],
+  "bits_k0": 112
+ },
+ "K256_s12": {
+  "programm": "{[.>{]<[->++<]a\u0002a>aaaaaaá+aùaëaaëaùaa>aaxaaa{aa>a]<+!>-[<]{>.[{",
+  "d": 11,
+  "stellen": [
+   [
+    18,
+    "{",
+    ">"
+   ],
+   [
+    26,
+    "a",
+    "+"
+   ],
+   [
+    38,
+    "a",
+    ">"
+   ],
+   [
+    48,
+    "a",
+    ">"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ],
+  "voll_2x1": true,
+  "voll_kopie": 64,
+  "original_2x1": true,
+  "teilmengen_mit_2x1": 120,
+  "kleinste_zahl": 3,
+  "kleinste_mengen": [
+   [
+    [
+     18,
+     ">"
+    ],
+    [
+     26,
+     "+"
+    ],
+    [
+     38,
+     ">"
+    ]
+   ],
+   [
+    [
+     18,
+     ">"
+    ],
+    [
+     26,
+     "+"
+    ],
+    [
+     48,
+     ">"
+    ]
+   ],
+   [
+    [
+     18,
+     ">"
+    ],
+    [
+     26,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     18,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     38,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     48,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ]
+  ],
+  "wege": [
+   {
+    "menge": [
+     18,
+     26,
+     38
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     18,
+     26,
+     48
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     18,
+     26,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     18,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     38,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     48,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   }
+  ],
+  "bits_k0": 112
+ },
+ "K256_s13": {
+  "programm": "{[.>{]<[->++<]aaa+{aaaß\u0001ÂaaPù[ëaaëaùaaaa­aaaa>aa+a]<++>-[<]{>.[{",
+  "d": 12,
+  "stellen": [
+   [
+    17,
+    "a",
+    "+"
+   ],
+   [
+    29,
+    "a",
+    "["
+   ],
+   [
+    45,
+    "{",
+    ">"
+   ],
+   [
+    48,
+    "a",
+    "+"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ],
+  "voll_2x1": true,
+  "voll_kopie": 64,
+  "original_2x1": true,
+  "teilmengen_mit_2x1": 157,
+  "kleinste_zahl": 3,
+  "kleinste_mengen": [
+   [
+    [
+     17,
+     "+"
+    ],
+    [
+     29,
+     "["
+    ],
+    [
+     45,
+     ">"
+    ]
+   ],
+   [
+    [
+     17,
+     "+"
+    ],
+    [
+     29,
+     "["
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     45,
+     ">"
+    ],
+    [
+     48,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     45,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     45,
+     ">"
+    ],
+    [
+     53,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ]
+  ],
+  "wege": [
+   {
+    "menge": [
+     17,
+     29,
+     45
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": true,
+    "bits_entlang": [
+     112,
+     112,
+     112,
+     127,
+     112,
+     127,
+     112,
+     128
+    ]
+   },
+   {
+    "menge": [
+     17,
+     29,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": true,
+    "bits_entlang": [
+     112,
+     112,
+     112,
+     127,
+     112,
+     127,
+     112,
+     128
+    ]
+   },
+   {
+    "menge": [
+     45,
+     48,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     45,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     45,
+     53,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   }
+  ],
+  "bits_k0": 112
+ },
+ "K256_s14": {
+  "programm": "{[.>{]<[->++<]aaaa8a+aaaa>r+aëaaëaùa>aaaa+aÍaaa\u0006]<++>-[<]{>.[{",
+  "d": 15,
+  "stellen": [
+   [
+    18,
+    "{",
+    "8"
+   ],
+   [
+    20,
+    "a",
+    "+"
+   ],
+   [
+    25,
+    "a",
+    ">"
+   ],
+   [
+    28,
+    "ù",
+    "+"
+   ],
+   [
+    38,
+    "a",
+    ">"
+   ],
+   [
+    43,
+    "a",
+    "+"
+   ],
+   [
+    45,
+    "{",
+    "Í"
+   ],
+   [
+    50,
+    "p",
+    "]"
+   ],
+   [
+    51,
+    "a",
+    "<"
+   ],
+   [
+    52,
+    "a",
+    "+"
+   ],
+   [
+    53,
+    "a",
+    "+"
+   ],
+   [
+    54,
+    "a",
+    ">"
+   ],
+   [
+    55,
+    "a",
+    "-"
+   ],
+   [
+    56,
+    "+",
+    "["
+   ],
+   [
+    57,
+    "a",
+    "<"
+   ]
+  ],
+  "voll_2x1": true,
+  "voll_kopie": 64,
+  "original_2x1": true,
+  "teilmengen_mit_2x1": 2112,
+  "kleinste_zahl": 3,
+  "kleinste_mengen": [
+   [
+    [
+     25,
+     ">"
+    ],
+    [
+     28,
+     "+"
+    ],
+    [
+     38,
+     ">"
+    ]
+   ],
+   [
+    [
+     25,
+     ">"
+    ],
+    [
+     28,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     25,
+     ">"
+    ],
+    [
+     43,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     38,
+     ">"
+    ],
+    [
+     43,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     25,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     38,
+     ">"
+    ],
+    [
+     52,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     25,
+     ">"
+    ],
+    [
+     53,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ],
+   [
+    [
+     38,
+     ">"
+    ],
+    [
+     53,
+     "+"
+    ],
+    [
+     54,
+     ">"
+    ]
+   ]
+  ],
+  "wege": [
+   {
+    "menge": [
+     25,
+     28,
+     38
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     25,
+     28,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     25,
+     43,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     38,
+     43,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     25,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     38,
+     52,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     25,
+     53,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   },
+   {
+    "menge": [
+     38,
+     53,
+     54
+    ],
+    "kopie": true,
+    "bits_nicht_fallend": true,
+    "kopie_und_bits": true,
+    "zwischen_2x": false,
+    "bits_entlang": [
+     112,
+     127,
+     112,
+     127,
+     82,
+     113,
+     127,
+     128
+    ]
+   }
+  ],
+  "bits_k0": 112
+ }
+}
