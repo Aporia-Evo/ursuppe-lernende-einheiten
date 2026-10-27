@@ -1,0 +1,1 @@
+{"phase": "fertig", "zeit_utc": "23:01:32", "tests": {"256": {"gleich": true, "abweichende_zeilen": 0}, "0": {"gleich": true, "abweichende_zeilen": 0}}, "testlog": {"256": {"gleich": true, "ereignisse": 0}, "0": {"gleich": true, "ereignisse": 0}}, "sek16": 4.806683838367462, "hochrechnung_h": 12.92, "seeds": [21, 22, 23], "n_arme": 12}
