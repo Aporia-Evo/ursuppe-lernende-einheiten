@@ -1,0 +1,32 @@
+{
+ "K1": {
+  "treffer": 3,
+  "von": 3,
+  "erfuellt": true
+ },
+ "K2": {
+  "treffer": 6,
+  "von": 6,
+  "erfuellt": true
+ },
+ "K3": {
+  "treffer": 2,
+  "von": 6,
+  "erfuellt": false
+ },
+ "K4": {
+  "treffer": 6,
+  "von": 6,
+  "erfuellt": true
+ },
+ "K5": {
+  "treffer": 3,
+  "von": 6,
+  "erfuellt": false
+ },
+ "K6": {
+  "treffer": 3,
+  "von": 3,
+  "erfuellt": true
+ }
+}

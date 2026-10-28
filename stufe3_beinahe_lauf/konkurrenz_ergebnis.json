@@ -1,0 +1,7801 @@
+{
+ "B0_s21_256": {
+  "arm": "B0_s21",
+  "typ": "B0",
+  "seed": 21,
+  "epoche": 256,
+  "n_verschieden": 4389,
+  "k_hist": [
+   1399,
+   240,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14591,
+   153
+  ],
+  "k_mittel": 13.523,
+  "nullfall": 0.8906,
+  "x0_falsch": 0.9802,
+  "voll": 0.0093,
+  "erwartet_pass": 0.7329,
+  "gemessen_pass": 0.732422,
+  "top10": [
+   {
+    "anzahl": 805,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 801,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 137,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb1261eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 131,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6112eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 99,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dc12b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 95,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2bc15d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 71,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161055d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 71,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f9617261d861463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 69,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661d8617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 68,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d056161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s21_512": {
+  "arm": "B0_s21",
+  "typ": "B0",
+  "seed": 21,
+  "epoche": 512,
+  "n_verschieden": 4925,
+  "k_hist": [
+   1438,
+   207,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14449,
+   290
+  ],
+  "k_mittel": 13.524,
+  "nullfall": 0.8819,
+  "x0_falsch": 0.9742,
+  "voll": 0.0177,
+  "erwartet_pass": 0.7342,
+  "gemessen_pass": 0.741882,
+  "top10": [
+   {
+    "anzahl": 183,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 183,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617a1b616197ed61467261f92beb6161eb61f96172616161463e071bba358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161615d7b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2bc15d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dc12b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e6c6161617261f961eb6161eb2bf96172be61edda61fd1b7b615f61615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b5d6161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61615f617b1bfd61daed61be7261f92beb6161eb61f961726161616c3e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35ba1b073e466161617261f961eb6161eb2bf961724661ed9761611b7a616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s21_768": {
+  "arm": "B0_s21",
+  "typ": "B0",
+  "seed": 21,
+  "epoche": 768,
+  "n_verschieden": 5176,
+  "k_hist": [
+   1497,
+   194,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14102,
+   591
+  ],
+  "k_mittel": 13.5,
+  "nullfall": 0.8607,
+  "x0_falsch": 0.9557,
+  "voll": 0.0361,
+  "erwartet_pass": 0.7354,
+  "gemessen_pass": 0.732727,
+  "top10": [
+   {
+    "anzahl": 66,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d7a6161617b1b616197ed61465f61e92beb8661eb61f9617261d845463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 62,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4645d8617261f961eb6186eb2be9615f4661ed9761611b7b6161617a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d15613061c41b616197ed61467261f92beb61dceb6131617261eb61463ea61b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35481b073e2e6161617261f961eb6112eb2bf961727961ed9761611b7b646161c35d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261b361eb1361eb2bf961724661349761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1ba63e4661eb6172613161ebdc61eb2bf961724661ed9761611bc4613061155d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dc36161647b1b616197ed61797261f92beb1261eb61f961726161612e3e071b48358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b643e466120617261f961eb61f6eb2bf9611d4661c09761611b7bf06123615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612361f07b1b616197c061461d61f92bebf661eb61f96172612061463e641b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s21_1024": {
+  "arm": "B0_s21",
+  "typ": "B0",
+  "seed": 21,
+  "epoche": 1024,
+  "n_verschieden": 5327,
+  "k_hist": [
+   1379,
+   422,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13884,
+   699
+  ],
+  "k_mittel": 13.42,
+  "nullfall": 0.8474,
+  "x0_falsch": 0.9362,
+  "voll": 0.0427,
+  "erwartet_pass": 0.7312,
+  "gemessen_pass": 0.729919,
+  "top10": [
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1bb16197ed6146a761f92b7f0c61eb61f26172616161463e661b7b35b32b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bb3357b1b663e466161617261f261eb610c7f2bf961a74661ed9761b11b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d611361617b1b6161974161467261f92beb6161eb61f9a872c661612f3e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5de4616161567d61e197ed61467261f92beb61610b61f9617261b361463ee21e7b358c2bc15d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f992eb4f61eb2bf96172464cedbd61fd9d7b616561615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8cafee1b073e466161613dc3f961eb9912eb2bf961724661209761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261c061a56161eb2bf961724661ed976161457b026113555d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b35616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d551361027b45616197ed61467261f92beb6161a561c06172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e2f6161c672a8f961eb6161eb2bf961724661419761611b7b616113615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s22_256": {
+  "arm": "B0_s22",
+  "typ": "B0",
+  "seed": 22,
+  "epoche": 256,
+  "n_verschieden": 4285,
+  "k_hist": [
+   1347,
+   174,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14688,
+   175
+  ],
+  "k_mittel": 13.629,
+  "nullfall": 0.8965,
+  "x0_falsch": 0.9823,
+  "voll": 0.0107,
+  "erwartet_pass": 0.7391,
+  "gemessen_pass": 0.740356,
+  "top10": [
+   {
+    "anzahl": 997,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 985,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 151,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b0661724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 146,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261062beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 96,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463ea41b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 95,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1ba43e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 78,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed6661611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 71,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616166ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 66,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b1e3e466161617261f961eb6161eb2bf961724661ed6661611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 64,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616166ed61467261f92beb6161eb61f96172616161463e1e1b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s22_512": {
+  "arm": "B0_s22",
+  "typ": "B0",
+  "seed": 22,
+  "epoche": 512,
+  "n_verschieden": 4954,
+  "k_hist": [
+   1398,
+   180,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14204,
+   602
+  ],
+  "k_mittel": 13.603,
+  "nullfall": 0.8669,
+  "x0_falsch": 0.9567,
+  "voll": 0.0367,
+  "erwartet_pass": 0.7411,
+  "gemessen_pass": 0.740906,
+  "top10": [
+   {
+    "anzahl": 136,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 130,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261cc2bac61daeb4bf96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b77358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f94bebda61ac2bcc61724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261812beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61547261f92beb6161eb61f982726161a3463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b8161724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961729461ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46a361617282f961eb6161eb2bf961725461ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s22_768": {
+  "arm": "B0_s22",
+  "typ": "B0",
+  "seed": 22,
+  "epoche": 768,
+  "n_verschieden": 5328,
+  "k_hist": [
+   1410,
+   220,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14023,
+   731
+  ],
+  "k_mittel": 13.566,
+  "nullfall": 0.8559,
+  "x0_falsch": 0.946,
+  "voll": 0.0446,
+  "erwartet_pass": 0.74,
+  "gemessen_pass": 0.741455,
+  "top10": [
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da6d461b27b1b616197ed61467261062beb6161eb61336172616161463e07527b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b52073e4661616172613361eb6161eb2b0661724661ed9761611b7bb261d4a65d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "5b7b2e3e465d3c5b2d3e2b2b3c5d612b07357b1b073e46c8616172bff961eb6161032b0661724661ed976161767b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b07357b1b073e46c8616172bff961eb6161eb2b0661724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b76616197ed61467261062b036161eb61f9bf726161c8463e071b7b35072b615d3c2b2b3e2d5b3c5d463e2e7b5b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b42073e466161617261f9bceb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3a2b8c627e0f073e466161617261f961eb619feb2b77d6724661ed97cd611b7b618661615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92ba36161eb61136172616161463e071b7b355f2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161ebbcf96172616161463e07427b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616186617b1b61cd97ed614672d6772beb9f61eb61f96172616161463e070f7e628c2b3a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s22_1024": {
+  "arm": "B0_s22",
+  "typ": "B0",
+  "seed": 22,
+  "epoche": 1024,
+  "n_verschieden": 5971,
+  "k_hist": [
+   1571,
+   258,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13181,
+   1372
+  ],
+  "k_mittel": 13.423,
+  "nullfall": 0.8045,
+  "x0_falsch": 0.9053,
+  "voll": 0.0837,
+  "erwartet_pass": 0.7374,
+  "gemessen_pass": 0.734741,
+  "top10": [
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46f6616172e4f961eb9f61eb2bc561724661826661611b7b6b6161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d31616195508f616166ed61467261f92b996161eb61f961720ffa3a463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f9d7eb6161042bf961724661919792611b53616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161616b7b1b6161668261467261c52beb619feb61f9e4726161f6463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616186617b1b61cd97ed614672d6772beb9f61eb61f96172616161463e070f7e628c2b3a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3a2b8c627e0f073e466161617261f961eb619feb2b77d6724661ed97cd611b7b618661615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c647b1b073e466161613661f961eb613deb2bf9ab720bab029761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 30,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e463afa0f7261f961eb6161992bf961724661ed6661618f50956161315d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 30,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 12,
+    "ham_V": 13,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161c33ab61b6161971a61e4e3613d2beb6161eb1bf96172616161463e265a7b018c2bc25d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 29,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b07357b1b073e46c861c072bff961eb6161eb2b0661724661ed1c6161767b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s23_256": {
+  "arm": "B0_s23",
+  "typ": "B0",
+  "seed": 23,
+  "epoche": 256,
+  "n_verschieden": 4366,
+  "k_hist": [
+   1438,
+   197,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14602,
+   146
+  ],
+  "k_mittel": 13.523,
+  "nullfall": 0.8912,
+  "x0_falsch": 0.9831,
+  "voll": 0.0089,
+  "erwartet_pass": 0.733,
+  "gemessen_pass": 0.732361,
+  "top10": [
+   {
+    "anzahl": 1011,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 1010,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 145,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161097b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 140,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b096161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 123,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961596161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 115,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb61615961f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 93,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f9e972616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 89,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661616172e9f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 63,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 61,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661616172f0f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s23_512": {
+  "arm": "B0_s23",
+  "typ": "B0",
+  "seed": 23,
+  "epoche": 512,
+  "n_verschieden": 4953,
+  "k_hist": [
+   1450,
+   194,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14423,
+   317
+  ],
+  "k_mittel": 13.526,
+  "nullfall": 0.8803,
+  "x0_falsch": 0.9729,
+  "voll": 0.0193,
+  "erwartet_pass": 0.7346,
+  "gemessen_pass": 0.733582,
+  "top10": [
+   {
+    "anzahl": 115,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 106,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961206161342bf961724661679761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b6161976761467261f92b3461612061f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92bf06161b061f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961b06161f02bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161097b1b616197ed61467261f92beb10610161f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961016110eb2bf961724661ed9761611b7b096161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1bc76197ed61467261f92beb4261eb61f9617261c361463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661c3617261f961eb6142eb2bf961724661ed9761c71b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s23_768": {
+  "arm": "B0_s23",
+  "typ": "B0",
+  "seed": 23,
+  "epoche": 768,
+  "n_verschieden": 5225,
+  "k_hist": [
+   1477,
+   263,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14143,
+   501
+  ],
+  "k_mittel": 13.454,
+  "nullfall": 0.8632,
+  "x0_falsch": 0.9585,
+  "voll": 0.0306,
+  "erwartet_pass": 0.7319,
+  "gemessen_pass": 0.727905,
+  "top10": [
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61c261777b1b616197ed61467261f92beb6161f661f96172946161463e931b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b933e466161947261f961f66161eb2bf961724661ed9761611b7b7761c2615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617bb3616197ed61467251f92beb6161eb61f96172616161463e071b7b35a92b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612ba9357b1b073e466161617261f961eb6161eb2bf951724661ed976161b37b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61ac61617b1b6161f2ed614672e2f92beb61615961f9f672616170463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4670616172f6f961596161eb2bf9e2724661edf261611b7b6161ac615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f9b8eb6161eb2bf96172460bed97616f1bfd616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 25,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bb1357b1b073e4661446172dea261eb61d9eb2bf961724661eb9761611b666161615e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b6161976761467261f92b8761611061f961f1616161463e07df7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616161fd1b6f6197ed0b467261f92beb6161ebb8f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B0_s23_1024": {
+  "arm": "B0_s23",
+  "typ": "B0",
+  "seed": 23,
+  "epoche": 1024,
+  "n_verschieden": 5492,
+  "k_hist": [
+   1378,
+   362,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13176,
+   1466
+  ],
+  "k_mittel": 13.517,
+  "nullfall": 0.8042,
+  "x0_falsch": 0.8916,
+  "voll": 0.0895,
+  "erwartet_pass": 0.7429,
+  "gemessen_pass": 0.74408,
+  "top10": [
+   {
+    "anzahl": 94,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 17,
+    "ham_V": 18,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35f7fb093e46616161ff61f931eb6161eb2b436115616161463e071b4a35be2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 90,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 16,
+    "ham_V": 17,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bbe354a1b073e466161611561432beb6161eb31f961ff616161463e09fbf7358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073ec8616161721ef961eb6161eb2bf961804661ed9761611b7b616161db5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed69467261f92beb1ab2eb61f9611f616132463e071bdc357f2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b7f35dc1b073e463261611f61f961ebb21aeb2bf961724669ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46b661617261f961eb6161eb2ba461724661ed9761611b7b6185c5615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35f7fb093e46616161ff61f931eb6161eb2b43611561611b463e071b4a35be2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61c585617b1b616197ed61467261a42beb6161eb61f961726161b6463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 16,
+    "ham_V": 17,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bbe354a1b073e461b61611561432beb6161eb31f961ff616161463e09fbf7358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5ddb6161617b1b616197ed61468061f92beb6161eb61f91e72616161c83e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s21_256": {
+  "arm": "B256_s21",
+  "typ": "B256",
+  "seed": 21,
+  "epoche": 256,
+  "n_verschieden": 4239,
+  "k_hist": [
+   895,
+   238,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   15161,
+   89
+  ],
+  "k_mittel": 13.982,
+  "nullfall": 0.9254,
+  "x0_falsch": 0.9857,
+  "voll": 0.0054,
+  "erwartet_pass": 0.7573,
+  "gemessen_pass": 0.9422,
+  "top10": [
+   {
+    "anzahl": 1018,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 1007,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 110,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6112eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 110,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb1261eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 81,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161610a61f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 76,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f9610a616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961be6161a52bf9617246f4ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92b316161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197edf4467261f92ba56161be61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161312bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s21_512": {
+  "arm": "B256_s21",
+  "typ": "B256",
+  "seed": 21,
+  "epoche": 512,
+  "n_verschieden": 4488,
+  "k_hist": [
+   969,
+   364,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14930,
+   120
+  ],
+  "k_mittel": 13.808,
+  "nullfall": 0.9113,
+  "x0_falsch": 0.976,
+  "voll": 0.0073,
+  "erwartet_pass": 0.7477,
+  "gemessen_pass": 0.941833,
+  "top10": [
+   {
+    "anzahl": 125,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 110,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e236161617261f961eb6161eb2bf961724661ed9761611b88616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467425f92beb2161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616161881b616197ed61467261f92beb6161eb61f96172616161233e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dfe6161617b1b616197ed61467261f92b579461eb61a76172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d302b8c357b1b073e46614a617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb0361eb2bf961e14661ed7f61611b7b612961615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467259f92beb6119eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6121eb2bf925744661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s21_768": {
+  "arm": "B256_s21",
+  "typ": "B256",
+  "seed": 21,
+  "epoche": 768,
+  "n_verschieden": 4526,
+  "k_hist": [
+   961,
+   719,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14546,
+   158
+  ],
+  "k_mittel": 13.515,
+  "nullfall": 0.8878,
+  "x0_falsch": 0.9499,
+  "voll": 0.0096,
+  "erwartet_pass": 0.731,
+  "gemessen_pass": 0.94043,
+  "top10": [
+   {
+    "anzahl": 71,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b89614ef6ff5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 70,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dfff64e61891b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 57,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b8c61724661ed105d611b7b61612fba5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 56,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616161171b616197c301467261f92beb6161a761a3b7728e6161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 56,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dba2f61617b1b615d10ed614672618c2beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 53,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661618e72b7a361a76161eb2bf961724601c39761611b17616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bd447b71b073e466161be7261f961eb6161eb2bf961720661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61067261f92beb6161eb61f96172be6161463e071bb747d42b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61d76172526161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed6146e961f92beb6161eb61f96172616161573eec1b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s21_1024": {
+  "arm": "B256_s21",
+  "typ": "B256",
+  "seed": 21,
+  "epoche": 1024,
+  "n_verschieden": 4455,
+  "k_hist": [
+   1016,
+   750,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14493,
+   125
+  ],
+  "k_mittel": 13.437,
+  "nullfall": 0.8846,
+  "x0_falsch": 0.9513,
+  "voll": 0.0076,
+  "erwartet_pass": 0.7264,
+  "gemessen_pass": 0.936951,
+  "top10": [
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b35357b1b833e466161617261f961eb6161422bf9617246eaed9761611b7b61614a615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616199e27bd217cb97ed61467261f92beb6161eb61f96172616150463e071b63358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35421b073e57616161aa61f961eb6107eb2bf961724661ed9761611b7b618561615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 17,
+    "ham_V": 18,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b71c43e4661a00c725cf961eb6161eb61f95c720ca061463ec4717b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b65073e466161617261f961eb6161eb2bf9b972461fed976161dd7b6161db615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616185617b1b616197ed61467261f92beb0761eb61f961aa616161573e071b42358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d614a61617b1b616197edea467261f92b426161eb61f96172616161463e831b7b35352b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 26,
+    "ham_V": 27,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b0c357bbe073e466161617261f961eb2061eb2bc9d9d8460eedfa6161af7b616161065d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61a761617b1661c597ed614672b0f92beb8661eb61de617261d861463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d066161617baf6161faed0e46d8d9c92beb6120eb61f96172616161463e07be7b350c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s22_256": {
+  "arm": "B256_s22",
+  "typ": "B256",
+  "seed": 22,
+  "epoche": 256,
+  "n_verschieden": 4120,
+  "k_hist": [
+   943,
+   247,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   15097,
+   97
+  ],
+  "k_mittel": 13.932,
+  "nullfall": 0.9214,
+  "x0_falsch": 0.9844,
+  "voll": 0.0059,
+  "erwartet_pass": 0.7546,
+  "gemessen_pass": 0.944824,
+  "top10": [
+   {
+    "anzahl": 1235,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 1208,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 124,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961ebff61eb2bf9617246b0ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 120,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197edb0467261f92beb61ffeb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 71,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b0661724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 66,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261062beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 59,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617202f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f90272616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b0f073e466161617261f961eb6161eb2bf961724661ed9730611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b1e6197ed61467261f92beb6161eb61f9eb72616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s22_512": {
+  "arm": "B256_s22",
+  "typ": "B256",
+  "seed": 22,
+  "epoche": 512,
+  "n_verschieden": 4339,
+  "k_hist": [
+   935,
+   236,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   15102,
+   111
+  ],
+  "k_mittel": 13.949,
+  "nullfall": 0.9218,
+  "x0_falsch": 0.9832,
+  "voll": 0.0068,
+  "erwartet_pass": 0.7557,
+  "gemessen_pass": 0.944885,
+  "top10": [
+   {
+    "anzahl": 239,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 239,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 49,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35021b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 48,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161457261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 48,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b02358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7ba36161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466104617261f961eb6161eb2bf961727a61ed9761611b7ba26161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172456161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161a27b1b616197ed617a7261f92beb6161eb61f96172610461463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed971c611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s22_768": {
+  "arm": "B256_s22",
+  "typ": "B256",
+  "seed": 22,
+  "epoche": 768,
+  "n_verschieden": 4615,
+  "k_hist": [
+   978,
+   388,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14780,
+   238
+  ],
+  "k_mittel": 13.788,
+  "nullfall": 0.9021,
+  "x0_falsch": 0.9663,
+  "voll": 0.0145,
+  "erwartet_pass": 0.7475,
+  "gemessen_pass": 0.940674,
+  "top10": [
+   {
+    "anzahl": 58,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b611397ed61469961f92beb6161eb6ff96172616161463e071b6c358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 55,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c356c1b073e466161617261f96feb6161eb2bf961994661ed9713611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f9eb72616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661616172ebf961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197edb0465661f92beb61ffeb61f96172616161463e071b8335ba2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46e9616172d0f961346161eb2b1061724661c6979c611b26616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616161261b619c97c661467261102beb61613461f9d0726161e9463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d617561617b1b8c6197ed61467251f92beb6161d961f961726128611e3e66577b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 29,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 11,
+    "ham_V": 12,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46fa61457261f961eb6161eb61f961724561fa463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 29,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616161d0b3806197ed61467261f92beb6161eb61f96172cc6199463e9c577b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s22_1024": {
+  "arm": "B256_s22",
+  "typ": "B256",
+  "seed": 22,
+  "epoche": 1024,
+  "n_verschieden": 4519,
+  "k_hist": [
+   1025,
+   519,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14725,
+   113
+  ],
+  "k_mittel": 13.623,
+  "nullfall": 0.8987,
+  "x0_falsch": 0.9666,
+  "voll": 0.0069,
+  "erwartet_pass": 0.7371,
+  "gemessen_pass": 0.937439,
+  "top10": [
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf9d67246feed2061611b3f61c661615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b0a3e466161787278c761eb6161eb2bf961724624ed976161bd7b61b461615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197edc2467261522beb6161eb61f96148619361463e68c47b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161b4617bbd616197ed24467261f92beb6161eb61c77872786161463e0a1b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35551bbc3e46610d6172619e610a6161eb2b53637225617e9761611b34066161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161c6613f1b616120edfe4672d6f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1a2b8c357b1b073e466161617261f9a6eb6161252bf96172467aed9761a11b2e618061615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c350c1b073e46614461ec35f961eb6161eb2bf96172468d7f9761611b246161619e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357bc4683e466193614861f961eb6161eb2b52617246c2ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c507b1b073e4661616b7261f9615a6161122bf961724661ed9761aebc7b616161a55d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s23_256": {
+  "arm": "B256_s23",
+  "typ": "B256",
+  "seed": 23,
+  "epoche": 256,
+  "n_verschieden": 4200,
+  "k_hist": [
+   940,
+   361,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   15003,
+   80
+  ],
+  "k_mittel": 13.836,
+  "nullfall": 0.9157,
+  "x0_falsch": 0.9782,
+  "voll": 0.0049,
+  "erwartet_pass": 0.7489,
+  "gemessen_pass": 0.939941,
+  "top10": [
+   {
+    "anzahl": 1086,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 1056,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 161,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb61615961f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 150,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961596161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 99,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b486161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 94,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161487b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61736172616161463ea61b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1ba63e4661616172617361eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2beb5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5deb2b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s23_512": {
+  "arm": "B256_s23",
+  "typ": "B256",
+  "seed": 23,
+  "epoche": 512,
+  "n_verschieden": 4601,
+  "k_hist": [
+   1003,
+   374,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14882,
+   125
+  ],
+  "k_mittel": 13.77,
+  "nullfall": 0.9083,
+  "x0_falsch": 0.9761,
+  "voll": 0.0076,
+  "erwartet_pass": 0.7456,
+  "gemessen_pass": 0.939697,
+  "top10": [
+   {
+    "anzahl": 127,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 0,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 126,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357bbb073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161487b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e07bb7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b3f61724661ed9761611b7b096161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b486161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161097b1b616197ed614672613f2beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dc46161487b1b616197ed6146b961f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073ee16161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s23_768": {
+  "arm": "B256_s23",
+  "typ": "B256",
+  "seed": 23,
+  "epoche": 768,
+  "n_verschieden": 4560,
+  "k_hist": [
+   1068,
+   589,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14603,
+   124
+  ],
+  "k_mittel": 13.526,
+  "nullfall": 0.8913,
+  "x0_falsch": 0.9628,
+  "voll": 0.0076,
+  "erwartet_pass": 0.7317,
+  "gemessen_pass": 0.931885,
+  "top10": [
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616119ed61467261f92beb6161eb61f961ac6161d4463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46d46161ac61f961eb6161eb2bf961724661ed1961611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f961726161d5463e071b7b35042bfa5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dfa2b04357b1b073e46d561617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161617d7b1bc96197ab61467261f92beb6161eb61f9d572617961463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61616178821b616197ed61467261f92beb6161eb61f96172616161463e581b61358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35611b583e466161617261f961eb6161eb2bf961724661ed9761611b82786161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661f1027261f961eb6161a62bf961724661ed2e61611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b45fa3e466161617261f989eb6161eb2bf961724661ed9761611b7b610c61615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61610c617b1b616197ed61467261f92beb6161eb89f96172616161463efa457b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "B256_s23_1024": {
+  "arm": "B256_s23",
+  "typ": "B256",
+  "seed": 23,
+  "epoche": 1024,
+  "n_verschieden": 4578,
+  "k_hist": [
+   988,
+   641,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14627,
+   128
+  ],
+  "k_mittel": 13.556,
+  "nullfall": 0.8928,
+  "x0_falsch": 0.9576,
+  "voll": 0.0078,
+  "erwartet_pass": 0.7332,
+  "gemessen_pass": 0.93512,
+  "top10": [
+   {
+    "anzahl": 57,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35ba1b073e46476161726101614c6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 49,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb61614c61016172616147463e071bba358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961d8853deb2bf961726961edac61611b7b61bc61615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b30073ee1616161b561f961eb6161eb2b2f61724619e29761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6161bc617b1b6161aced61697261f92beb3d85d861f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d0a6161616e1b61617c0b61467261f92beb6161eb61f96172616161463e07d97bce8c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197e2194672612f2beb6161eb61f961b5616161e13e07307b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5df62b8c4d7b1b073e316161617261f961eb6129012bf961724661ed978d611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d613d8b617b1b616197e661467261f92beb61619761f96172626161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8cce7bd9073e466161617261f961eb6161eb2bf9617246610b7c61611b6e6161610a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s21_256": {
+  "arm": "V0_s21",
+  "typ": "V0",
+  "seed": 21,
+  "epoche": 256,
+  "n_verschieden": 4222,
+  "k_hist": [
+   1374,
+   213,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14661,
+   135
+  ],
+  "k_mittel": 13.568,
+  "nullfall": 0.8948,
+  "x0_falsch": 0.9832,
+  "voll": 0.0082,
+  "erwartet_pass": 0.7353,
+  "gemessen_pass": 0.734863,
+  "top10": [
+   {
+    "anzahl": 737,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 727,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 410,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 390,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 268,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d056161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 255,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161055d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 247,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b4b5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 239,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d4b2b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 179,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d246161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 176,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161245d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s21_512": {
+  "arm": "V0_s21",
+  "typ": "V0",
+  "seed": 21,
+  "epoche": 512,
+  "n_verschieden": 5056,
+  "k_hist": [
+   1496,
+   204,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14283,
+   401
+  ],
+  "k_mittel": 13.481,
+  "nullfall": 0.8718,
+  "x0_falsch": 0.9673,
+  "voll": 0.0245,
+  "erwartet_pass": 0.7328,
+  "gemessen_pass": 0.741028,
+  "top10": [
+   {
+    "anzahl": 77,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 73,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b786161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161787b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b5f167b1b073eda6161617261f961eb6161eb2bf961724661ed6c61611b7b616161245d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071bba358c2b4b5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d246161617b1b61616ced61467261f92beb6161eb61f96172616161da3e071b7b165f2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d4b2b8c35ba1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b54073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s21_768": {
+  "arm": "V0_s21",
+  "typ": "V0",
+  "seed": 21,
+  "epoche": 768,
+  "n_verschieden": 5346,
+  "k_hist": [
+   1511,
+   178,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13906,
+   789
+  ],
+  "k_mittel": 13.513,
+  "nullfall": 0.8488,
+  "x0_falsch": 0.9442,
+  "voll": 0.0482,
+  "erwartet_pass": 0.7378,
+  "gemessen_pass": 0.73291,
+  "top10": [
+   {
+    "anzahl": 62,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d7a6161617b1b616197ed61465f61e92beb6161eb61f96172616145463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e464561617261f961eb6161eb2be9615f4661ed9761611b7b6161617a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 49,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c16481b073e2e6161617261f961eb6161eb2bf961727961ed9761611b7b646161c35d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dc36161647b1b616197ed61797261f92beb6161eb61f961726161612e3e071b48168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e4661aa617261f961eb61611b2bff61724661ed9761611b7b616161d45d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161ce7b1b616185ed61467261f92b106161eb61f96172616161463e071b7b35d12b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bd1357b1b073e466161617261f961eb6161102bf961724661ed8561611b7bce6161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d4b2b8c357b10073e466161617210f961eb6161eb2b4b61724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d4b2b8c357b1b073e466161617236f961eb6161eb2bf9c1ad4661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b643e466120617261f961eb61f6eb2bf9611d4661c09761611b7bf06123bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s21_1024": {
+  "arm": "V0_s21",
+  "typ": "V0",
+  "seed": 21,
+  "epoche": 1024,
+  "n_verschieden": 5777,
+  "k_hist": [
+   1648,
+   232,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13371,
+   1133
+  ],
+  "k_mittel": 13.362,
+  "nullfall": 0.8161,
+  "x0_falsch": 0.9206,
+  "voll": 0.0692,
+  "erwartet_pass": 0.7322,
+  "gemessen_pass": 0.731262,
+  "top10": [
+   {
+    "anzahl": 54,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1bb16197ed61467261f92b7f0c61eb61f26172616161463e661b7b35b32b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bb3357b1b663e466161617261f261eb610c7f2bf961724661ed9761b11b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073eda6161617261f961eb6161eb2b7f61724661ed6c61611b7b616161245d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b26073e467c61617259bd61eb6161eb2bf9d8724661239761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b61619723614672d8f92beb6161eb61bd597261617c463e07267b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed6146720cf92beb1e96ebc14e6172736161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161afee1b616197ed61533dc3f92beb9961eb61f96172616120753e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e752061617261f961eb6199eb2bf9c33d5361ed9761611beeaf6161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d246161617b1b61616ced614672617f2beb6161eb61f96172616161da3e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e4661617372614ec1eb961eeb2bf90c724661ed9761611b7b616161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s22_256": {
+  "arm": "V0_s22",
+  "typ": "V0",
+  "seed": 22,
+  "epoche": 256,
+  "n_verschieden": 8456,
+  "k_hist": [
+   14864,
+   325,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   311,
+   884
+  ],
+  "k_mittel": 1.168,
+  "nullfall": 0.019,
+  "x0_falsch": 0.9301,
+  "voll": 0.054,
+  "erwartet_pass": 0.0694,
+  "gemessen_pass": 0.067627,
+  "top10": [
+   {
+    "anzahl": 231,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 196,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 39,
+    "ham_V": 40,
+    "hex": "7b5b2e3e7b5d61616161613d6161612b616161616161617d612c6161619361616161936161612c617d616161616161612b6161613d61616161615d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 169,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 0,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 72,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e469361617261f961eb6161eb2bf961724661ed9761611bbf6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161619f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 59,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e616161bf1b616197ed61467261f92beb6161eb61f96172616193463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 58,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d9f6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 48,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661616172617761eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b653e2b2b3c5d612b8c357ba0073e466161617261f961eb6161eb2bf961724661ed9754611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61776172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s22_512": {
+  "arm": "V0_s22",
+  "typ": "V0",
+  "seed": 22,
+  "epoche": 512,
+  "n_verschieden": 4494,
+  "k_hist": [
+   1341,
+   184,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14413,
+   446
+  ],
+  "k_mittel": 13.642,
+  "nullfall": 0.8797,
+  "x0_falsch": 0.9657,
+  "voll": 0.0272,
+  "erwartet_pass": 0.742,
+  "gemessen_pass": 0.74231,
+  "top10": [
+   {
+    "anzahl": 487,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d9f6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 479,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161619f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 294,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6d6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 286,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161616d5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 80,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b226161cb5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 74,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcb6161227b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 61,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261c561eb6161eb2bf961724661ed9761611b7b226161cb5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 58,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcb6161227b1b616197ed61467261f92beb6161eb61c56172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 57,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8cc87b1b073e466161617261f961eb6161eb2bf961624661ed9761611b7b616161cb5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 56,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcb6161617b1b616197ed61466261f92beb6161eb61f96172616161463e071b7bc88c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s22_768": {
+  "arm": "V0_s22",
+  "typ": "V0",
+  "seed": 22,
+  "epoche": 768,
+  "n_verschieden": 4762,
+  "k_hist": [
+   1262,
+   218,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   9550,
+   5350
+  ],
+  "k_mittel": 13.982,
+  "nullfall": 0.5829,
+  "x0_falsch": 0.6626,
+  "voll": 0.3265,
+  "erwartet_pass": 0.8001,
+  "gemessen_pass": 0.800781,
+  "top10": [
+   {
+    "anzahl": 216,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 209,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 11,
+    "ham_V": 12,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf98772616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 105,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 11,
+    "ham_V": 12,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6162eb2bf96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 104,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161616d5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 98,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f92beb6261eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 97,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d6d6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 95,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 93,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 68,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d9f6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 61,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161619f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s22_1024": {
+  "arm": "V0_s22",
+  "typ": "V0",
+  "seed": 22,
+  "epoche": 1024,
+  "n_verschieden": 4446,
+  "k_hist": [
+   973,
+   251,
+   21,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   145,
+   14994
+  ],
+  "k_mittel": 14.793,
+  "nullfall": 0.0089,
+  "x0_falsch": 0.07,
+  "voll": 0.9152,
+  "erwartet_pass": 0.9224,
+  "gemessen_pass": 0.920837,
+  "top10": [
+   {
+    "anzahl": 95,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 89,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 11,
+    "ham_V": 12,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf98772616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 66,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 12,
+    "ham_V": 13,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf987cd616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 64,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f92beb61c0eb61f961ed616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 64,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 13,
+    "ham_V": 14,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6162eb2bf96172616161c93e071b7b358c2be15d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 64,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 12,
+    "ham_V": 13,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46616161ed61f961ebc061eb2bf96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 62,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 61,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 12,
+    "ham_V": 13,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf96139616161463e071b7b35412b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46616161cd87f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5de12b8c357b1b073ec96161617261f92beb6261eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s23_256": {
+  "arm": "V0_s23",
+  "typ": "V0",
+  "seed": 23,
+  "epoche": 256,
+  "n_verschieden": 8441,
+  "k_hist": [
+   14569,
+   261,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   591,
+   962
+  ],
+  "k_mittel": 1.497,
+  "nullfall": 0.0361,
+  "x0_falsch": 0.9306,
+  "voll": 0.0587,
+  "erwartet_pass": 0.088,
+  "gemessen_pass": 0.084656,
+  "top10": [
+   {
+    "anzahl": 155,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 133,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 39,
+    "ham_V": 40,
+    "hex": "7b5b2e3e7b5d61616161613d6161612b616161616161617d612c6161619361616161936161612c617d616161616161612b6161613d61616161615d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 124,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 0,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 121,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b61c797e361467261f92beb6161eb61f96172616161463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 108,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b073e466161617261f961eb6161eb2bf961724661e397c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 54,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6d61eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 51,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 42,
+    "ham_V": 43,
+    "hex": "7b5b2e3e7b5d61616161616161616161e461616161da2b617d616135616161616161936161612c617d616161616161612b6161613d61da6161615d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46c961617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb616deb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 40,
+    "ham_V": 41,
+    "hex": "7b5b2e3e7b5d6161616161616161616161616161d561617d612c6161619361616161936161612c617d6161d561616161616161616161616161615d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s23_512": {
+  "arm": "V0_s23",
+  "typ": "V0",
+  "seed": 23,
+  "epoche": 512,
+  "n_verschieden": 4847,
+  "k_hist": [
+   1221,
+   443,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   14292,
+   428
+  ],
+  "k_mittel": 13.53,
+  "nullfall": 0.8723,
+  "x0_falsch": 0.9516,
+  "voll": 0.0261,
+  "erwartet_pass": 0.7349,
+  "gemessen_pass": 0.73407,
+  "top10": [
+   {
+    "anzahl": 348,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b61c797e361467261f92beb6161eb61f96172616161463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 346,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b073e466161617261f961eb6161eb2bf961724661e397c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 123,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46c961617261f961eb6161eb2bf961724661ed9761611bc3616161555d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 122,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d55616161c31b616197ed61467261f92beb6161eb61f961726161c9463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 74,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961656161eb2bf961724661ed9761611b7b6161612e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 65,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161612e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 64,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161415d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 62,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46d961616461f961eb6161eb2bf961724661ed9761611b7b6161612e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d2e6161617b1b616197ed61467261f92beb61616561f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 60,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d416161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s23_768": {
+  "arm": "V0_s23",
+  "typ": "V0",
+  "seed": 23,
+  "epoche": 768,
+  "n_verschieden": 5530,
+  "k_hist": [
+   1508,
+   314,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13757,
+   805
+  ],
+  "k_mittel": 13.4,
+  "nullfall": 0.8397,
+  "x0_falsch": 0.9373,
+  "voll": 0.0491,
+  "erwartet_pass": 0.7314,
+  "gemessen_pass": 0.727905,
+  "top10": [
+   {
+    "anzahl": 88,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b073e466161617261f961eb6161eb2bf961724661e397c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 80,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b61c797e361467261f92beb6161eb61f96172616161463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d416161617b1b616197ed61e87261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35b71b073e466161619b61f961eb6161eb2bf961724661edc561611b7b6161612e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b37c797e361465361cf2beb6161eb61f96172616161463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf96172e861ed9761611b7b616161415d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c66f91b073e466161617261f961eb6161eb2bf961724661e33bea611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d2e6161617b1b6161c5ed61467261f92beb6161eb61f9619b616161463e071bb7358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46c961617261f961eb6196eb2bf9617246cfed9761611bc3616161555d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d55616161c31b616197edcf467261f92beb9661eb61f961726161c9463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V0_s23_1024": {
+  "arm": "V0_s23",
+  "typ": "V0",
+  "seed": 23,
+  "epoche": 1024,
+  "n_verschieden": 5838,
+  "k_hist": [
+   1578,
+   371,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13155,
+   1280
+  ],
+  "k_mittel": 13.316,
+  "nullfall": 0.8029,
+  "x0_falsch": 0.9025,
+  "voll": 0.0781,
+  "erwartet_pass": 0.7305,
+  "gemessen_pass": 0.73114,
+  "top10": [
+   {
+    "anzahl": 53,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b073e466c69614e61f961eb6161eb2b0e611f46613297c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b61c7973261461f610e2beb6161eb61f9614e61696c463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d55616161e51b616197ed61463961f92beb6161eba4f9b8726161c9463e071b7b35b82b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b073e466161617261f961eb6161eb2bf961724661e397c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d726161617b1b61c797e361467261f92beb6161eb61f96172616161463e071b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d72cd61617b1b61c73de361c99461f92beb6161eb61f96101616161463e751b7b668c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bb8357b1b073e46c9616172b8f9a4eb6161eb2bf961394661ed9761611be5616161555d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c667b1b753e466161610161f961eb6161eb2bf96194c961e33dc7611b7b6161cd725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c66e41b073e4661616172e6f961eb7e61eb2bf961724661e397c7611b7b616161725d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d9a2b8c3f7b1b073ee9c96161728ef961eb6196eb2bf9617246cfed9761611bc3616161555d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s21_256": {
+  "arm": "V256_s21",
+  "typ": "V256",
+  "seed": 21,
+  "epoche": 256,
+  "n_verschieden": 4135,
+  "k_hist": [
+   2219,
+   1197,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11922,
+   1045
+  ],
+  "k_mittel": 12.009,
+  "nullfall": 0.7277,
+  "x0_falsch": 0.869,
+  "voll": 0.0638,
+  "erwartet_pass": 0.655,
+  "gemessen_pass": 0.914612,
+  "top10": [
+   {
+    "anzahl": 353,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 340,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 254,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 242,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 142,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 141,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92beb2161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 137,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d056161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 132,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 0,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 132,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6121eb2bf961724661ed9761611b7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 126,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161055d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s21_512": {
+  "arm": "V256_s21",
+  "typ": "V256",
+  "seed": 21,
+  "epoche": 512,
+  "n_verschieden": 4495,
+  "k_hist": [
+   1029,
+   1399,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13828,
+   127
+  ],
+  "k_mittel": 12.869,
+  "nullfall": 0.844,
+  "x0_falsch": 0.9121,
+  "voll": 0.0078,
+  "erwartet_pass": 0.6935,
+  "gemessen_pass": 0.93927,
+  "top10": [
+   {
+    "anzahl": 51,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 49,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 47,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb73f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c167b1b073e466161617261f973eb6161eb2bf961724661ed9761611b7b616161cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d7d6161617b1b616123ed61467261f92beb6161eb61f961726161610c3e071b88168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed61467261f92b382161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161bbbc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbcbb61617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92beb6161eb1ef96172616161463e071b7b16f62b665d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd6161617b1b616197ed61467261f92b579461eb61f96172616161463e071b7b168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s21_768": {
+  "arm": "V256_s21",
+  "typ": "V256",
+  "seed": 21,
+  "epoche": 768,
+  "n_verschieden": 4557,
+  "k_hist": [
+   993,
+   1522,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13726,
+   143
+  ],
+  "k_mittel": 12.799,
+  "nullfall": 0.8378,
+  "x0_falsch": 0.9019,
+  "voll": 0.0087,
+  "erwartet_pass": 0.6894,
+  "gemessen_pass": 0.939697,
+  "top10": [
+   {
+    "anzahl": 61,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661616172610f61eb6129eb2bf961724661ed9761611b896161f6ff5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 59,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dfff66161891b616197ed61467261f92beb2961eb610f6172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 55,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357be9073e466161617261f961eb6161eb2bf961724661ed1061611b7b33a061f25d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 53,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d056161617b1b616197ed52467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 53,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5df261a0337b1b616110ed61467261f92beb6161eb61f96172616161463e07e97b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 50,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b0d3e466161617261f961eb6161eb61f96172616161463e0d1b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 49,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724652ed9761611b7b616161055d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1b616197ed6146e961f92beb6161be61f96172616161573eec5e7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dbc6161617b1f616197ed91467261f92ba56161be61d76141616161fd3e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073efd6161614161d761be6161a52bf961724691ed9761611f7b616161bc5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s21_1024": {
+  "arm": "V256_s21",
+  "typ": "V256",
+  "seed": 21,
+  "epoche": 1024,
+  "n_verschieden": 4533,
+  "k_hist": [
+   1019,
+   1511,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13679,
+   175
+  ],
+  "k_mittel": 12.787,
+  "nullfall": 0.8349,
+  "x0_falsch": 0.902,
+  "voll": 0.0107,
+  "erwartet_pass": 0.689,
+  "gemessen_pass": 0.937378,
+  "top10": [
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5db161cc61f01b616197ed61467261f92beb613aeb61f9ddc9b66161463e071b7b354b2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612bb3167baee53e466176ef7271f961eb6161eb2be561934661ed976161c57b616161ff5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 11,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dff6161617bc5616197ed61469361e52beb6161eb61f97172ef7661463ee5ae7b16b32b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 23,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b4b357b1b073e466161b6c9ddf961eb3a61eb2bf961724661ed9761611bf061cc61b15d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 27,
+    "ham_V": 27,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d062b8c167baf073efa610e61d8d9c961eb6120eb2bf961724661ed976161be7b610c61cd5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35421b073e466161617261f961eb6161eb2bf9f6724661ed9761611b7b6185610a5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcd8c99e27bd217cb97ed61467261f92beb6161eb61f96172616150463e071b63168c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d0a6185617b1b616197ed614672f6f92beb6161eb61f96172616161463e071b42358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b0d3e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 36,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 18,
+    "ham_V": 19,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c857b71c43e4661a00c725cf961eb6161eb61f95c720ca061463ec4717b858c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s22_256": {
+  "arm": "V256_s22",
+  "typ": "V256",
+  "seed": 22,
+  "epoche": 256,
+  "n_verschieden": 4283,
+  "k_hist": [
+   5899,
+   1887,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4959,
+   3639
+  ],
+  "k_mittel": 8.209,
+  "nullfall": 0.3027,
+  "x0_falsch": 0.6688,
+  "voll": 0.2221,
+  "erwartet_pass": 0.468,
+  "gemessen_pass": 0.8479,
+  "top10": [
+   {
+    "anzahl": 797,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 741,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 0,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 287,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 136,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261d361eb6161eb2bf961724661ed9761611b7b616161a75d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 130,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da76161617b1b616197ed61467261f92beb6161eb61d36172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 104,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bcc61724661ed9761611b7b616161f85d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 103,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5df86161617b1b616197ed61467261cc2beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 85,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2b0661724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 81,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 1,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261062beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 67,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f9c0eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s22_512": {
+  "arm": "V256_s22",
+  "typ": "V256",
+  "seed": 22,
+  "epoche": 512,
+  "n_verschieden": 4417,
+  "k_hist": [
+   1475,
+   3420,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11363,
+   126
+  ],
+  "k_mittel": 10.735,
+  "nullfall": 0.6935,
+  "x0_falsch": 0.7867,
+  "voll": 0.0077,
+  "erwartet_pass": 0.5712,
+  "gemessen_pass": 0.939453,
+  "top10": [
+   {
+    "anzahl": 145,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 77,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bcc61724661ed9761611b7b616161f85d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 77,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5df86161617b1b616197ed61467261cc2beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 48,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e816161457261f961eb6161eb2bf96172df61ed9761611b7b616161365d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d366161617b1b616197ed61df7261f92beb6161eb61f96172456161813e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b886161d55d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dd56161887b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b5e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d926161617b1b616197ed76467261f92beb61010661f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d926161617b1b616197ed17467261f92beb6161eb61f961727a6161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d5e2b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b886161d55d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s22_768": {
+  "arm": "V256_s22",
+  "typ": "V256",
+  "seed": 22,
+  "epoche": 768,
+  "n_verschieden": 4547,
+  "k_hist": [
+   1165,
+   3555,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11489,
+   175
+  ],
+  "k_mittel": 10.906,
+  "nullfall": 0.7012,
+  "x0_falsch": 0.776,
+  "voll": 0.0107,
+  "erwartet_pass": 0.5804,
+  "gemessen_pass": 0.939819,
+  "top10": [
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b53073e466161617261f961eb0161922bf961724d61ed9761611b7b616161925d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d926161617b1b616197ed614d7261f92b926101eb61f96172616161463e07537b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bcc61724661ed9761611b7b616161f85d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d7b6161617b1b616197ed6146724dee2beb6161eb61b06172616127463e071b7b9c8c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5df86161617b1b616197ed61467261cc2beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c9c7b1b073e462761617261b061eb6161eb2bee4d724661ed9761611b7b6161617b5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961f76161eb2bf961724661ed9761611b7b616161375d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dd32b8c357b1b073e466161617261d361eb8b61eb2bf961724661ed9761611b7b61d261a75d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da761d2617b1b616197ed61467261f92beb618beb61d36172616161463e071b7b358c2bd35d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 31,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s22_1024": {
+  "arm": "V256_s22",
+  "typ": "V256",
+  "seed": 22,
+  "epoche": 1024,
+  "n_verschieden": 4676,
+  "k_hist": [
+   1207,
+   3611,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11392,
+   172
+  ],
+  "k_mittel": 10.818,
+  "nullfall": 0.6953,
+  "x0_falsch": 0.7754,
+  "voll": 0.0105,
+  "erwartet_pass": 0.5754,
+  "gemessen_pass": 0.934814,
+  "top10": [
+   {
+    "anzahl": 44,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 14,
+    "ham_V": 15,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661c2617261f961eb6161eb61f96148619361463e68c47b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 25,
+    "ham_V": 26,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b9b357b0f073e466161787278c761eb6161eb2bf93c724624ed976161bd7b61b4613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e61b4617bbd616197ed2446723cf92beb6161eb61c77872786161463e070f7b359b2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 24,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da52b4f357bbc073e466161617261d361eb61615a2bb76172fd61ed9729611b7b616161a75d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 13,
+    "ham_V": 14,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357bc4683e466193614861f961eb6161eb61f9617261c261463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 6,
+    "ham_V": 6,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da66161617b1b617497ed61467261f92beb6161eb61f9d67261fe61203e071b3f358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 9,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da76161617b1b612997ed61fd7261b72b5a6161eb61d36172616161463e07bc7b354f2ba55d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5de46161617b1b616197ed61467261f92beb614aeb61f91472616161463e851b7bd58c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c353f1b073e2061fe6172d6f961eb6161eb2bf961724661ed9774611b7b616161a65d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8cd57b1b853e466161617214f961eb4a61eb2bf961724661ed9761611b7b616161e45d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s23_256": {
+  "arm": "V256_s23",
+  "typ": "V256",
+  "seed": 23,
+  "epoche": 256,
+  "n_verschieden": 4280,
+  "k_hist": [
+   3497,
+   3052,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7754,
+   2080
+  ],
+  "k_mittel": 9.317,
+  "nullfall": 0.4733,
+  "x0_falsch": 0.6923,
+  "voll": 0.127,
+  "erwartet_pass": 0.5115,
+  "gemessen_pass": 0.883728,
+  "top10": [
+   {
+    "anzahl": 418,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 248,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 234,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61610f7b1b616197ed61465461f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 231,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961544661ed9761611b7b0f61611f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 204,
+    "k": 16,
+    "falsch": [],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 1,
+    "ham_V": 0,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d3e6161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 175,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da46161617b1b616197ed6146cc61f92beb61615961f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 169,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961596161eb2bf961cc4661ed9761611b7b616161a45d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 113,
+    "k": 0,
+    "falsch": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961596161eb2bf961724661ed9761611b7b6161613e5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 99,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 2,
+    "ham_V": 2,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d216161617b1b616197ed69467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 99,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724669ed9761611b7b616161215d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s23_512": {
+  "arm": "V256_s23",
+  "typ": "V256",
+  "seed": 23,
+  "epoche": 512,
+  "n_verschieden": 4604,
+  "k_hist": [
+   1085,
+   3983,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11203,
+   113
+  ],
+  "k_mittel": 10.61,
+  "nullfall": 0.6838,
+  "x0_falsch": 0.7553,
+  "voll": 0.0069,
+  "erwartet_pass": 0.5625,
+  "gemessen_pass": 0.941101,
+  "top10": [
+   {
+    "anzahl": 101,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 9,
+    "ham_V": 10,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 43,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357bbb073e466161617261f961596161eb2bf961cc4661ed9761611b7b616161a45d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 41,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da46161617b1b616197ed6146cc61f92beb61615961f96172616161463e07bb7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961544661ed9761611b7b0f61611f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f5c610f7b1b616197ed61465461f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 38,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61570f7b1b616197ed61465461f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 37,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da46161617b1b616197ed6146ccf1f92beb61615961f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61610f7b1b616197ed61465461f92beb6161eb61f96172026161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 3,
+    "ham_V": 3,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61610f7b1b616197ed61465461f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 35,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 10,
+    "ham_V": 11,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c287b1b073e466161617261f961eb6161eb61f96172616161463e071b7b288c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s23_768": {
+  "arm": "V256_s23",
+  "typ": "V256",
+  "seed": 23,
+  "epoche": 768,
+  "n_verschieden": 4609,
+  "k_hist": [
+   1145,
+   3712,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   11340,
+   187
+  ],
+  "k_mittel": 10.791,
+  "nullfall": 0.6921,
+  "x0_falsch": 0.7668,
+  "voll": 0.0114,
+  "erwartet_pass": 0.5738,
+  "gemessen_pass": 0.934143,
+  "top10": [
+   {
+    "anzahl": 50,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 7,
+    "ham_V": 7,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61570f7b1b616119ed61465461f92beb6161eb61f961ac6161d4463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e46d46161ac61f961eb6161eb2bf961544661ed1961611b7b0f57611f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161611261f961eb6161eb2bf961544661ed9761611b7b0f611a1f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 45,
+    "k": 1,
+    "falsch": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 13,
+    "ham_V": 14,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f96159d9d95961f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f1a610f7b1b616197ed61465461f92beb6161eb61f96112616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 44,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 19,
+    "ham_V": 20,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661d59761901b7b610461cf5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 20,
+    "ham_V": 21,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961544661ed9761611b7b0f57611f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 40,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e4661f1027261f961eb6161a62bf961544661ed2e61611b7b0f61611f5d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5dcf6104617b1b906197d561467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d69616c617b1b616197ed61467261f92beb4361d561f9619b616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ },
+ "V256_s23_1024": {
+  "arm": "V256_s23",
+  "typ": "V256",
+  "seed": 23,
+  "epoche": 1024,
+  "n_verschieden": 4524,
+  "k_hist": [
+   1009,
+   3094,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12080,
+   201
+  ],
+  "k_mittel": 11.445,
+  "nullfall": 0.7373,
+  "x0_falsch": 0.8026,
+  "voll": 0.0123,
+  "erwartet_pass": 0.6113,
+  "gemessen_pass": 0.938049,
+  "top10": [
+   {
+    "anzahl": 46,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 21,
+    "ham_V": 22,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961d86161eb2bf961cc4661edac61611b7b61bc61a45d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 42,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 5,
+    "ham_V": 5,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5da461bc617b1b6161aced6146cc61f92beb6161d861f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 39,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 12,
+    "ham_V": 13,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c45f31b8091466161617261f9cbeb6161eb61f96172616161463e074b7b35aa2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 34,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d146161614c1b616155ed81467261f92beb6161eb61f961dc61618a463e07ccc1358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 8,
+    "ham_V": 8,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d0a61610f6e1b61617c0b61465461f92beb6161eb61f96172616161463e07d97bce8c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 24,
+    "ham_V": 25,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c35c1cc073e468a6161dc61f961eb6161eb2bf961724681ed5561611b4c616161145d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 33,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 15,
+    "ham_V": 16,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612baa357b4b073e466161617261f961eb6161ebcbf961726161614691801bf3458c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 32,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 22,
+    "ham_V": 23,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c4e7b1b073e4661616172611961eb6161eb2bf9614e4669ed8d61611b7b7f6161215d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 30,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 4,
+    "ham_V": 4,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d1f61610f7b1b616197ed61465461f92beb6161eb61f961726161ff463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   },
+   {
+    "anzahl": 30,
+    "k": 15,
+    "falsch": [
+     0
+    ],
+    "selfrep_4242": 64,
+    "seeds_ok_1_8": 8,
+    "ham_B": 15,
+    "ham_V": 15,
+    "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d472b8c357b22073e466161d1161cf9613c6161eb61f96172616144463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b"
+   }
+  ]
+ }
+}
