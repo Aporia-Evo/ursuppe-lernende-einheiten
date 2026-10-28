@@ -1,0 +1,12 @@
+B k 15 kP 15 bez {'art': 'ganz_umgekehrt', 'gleich_umkehr_10_53': True, 'rand_spiegelbildlich': True} zyklus 2 vererbt Nullfall {'k': True, 'k_produkt': True, 'beziehung': True, 'zyklus': True, 'einstufung': True}
+V k 16 kP 0 bez {'art': 'ganz_umgekehrt', 'gleich_umkehr_10_53': True, 'rand_spiegelbildlich': True} zyklus 2 einseitig {'k': True, 'k_produkt': True, 'beziehung': True, 'zyklus': True, 'einstufung': True}
+N k 15 kP 15 bez {'art': 'ganz_umgekehrt', 'gleich_umkehr_10_53': True, 'rand_spiegelbildlich': True} zyklus 2 vererbt Nullfall {'k': True, 'k_produkt': True, 'beziehung': True, 'zyklus': True, 'einstufung': True}
+T4 k 16 kP 16 bez {'art': 'ganz_umgekehrt', 'gleich_umkehr_10_53': True, 'rand_spiegelbildlich': True} zyklus 2 vererbt voll {'k': True, 'k_produkt': True, 'beziehung': True, 'zyklus': True, 'einstufung': True}
+G k 16 kP 16 bez {'art': 'ganz_umgekehrt', 'gleich_umkehr_10_53': True, 'rand_spiegelbildlich': True} zyklus 2 vererbt voll {'k': True, 'k_produkt': True, 'beziehung': True, 'zyklus': True, 'einstufung': True}
+27: [([14, 62], [16, 0], 'einseitig', 2), ([15, 62], [16, 0], 'einseitig', 2), ([16, 62], [16, 0], 'einseitig', 2), ([17, 62], [16, 0], 'einseitig', 2), ([18, 62], [16, 0], 'einseitig', 2), ([19, 62], [16, 0], 'einseitig', 2), ([20, 62], [16, 0], 'einseitig', 2), ([21, 62], [16, 0], 'einseitig', 2), ([22, 62], [16, 0], 'einseitig', 2), ([23, 62], [16, 0], 'einseitig', 2), ([24, 62], [16, 0], 'einseitig', 2), ([25, 62], [16, 0], 'einseitig', 2), ([26, 62], [16, 0], 'einseitig', 2), ([27, 62], [16, 0], 'einseitig', 2), ([28, 62], [16, 0], 'einseitig', 2), ([30, 91], [16, 0], 'einseitig', 2), ([31, 91], [16, 0], 'einseitig', 2), ([32, 91], [16, 0], 'einseitig', 2), ([33, 91], [16, 0], 'einseitig', 2), ([34, 91], [16, 0], 'einseitig', 2), ([35, 91], [16, 0], 'einseitig', 2), ([36, 91], [16, 0], 'einseitig', 2), ([37, 91], [16, 0], 'einseitig', 2), ([38, 91], [16, 0], 'einseitig', 2), ([39, 91], [16, 0], 'einseitig', 2), ([40, 91], [16, 0], 'einseitig', 2), ([41, 91], [16, 0], 'einseitig', 2)]
+top Einstufung: Counter({'vererbt Nullfall': 101, 'vererbt voll': 14, 'sonst': 5}) Zyklen Counter({2: 118, 1: 2})
+Partner B {'gleich_anteil': 1.0, 'n': 96, 'k_produkte_abweichend': []}
+Partner V {'gleich_anteil': 1.0, 'n': 96, 'k_produkte_abweichend': []}
+Partner N {'gleich_anteil': 1.0, 'n': 96, 'k_produkte_abweichend': []}
+Partner T4 {'gleich_anteil': 1.0, 'n': 96, 'k_produkte_abweichend': []}
+Partner G {'gleich_anteil': 1.0, 'n': 96, 'k_produkte_abweichend': []}
