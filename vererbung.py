@@ -66,25 +66,47 @@ def beziehung(X, P):
         return dict(art="umkehr_abschnitt", kleinster=[mn[0], mn[1] - 1], groesster=[mx[0], mx[1] - 1], anzahl_abschnitte=len(seg), enthaelt_10_53=(10, 54) in seg)
     return dict(art="sonst", hamming=int((P != X).sum()))
 GEN_SEEDS = [list(range(1, 9)), list(range(101, 109)), list(range(201, 209)), list(range(301, 309))]
+MAXFORMEN = 64
 def test(X, g=4):
-    X = np.asarray(X, np.uint8).copy(); formen = [X]; gens = []; zyklus = None; cur = X
+    """Fassung 2: verfolgt alle verschiedenen Produkte, meldet Partnerabhaengigkeit, Ausloeserveraenderung,
+    Rueckkehr nur innerhalb von g Schritten und Kopierkontrollen getrennt."""
+    X = np.asarray(X, np.uint8).copy(); xk = X.tobytes()
+    formen = {xk: X}; kanten = []; partnerabh = False; ausl_ver = False
+    front = [X]; rueckkehr = None; anderer_zyklus = False; abgebrochen = False
     for i in range(g):
-        prods = []; erh = []
-        for s in GEN_SEEDS[i]:
-            a2, p2 = inter(cur, rausch(s)); prods.append(p2); erh.append(bool((a2 == cur).all()))
-        P = prods[0]; R = kwerte(np.array([cur, P]))
-        gens.append(dict(gen=i, k_ausloeser=int(R[0].sum()), k_produkt=int(R[1].sum()), falsch_produkt=[int(x) for x in np.where(R[1] == 0)[0]],
-                         ausloeser_erhalten_alle=all(erh), verschiedene_produkte=len({q.tobytes() for q in prods}), beziehung=beziehung(cur, P), produkt_hex=P.tobytes().hex()))
-        if (P == X).all(): zyklus = i + 1; break
-        formen.append(P); cur = P
-    RF = kwerte(np.array(formen)); ks = RF.sum(1)
+        neu = []
+        for cur in front:
+            prods = []; 
+            for s in GEN_SEEDS[i]:
+                a2, p2 = inter(cur, rausch(s)); prods.append(p2)
+                if not (a2 == cur).all(): ausl_ver = True
+            versch = {q.tobytes(): q for q in prods}
+            if len(versch) > 1: partnerabh = True
+            for pk, P in versch.items():
+                kanten.append(dict(gen=i, von=cur.tobytes().hex(), nach=pk.hex(), beziehung=beziehung(cur, P)))
+                if pk == xk:
+                    if rueckkehr is None: rueckkehr = i + 1
+                elif pk in formen:
+                    anderer_zyklus = True
+                else:
+                    if len(formen) >= MAXFORMEN: abgebrochen = True; continue
+                    formen[pk] = P; neu.append(P)
+        front = neu
+        if not front: break
+    F = np.array(list(formen.values())); RF = kwerte(F); ks = RF.sum(1)
+    KO = np.zeros((len(F), 1), np.int64); kop(np.ascontiguousarray(F), np.array([4242], np.int64), KO)
     null = (ks == 15) & (RF[:, 0] == 0)
-    if ks[0] == 16 and (ks == 16).all() and zyklus: st = "vererbt voll"
-    elif ks[0] == 16 and (ks < 16).any(): st = "einseitig"
-    elif null.all() and zyklus: st = "vererbt Nullfall"
+    if partnerabh: st = "partnerabhaengig - Vererbung nicht abschliessend bestimmt"
+    elif ausl_ver: st = "Ausloeser veraendert - nicht bestimmt"
+    elif rueckkehr is None: st = f"keine Rueckkehr innerhalb von {g} Schritten"
+    elif (ks == 16).all(): st = "vererbt voll"
+    elif ks[0] == 16: st = "einseitig"
+    elif null.all(): st = "vererbt Nullfall"
     else: st = "sonst"
-    KO = np.zeros((1, 1), np.int64); kop(np.ascontiguousarray(X[None, :]), np.array([4242], np.int64), KO)
-    return dict(hex=X.tobytes().hex(), k=int(ks[0]), falsch=[int(x) for x in np.where(RF[0] == 0)[0]], selfrep_4242=int(KO[0, 0]), zyklus=zyklus,
-                k_formen=[int(x) for x in ks], einstufung=st, generationen=gens)
+    g0 = [k_ for k_ in kanten if k_["gen"] == 0]
+    return dict(hex=X.tobytes().hex(), k=int(ks[0]), falsch=[int(x) for x in np.where(RF[0] == 0)[0]],
+                rueckkehr_nach=rueckkehr, anderer_zyklus=anderer_zyklus, partnerabhaengig=partnerabh, ausloeser_veraendert=ausl_ver, abgebrochen=abgebrochen,
+                k_formen=[int(x) for x in ks], selfrep_formen=[int(x) for x in KO[:, 0]], kopierkontrolle_alle_ge5=bool((KO[:, 0] >= 5).all()),
+                einstufung=st, kanten=kanten, beziehung_gen0=[k_["beziehung"] for k_ in g0])
 def produkt_mit(X, partner):
     return [inter(X, P)[1] for P in partner]
