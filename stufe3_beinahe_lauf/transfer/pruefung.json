@@ -1,0 +1,274 @@
+{
+ "1_B": {
+  "k": 15,
+  "falsch": [
+   0
+  ],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 15,
+  "falsch_produkt": [
+   0
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ },
+ "2_B_plus15": {
+  "k": 15,
+  "falsch": [
+   0
+  ],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 0,
+  "falsch_produkt": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b61617b1b616197ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed9761611b7b61612b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ },
+ "3_B_gr21": {
+  "k": 16,
+  "falsch": [],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 0,
+  "falsch_produkt": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d616161617b1b613e97ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed973e611b7b616161615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ },
+ "4_B_beide": {
+  "k": 16,
+  "falsch": [],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 16,
+  "falsch_produkt": [],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b61617b1b613e97ed61467261f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf961724661ed973e611b7b61612b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": true
+ },
+ "5_G": {
+  "k": 16,
+  "falsch": [],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 16,
+  "falsch_produkt": [],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf98772616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": true
+ },
+ "6_G_15zurueck": {
+  "k": 16,
+  "falsch": [],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 0,
+  "falsch_produkt": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61618c357b1b073e466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf98772616161463e071b7b358c61615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ },
+ "7_G_21zurueck": {
+  "k": 15,
+  "falsch": [
+   0
+  ],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 0,
+  "falsch_produkt": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b0761466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf987726161614661071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ },
+ "8_G_beide_zurueck": {
+  "k": 15,
+  "falsch": [
+   0
+  ],
+  "selfrep": [
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64
+  ],
+  "ausloeser_erhalten_alle": true,
+  "produkt_gleich_alle": true,
+  "k_produkt": 15,
+  "falsch_produkt": [
+   0
+  ],
+  "produkt_ist_spiegel": true,
+  "rueckkehr_n": 8,
+  "hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d61618c357b1b0761466161617287f92beb6161eb61f96172616161463e071b7b358c2b615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "produkt_hex": "7b5b2e3e7b5d3c5b2d3e2b2b3c5d612b8c357b1b073e466161617261f961eb6161eb2bf987726161614661071b7b358c61615d3c2b2b3e2d5b3c5d7b3e2e5b7b",
+  "bedingung": false
+ }
+}
