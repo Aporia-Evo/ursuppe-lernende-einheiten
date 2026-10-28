@@ -2,6 +2,8 @@
 
 Geschrieben am 28.10.2026 gegen 09:16 Uhr. Die Vorhersage steht in stufe3_symmetrie_VORHERSAGE.md. Das Skript stufe3_symmetrie.py lief lokal in 5 s. Rohausgabe: symmetrie/pruefung.json und symmetrie_log.txt in stufe3_beinahe_lauf.
 
+Korrekturhinweis (Fassung 2, 28.10.2026, nach Review): Statt „Familie“ steht jetzt „reproduzierbarer Zweiformenzyklus in den geprüften Interaktionen“. Ergänzt ist außerdem, dass der Befund die Erklärung über den Vermehrungszyklus nicht widerlegt. Fassung 1 bleibt als stufe3_symmetrie_ERGEBNIS_fassung1.md erhalten.
+
 ## Ergebnis
 
 V2 ist V mit einem zusätzlichen `>` an Stelle 49. V2 löst 15 von 16 Eingaben und liegt nur bei x = 0 falsch. Das zweite `>` macht also die Ergänzung von V wieder zunichte. Funktional ist V2 ein Nullfall wie N.
@@ -11,7 +13,7 @@ V2 ist V mit einem zusätzlichen `>` an Stelle 49. V2 löst 15 von 16 Eingaben u
 - Das Produkt ist die Spiegelform (Stellen 10 bis 53 umgedreht) und bei allen 9 Partnern gleich. Es löst ebenfalls 15 von 16, falsch nur bei x = 0.
 - Die Rückkehr zu V2 gelingt mit 8 von 8 frischen Partnern.
 
-Die Bedingung für Schritt 3 ist nicht erfüllt, deshalb lief kein Wettstreit. Der einfache symmetrische Eingriff erhält die Funktion nicht. Er macht aus V eine Familie, die in beiden Formen den Nullfall zeigt.
+Die Bedingung für Schritt 3 ist nicht erfüllt, deshalb lief kein Wettstreit. Der einfache symmetrische Eingriff erhält die Funktion nicht. Er ergibt einen reproduzierbaren Zweiformenzyklus, beide Formen sind dabei Nullfall. Gezeigt ist das nur in den geprüften Interaktionen, die Stabilität in der Population wurde nicht getestet. Die Spiegelung erhält hier den Vermehrungszyklus, die gewünschte Rechnung erhält sie nicht. Die Erklärung über den Vermehrungszyklus wird durch den gescheiterten Eingriff nicht widerlegt. Er konnte sie im Wettbewerb gar nicht prüfen, weil die vollständige Funktion schon vorher fehlte.
 
 ## Vorhersagen
 
